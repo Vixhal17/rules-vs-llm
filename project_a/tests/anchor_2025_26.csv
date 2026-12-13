@@ -1,0 +1,6 @@
+id,financial_year,age,gross_salary,expected_new,expected_old,what_it_tests
+B1,2025-26,30,1275000,0,187200,new rebate limit 12L
+B2,2025-26,30,1285000,10400,190320,new rebate marginal relief above 12L
+B3,2025-26,30,1575000,109200,280800,12-16L slab
+B4,2025-26,30,2575000,343200,592800,top slab above 24L
+B5,2025-26,30,5100000,1149200,1417000,surcharge marginal relief above 50L

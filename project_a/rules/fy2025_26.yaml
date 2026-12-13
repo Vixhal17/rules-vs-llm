@@ -1,0 +1,280 @@
+metadata:
+  financial_year:
+    value: "2025-26"
+    source: "Finance Act, 2025"
+  assessment_year:
+    value: "2026-27"
+    source: "Finance Act, 2025"
+  currency:
+    value: "INR"
+    source: "Income-tax Act, 1961"
+
+regimes:
+  new:
+    default_regime:
+      value: true
+      source: "Section 115BAC(1A), Income-tax Act, 1961"
+    slabs:
+      - from:
+          value: 0
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        to:
+          value: 400000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        rate:
+          value: 0.0
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      - from:
+          value: 400000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        to:
+          value: 800000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        rate:
+          value: 0.05
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      - from:
+          value: 800000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        to:
+          value: 1200000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        rate:
+          value: 0.10
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      - from:
+          value: 1200000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        to:
+          value: 1600000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        rate:
+          value: 0.15
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      - from:
+          value: 1600000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        to:
+          value: 2000000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        rate:
+          value: 0.20
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      - from:
+          value: 2000000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        to:
+          value: 2400000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        rate:
+          value: 0.25
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      - from:
+          value: 2400000
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        to:
+          value: null
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+        rate:
+          value: 0.30
+          source: "Section 115BAC(1A)(iii), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+    standard_deduction:
+      value: 75000
+      source: "Section 16(ia), proviso, Income-tax Act, 1961"
+    rebate:
+      max_income:
+        value: 1200000
+        source: "Section 87A, first proviso clause (a), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      max_amount:
+        value: 60000
+        source: "Section 87A, first proviso clause (a), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+      marginal_relief:
+        value: true
+        source: "Section 87A, first proviso clause (b), Income-tax Act, 1961 (as amended by Finance Act, 2025)"
+    surcharge_cap:
+      value: 0.25
+      source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge, proviso for Section 115BAC(1A))"
+
+  old:
+    default_regime:
+      value: false
+      source: "Section 115BAC(6), Income-tax Act, 1961"
+    slabs:
+      - from:
+          value: 0
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        to:
+          value: 250000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        rate:
+          value: 0.0
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+      - from:
+          value: 250000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        to:
+          value: 500000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        rate:
+          value: 0.05
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+      - from:
+          value: 500000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        to:
+          value: 1000000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        rate:
+          value: 0.20
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+      - from:
+          value: 1000000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        to:
+          value: null
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        rate:
+          value: 0.30
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+    nil_band_by_age:
+      below_60:
+        min_age:
+          value: 0
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        max_age:
+          value: 59
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+        limit:
+          value: 250000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(I)"
+      senior_60_to_79:
+        min_age:
+          value: 60
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(II)"
+        max_age:
+          value: 79
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(II)"
+        limit:
+          value: 300000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(II)"
+      super_senior_80_plus:
+        min_age:
+          value: 80
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(III)"
+        max_age:
+          value: null
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(III)"
+        limit:
+          value: 500000
+          source: "Finance Act, 2025, First Schedule, Part I, Paragraph A(III)"
+    standard_deduction:
+      value: 50000
+      source: "Section 16(ia), Income-tax Act, 1961"
+    rebate:
+      max_income:
+        value: 500000
+        source: "Section 87A, Income-tax Act, 1961"
+      max_amount:
+        value: 12500
+        source: "Section 87A, Income-tax Act, 1961"
+      marginal_relief:
+        value: false
+        source: "Section 87A, Income-tax Act, 1961"
+    surcharge_cap:
+      value: 0.37
+      source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+
+surcharge:
+  slabs:
+    - above:
+        value: 5000000
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+      rate:
+        value: 0.10
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+    - above:
+        value: 10000000
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+      rate:
+        value: 0.15
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+    - above:
+        value: 20000000
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+      rate:
+        value: 0.25
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+    - above:
+        value: 50000000
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+      rate:
+        value: 0.37
+        source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge)"
+  marginal_relief:
+    value: true
+    source: "Finance Act, 2025, First Schedule, Part I, Paragraph A (Surcharge provisos)"
+
+cess:
+  rate:
+    value: 0.04
+    source: "Finance Act, 2025, Section 2(11) & 2(12) (Health and Education Cess)"
+
+old_regime_only_deductions_and_exemptions:
+  section_80c:
+    limit:
+      value: 150000
+      source: "Section 80C & Section 80CCE, Income-tax Act, 1961"
+  section_80ccd_1b:
+    limit:
+      value: 50000
+      source: "Section 80CCD(1B), Income-tax Act, 1961"
+  section_80d:
+    self_and_family:
+      non_senior_limit:
+        value: 25000
+        source: "Section 80D(2)(a), Income-tax Act, 1961"
+      senior_limit:
+        value: 50000
+        source: "Section 80D(2)(a), proviso, Income-tax Act, 1961"
+    parents:
+      non_senior_limit:
+        value: 25000
+        source: "Section 80D(2)(b), Income-tax Act, 1961"
+      senior_limit:
+        value: 50000
+        source: "Section 80D(2)(b), proviso, Income-tax Act, 1961"
+  self_occupied_home_loan_interest:
+    limit:
+      value: 200000
+      source: "Section 24(b), second proviso, Income-tax Act, 1961"
+  hra_exemption:
+    rule:
+      value: "lowest_of_three"
+      source: "Section 10(13A), Income-tax Act, 1961 read with Rule 2A, Income-tax Rules, 1962"
+    actual_hra_received:
+      value: true
+      source: "Rule 2A(a), Income-tax Rules, 1962"
+    rent_minus_percent_of_basic_plus_da:
+      value: 0.10
+      source: "Rule 2A(b), Income-tax Rules, 1962"
+    metro_percent_of_basic_plus_da:
+      value: 0.50
+      source: "Rule 2A(c), Income-tax Rules, 1962"
+    metro_cities:
+      value:
+        - "Delhi"
+        - "Mumbai"
+        - "Kolkata"
+        - "Chennai"
+      source: "Rule 2A(c), Income-tax Rules, 1962"
+    non_metro_percent_of_basic_plus_da:
+      value: 0.40
+      source: "Rule 2A(c), Income-tax Rules, 1962"
+
+rounding:
+  total_income_nearest_multiple:
+    value: 10
+    source: "Section 288A, Income-tax Act, 1961"
+  final_tax_nearest_multiple:
+    value: 10
+    source: "Section 288B, Income-tax Act, 1961"

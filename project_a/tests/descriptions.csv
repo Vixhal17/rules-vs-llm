@@ -1,0 +1,53 @@
+id,message,expected_action,financial_year,age,parents_age,gross_salary,basic_plus_da,hra_received,rent_paid,city,section_80c,section_80ccd_1b,section_80d_self,section_80d_parents,home_loan_interest,notes
+P01,"For FY 2024-25, I am 30 years old with an annual gross salary of 1200000 and no deductions.",calculate,2024-25,30,,1200000,,,,,,,,,,"simple complete English"
+P02,"FY 2024-25, age 28, gross salary 7.75 lakh per annum.",calculate,2024-25,28,,775000,,,,,,,,,,"lakh unit"
+P03,"AY 2025-26, I'm 35 years old, earning 15.75 lakh per year.",calculate,2024-25,35,,1575000,,,,,,,,,,"AY to FY mapping"
+P04,"For FY 2025-26, age 32, annual salary 12.75 lakh.",calculate,2025-26,32,,1275000,,,,,,,,,,"FY 2025-26 rebate boundary"
+P05,"For FY 2025-26, I am 40 and earn 25,75,000 per year.",calculate,2025-26,40,,2575000,,,,,,,,,,"Indian comma formatting"
+P06,"FY 2024-25, I am 62 years old with gross salary 900000 a year.",calculate,2024-25,62,,900000,,,,,,,,,,"senior citizen"
+P07,"For FY 2024-25, age 82, annual income from salary is 12 lakh.",calculate,2024-25,82,,1200000,,,,,,,,,,"super senior citizen"
+P08,"FY 2024-25, age 30, salary 15 lakh per year, 80C 1.5 lakh, NPS 80CCD(1B) 50000.",calculate,2024-25,30,,1500000,,,,,150000,50000,,,,"80C and 80CCD(1B)"
+P09,"FY 2024-25, age 30, gross salary 1500000, basic+DA 600000, HRA 240000, rent paid 300000 annually in Delhi, 80C 200000, 80CCD(1B) 50000, 80D self 30000, 80D parents 60000, parents age 65, home loan interest 250000.",calculate,2024-25,30,65,1500000,600000,240000,300000,Delhi,200000,50000,30000,60000,250000,"full D1 style"
+P10,"FY 2024-25, age 34, salary 18L/yr, basic+DA 8L/yr, HRA 3L/yr, rent 3.6L/yr, Mumbai.",calculate,2024-25,34,,1800000,800000,300000,360000,Mumbai,,,,,,"metro HRA"
+P11,"FY 2024-25, age 29, annual salary 14 lakh, basic+DA 5 lakh, HRA received 2 lakh, rent paid 2.4 lakh per year in Pune.",calculate,2024-25,29,,1400000,500000,200000,240000,Pune,,,,,,"non-metro HRA"
+P12,"FY 2024-25, age 45, salary 51 lakh per year.",calculate,2024-25,45,,5100000,,,,,,,,,,"surcharge threshold"
+P13,"FY 2024-25, age 50, annual gross salary 1.2 crore.",calculate,2024-25,50,,12000000,,,,,,,,,,"crore unit"
+P14,"FY 2024-25, age 38, salary 16 lakh per year, home loan interest 2 lakh on self-occupied house.",calculate,2024-25,38,,1600000,,,,,,,,,200000,"home loan interest"
+P15,"FY 2024-25, age 60, parents age 82, salary 11 lakh p.a., health insurance self 45000, parents 55000.",calculate,2024-25,60,82,1100000,,,,,,,45000,55000,,"80D senior self and parents"
+P16,"FY 2025-26, age 27, annual salary 15 lakh, 80C 150000.",calculate,2025-26,27,,1500000,,,,,150000,,,,,"FY 2025-26 with 80C"
+P17,"FY 2024-25, age 30, salary 10 lakh per year, 80D for myself 20000.",calculate,2024-25,30,,1000000,,,,,,,20000,,,"80D self only"
+P18,"FY 2024-25, age 33, earning 13 lakh annually, basic+DA 6 lakh, HRA 2.5 lakh, rent 3 lakh/year in Kolkata.",calculate,2024-25,33,,1300000,600000,250000,300000,Kolkata,,,,,,"Kolkata metro"
+P19,"FY 2024-25, age 31, annual salary 11.5 lakh, basic+DA 5 lakh, HRA 1.8 lakh, rent 2.4 lakh/year in Chennai.",calculate,2024-25,31,,1150000,500000,180000,240000,Chennai,,,,,,"Chennai metro"
+P20,"FY 2024-25, age 26, annual salary 9 lakh, basic+DA 4 lakh, HRA 1.2 lakh, rent 1.5 lakh/year in Bengaluru.",calculate,2024-25,26,,900000,400000,120000,150000,Bengaluru,,,,,,"Bengaluru non-metro"
+P21,"Meri age 30 saal hai, FY 2024-25 ke liye annual salary 12 lakh hai. Tax batao.",calculate,2024-25,30,,1200000,,,,,,,,,,"Hinglish simple"
+P22,"FY 2024-25 mein meri umr 28 saal hai aur saal ki salary 7.85 lakh hai.",calculate,2024-25,28,,785000,,,,,,,,,,"Hinglish rebate marginal relief"
+P23,"Main 35 saal ka hoon, FY 2025-26 ki saalana salary 15 lakh hai.",calculate,2025-26,35,,1500000,,,,,,,,,,"Hinglish FY 2025-26"
+P24,"FY 2024-25, meri age 32, salary 16 lakh saal ki, 80C mein 1.5 lakh aur NPS 80CCD(1B) mein 50 hazar dale hain.",calculate,2024-25,32,,1600000,,,,,150000,50000,,,,"Hinglish with deductions"
+P25,"FY 2024-25, umr 30, salary 15L p.a., basic+DA 6L, HRA 2.4L, Delhi mein 3L saal ka kiraya deta hoon.",calculate,2024-25,30,,1500000,600000,240000,300000,Delhi,,,,,,"Hinglish HRA Delhi"
+P26,"Papa ki umr 68 saal hai, meri 34. FY 2024-25, saal ki salary 14 lakh, parents ka 80D insurance 50000.",calculate,2024-25,34,68,1400000,,,,,,,,50000,,"Hinglish parents 80D"
+P27,"FY 2024-25, meri age 65 hai, pension/salary 10 lakh saal ki hai.",calculate,2024-25,65,,1000000,,,,,,,,,,"Hinglish senior citizen"
+P28,"FY 2024-25, meri age 29, annual salary 12 lakh aur home loan interest 1.8 lakh hai.",calculate,2024-25,29,,1200000,,,,,,,,,180000,"Hinglish home loan"
+P29,"FY 2024-25, I am 30 years old and want to calculate my tax.",ask,2024-25,30,,,,,,,,,,,,missing gross salary
+P30,"FY 2024-25, my annual gross salary is 12 lakh.",ask,2024-25,,,1200000,,,,,,,,,,missing age
+P31,"I am 30 years old with an annual gross salary of 12 lakh.",ask,,30,,1200000,,,,,,,,,,missing financial year
+P32,"Calculate my tax please.",ask,,,,,,,,,,,,,,missing all required fields
+P33,"Meri salary 10 lakh hai, tax batao.",ask,,,,,,,,,,,,,,Hinglish missing age and FY
+P34,"Meri umr 30 saal hai, FY 2024-25 ka tax nikal do.",ask,2024-25,30,,,,,,,,,,,,Hinglish missing salary
+P35,"FY 2024-25, age 30, salary 1 lakh.",ask,2024-25,30,,,,,,,,,,,,ambiguous monthly vs annual
+P36,"FY 2024-25, age 29, I earn 85000.",ask,2024-25,29,,,,,,,,,,,,ambiguous monthly vs annual
+P37,"Meri salary 1.5 lakh hai, age 30, FY 2024-25.",ask,2024-25,30,,,,,,,,,,,,Hinglish monthly vs annual
+P38,"FY 2024-25, age 30, salary 12 lakh, I pay rent of 25000 per month.",ask,2024-25,30,,1200000,,,,,,,,,,rent without city and basic+DA
+P39,"FY 2024-25, age 30, salary 15 lakh, HRA received 2.4 lakh, rent paid 3 lakh/year in Mumbai.",ask,2024-25,30,,1500000,,240000,300000,Mumbai,,,,,,"HRA without basic+DA"
+P40,"FY 2024-25, age 30, salary 15 lakh, basic+DA 6 lakh, HRA 2.4 lakh, rent 3 lakh/year.",ask,2024-25,30,,1500000,600000,240000,300000,,,,,,,"HRA without city"
+P41,"FY 2024-25, age 30, salary 12 lakh, paid 40000 health insurance for my parents.",ask,2024-25,30,,1200000,,,,,,,,40000,,"parents 80D without parents_age"
+P42,"FY 2024-25, age 30, salary 12 lakh from job A and 6 lakh from job B.",ask,2024-25,30,,,,,,,,,,,,two salaries ambiguous
+P43,"FY 2024-25, age 30, my salary is 12 lakh, actually wait it is 15 lakh.",ask,2024-25,30,,,,,,,,,,,,contradictory salaries
+P44,"I am 28 years old, turning 62 next year? No, I am 62, FY 2024-25, salary 10 lakh.",ask,2024-25,,,1000000,,,,,,,,,,contradictory ages
+P45,"For FY 2024-25 and FY 2025-26, age 30, salary 12 lakh.",ask,,30,,1200000,,,,,,,,,,two financial years
+P46,"FY 2024-25, age 30, salary roughly between 12 and 15 lakh.",ask,2024-25,30,,,,,,,,,,,,salary range ambiguous
+P47,"FY 2023-24, age 30, annual salary 12 lakh.",ask,2023-24,30,,1200000,,,,,,,,,,unsupported financial year
+P48,"FY 2024-25, age -5, annual salary 10 lakh.",ask,2024-25,-5,,1000000,,,,,,,,,,negative age invalid
+P49,"Meri salary 10L hai ya shayad 12L, umr 30, FY 2024-25.",ask,2024-25,30,,,,,,,,,,,,Hinglish uncertain salary
+P50,"FY 2024-25, age 30, salary 15 lakh, basic+DA 6 lakh, I pay no rent, rent paid is 25000 per month in Delhi.",ask,2024-25,30,,1500000,600000,,,Delhi,,,,,,"contradictory rent statement"
+P51,"FY 2024-25, age 30, my in-hand salary is 70,000 every month.",ask,2024-25,30,,,,,,,,,,,,in-hand salary not gross
+P52,"FY 2024-25, age 30, I get 80,000 gross salary every month for all 12 months.",calculate,2024-25,30,,960000,,,,,,,,,,"monthly gross x 12"
