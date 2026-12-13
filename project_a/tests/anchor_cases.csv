@@ -1,0 +1,6 @@
+id,financial_year,age,gross_salary,expected_new,expected_old,what_it_tests,verified_on_official_calculator
+A1,2024-25,30,550000,0,0,old rebate limit,yes
+A2,2024-25,30,775000,0,59800,new rebate limit,yes
+A3,2024-25,30,785000,10400,61880,rebate marginal relief,yes
+A4,2024-25,30,1575000,145600,280800,top slab,yes
+A5,2024-25,30,5100000,1263600,1417000,surcharge marginal relief,yes
