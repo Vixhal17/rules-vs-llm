@@ -3,12 +3,5 @@ A1,gemini-3.5-flash-lite,0,0,0,0,new,PASS,3651.01,5580,705,
 A2,gemini-3.5-flash-lite,0,59800,0,10920,new,FAIL,4174.59,5580,601,
 A3,gemini-3.5-flash-lite,10400,61880,0,27300,new,FAIL,3499.92,5580,702,
 A4,gemini-3.5-flash-lite,145600,280800,117000,273000,new,FAIL,3090.52,5581,540,
-A5,gemini-3.5-flash-lite,1263600,1417000,,,,FAIL,,,,"RuntimeError: Gemini API error (HTTP 503): {
-  ""error"": {
-    ""code"": 503,
-    ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",
-    ""status"": ""UNAVAILABLE""
-  }
-}
-"
+A5,gemini-3.5-flash-lite,1263600,1417000,1391040,1497600,new,FAIL,3470.92,5581,785,
 D1,gemini-3.5-flash-lite,130000,61880,117000,83200,old,FAIL,3023.64,5736,789,

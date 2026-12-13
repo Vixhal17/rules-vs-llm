@@ -26,6 +26,7 @@ def call_gemini(
     model: str = MODEL_NAME,
     max_retries: int = 5,
     initial_backoff_seconds: float = 2.0,
+    response_schema: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Call Gemini with temperature 0, return parsed JSON, cache by (model, prompt, run_number), and log metrics."""
     _CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -45,12 +46,16 @@ def call_gemini(
         raise RuntimeError("GEMINI_API_KEY is missing or still set to the placeholder in .env")
 
     url = _API_URL.format(model=model)
+    gen_config: dict[str, Any] = {
+        "temperature": 0,
+        "responseMimeType": "application/json",
+    }
+    if response_schema is not None:
+        gen_config["responseSchema"] = response_schema
+
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0,
-            "responseMimeType": "application/json",
-        },
+        "generationConfig": gen_config,
     }
 
     last_error: Exception | None = None
@@ -61,8 +66,8 @@ def call_gemini(
         response = requests.post(url, params={"key": api_key}, json=payload, timeout=60)
         latency_ms = round((time.perf_counter() - start) * 1000, 2)
 
-        if response.status_code == 429 or "RESOURCE_EXHAUSTED" in response.text:
-            last_error = RuntimeError(f"Rate limited (HTTP {response.status_code}): {response.text[:300]}")
+        if response.status_code in (429, 503) or "RESOURCE_EXHAUSTED" in response.text:
+            last_error = RuntimeError(f"Transient API error (HTTP {response.status_code}): {response.text[:300]}")
             if attempt < max_retries:
                 time.sleep(backoff)
                 backoff *= 2
