@@ -1,0 +1,4 @@
+mode,problem_type,sample_rows,damaged_rows,clean_rows,row_recall,false_alarm_rate,latency_ms,input_tokens,output_tokens,rows_per_sec,est_cost_per_1m_rows_usd
+row,type_descriptor_mismatch,40,20,20,0.800,0.000,2971.3,2679,438,13.46,47.47
+row,status_resolution_contradiction,40,20,20,1.000,0.000,2949.8,2441,700,13.56,62.06
+row,fake_pii,40,20,20,0.700,0.000,2245.2,3055,138,17.82,31.54

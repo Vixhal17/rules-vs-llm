@@ -56,6 +56,11 @@ User message (English / Hinglish)
        deterministic calculation + full statutory clause trace.
 ```
 
+Why:
+- Arithmetic by rules: the engine was correct and identical in all 30 repeat runs; live Gemini was correct in 0 of 30.
+- LLM only for reading text: the parser scored 51/52 with 0 false calculations on its own test set.
+- Not compiled code: reviewed FY 2024-25 code passed, but the FY 2025-26 recompile needed fresh fixes (45 old-regime failures).
+
 ## 4. Next Budget Rollout Checklist
 
 1. Add a new `rules/fyXXXX_YY.yaml` with a `source` citation on every value (zero Python engine code changes expected).
@@ -70,3 +75,4 @@ User message (English / Hinglish)
 - **Parser tuned on its own test set:** `salary_source_count` and `salary_period` were added after inspecting `P42` and `P35` failures in `descriptions.csv`; no held-out evaluation set was run.
 - **AI-written test generator & official check scope:** `tests/generate_cases.py` was generated independently without reading `engine/` or `rules/`, and the `24` rows in `official_checks.csv` cover **tax on taxable income only — not deductions**.
 - **Unmeasured items:** 10-run determinism for unedited `v1` and `parser/parse.py` was **not measured**.
+- 30 cases were checked on the official calculator, all FY 2024-25. FY 2025-26 anchors were worked out by hand and not verified there.

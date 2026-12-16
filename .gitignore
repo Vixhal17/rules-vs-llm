@@ -6,3 +6,4 @@ __pycache__/
 .pytest_cache/
 project_a/llm/cache/
 project_a/llm/logs/
+project_b/data/
