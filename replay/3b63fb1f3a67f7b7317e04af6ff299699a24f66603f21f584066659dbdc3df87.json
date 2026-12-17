@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:45+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "3b63fb1f3a67f7b7317e04af6ff299699a24f66603f21f584066659dbdc3df87",
+  "latency_ms": 2018.57,
+  "input_tokens": 82,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid pair because complainants frequently use general catch-all descriptors when reporting miscellaneous unsanitary conditions.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vUXCpw6MP5fIEWkGH8YsgA9OvdGYxONwYIr9vOKJL4MVlJLA2LPvqaY/uUWCRt0LYKoL51yoG03y9i99uK3gamsWfXdak3xjAyTKlQ2tNaTriTLBOqdOAvi71515us+rDHohUrdtXUkpkpDIKUbGdGsA/gvcscaW5OQdffdh77CB0RxQeYp8AVGhbacuMGLfbRW2B9FWYyAxpOZD0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "EZIea6H7MN27g8UP0oTvgA4"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid pair because complainants frequently use general catch-all descriptors when reporting miscellaneous unsanitary conditions."
+  }
+}

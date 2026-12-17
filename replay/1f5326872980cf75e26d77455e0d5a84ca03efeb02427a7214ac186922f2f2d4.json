@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-12-13T17:03:59+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "1f5326872980cf75e26d77455e0d5a84ca03efeb02427a7214ac186922f2f2d4",
+  "latency_ms": 2063.87,
+  "input_tokens": 464,
+  "output_tokens": 223,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"unstated\",\n  \"ambiguities\": [\n    \"Salary is stated as a range between 12 and 15 lakh, so a single exact value cannot be determined.\",\n    \"Salary period is not explicitly stated.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sUpB43seFgMKn6FCqfIuQ4LZ7lhwPQLYbx19b229y8Aqt5vC6MGXG/N2b4PMChxvENTXN8etn2FO0RrQGRSnkS2UZROjV9IQ/qzzdeg/U/biqNDcpV6s6YwfUGZDhFZ3qbgMzbiB9KIzpuCnhZm86mwUN5DIaXAvPdZykZkZlq5o/gcwfa2h9+mN2NdEE+ZKhaZBIlw1M3XI5vrG4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 464,
+      "candidatesTokenCount": 223,
+      "totalTokenCount": 687,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 464
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "poIea7a9Ooaz0r4PwcmNeQ"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "unstated",
+    "ambiguities": [
+      "Salary is stated as a range between 12 and 15 lakh, so a single exact value cannot be determined.",
+      "Salary period is not explicitly stated."
+    ],
+    "contradictions": []
+  }
+}

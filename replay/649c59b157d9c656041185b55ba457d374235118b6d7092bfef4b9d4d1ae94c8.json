@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:48+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "649c59b157d9c656041185b55ba457d374235118b6d7092bfef4b9d4d1ae94c8",
+  "latency_ms": 1679.65,
+  "input_tokens": 81,
+  "output_tokens": 45,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid NYC 311 complaint type and descriptor combination used for reporting issues or complaints regarding for-hire vehicle companies.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uu1rXXpj9VQuS7zvkN2YiBPE1Z8JZ9tAXwLNnZuHbxEQwtKNmsxCafuvfRnWSCPu5aMbWAFSwXpmNQQG/pAyydHiHCwYIxtT3Et0o6FKa0ElfUkfApnVx6P4PuHz054q5+W8man0HNP6EzwOQdThwOEcnXTlto18KhYDZEcbZ/JJoOAYoFyxFXsFzKn1vpRKx4uwEh0BmqhAcB0pA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "cJAea5b0IPzXjuMPnMu_iAQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid NYC 311 complaint type and descriptor combination used for reporting issues or complaints regarding for-hire vehicle companies."
+  }
+}

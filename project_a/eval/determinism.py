@@ -14,7 +14,7 @@ from project_a.llm.client import MODEL_NAME
 from project_a.llm.query_calculator import build_prompt, query_tax_with_llm
 
 RESULTS_CSV = Path(__file__).resolve().parent / "results_determinism.csv"
-CACHE_DIR = Path(__file__).resolve().parent.parent / "llm" / "cache"
+CACHE_DIR = Path(__file__).resolve().parent.parent.parent / "replay"
 RUNS = 10
 LLM_RUN_OFFSET = 100  # fresh run numbers 101..110 so nothing is served from prior run_number=1 cache
 

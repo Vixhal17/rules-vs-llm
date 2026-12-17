@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:54:39+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "882c978ea1bec7e896dbb62248e6b2573577a8dc07fd0292d84657ea422db64e",
+  "latency_ms": 2879.25,
+  "input_tokens": 15631,
+  "output_tokens": 84,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"lat_lon_swapped\"\n  ],\n  \"flagged_row_ids\": [\n    \"641\"\n  ],\n  \"reasons\": [\n    \"Row 641 has latitude and longitude values that are swapped, placing a New York coordinate into negative longitude range for latitude.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vBAdgGgW+lkKXE14mhoWCBhFTArwqc1ZpysdjQCD1JkqG9iic/+Eop8yUpUPUcGiIE6krpwI76E4ban2u/Ei45DokaOMZS2f/vY2UiE3bjUPMsp7JZbg/FInf8no+hzww6aq3dc+BldKHtrjSaN4bMMNjAhF6DB+nT0aD6umSSPcYxAoNhCzo//RJhABL5s4swfFOv4ivhEq09lrU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15631,
+      "candidatesTokenCount": 84,
+      "totalTokenCount": 15715,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15631
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ho4ea9mQKerWz7sP-7vngQw"
+  },
+  "parsed": {
+    "problems_found": [
+      "lat_lon_swapped"
+    ],
+    "flagged_row_ids": [
+      "641"
+    ],
+    "reasons": [
+      "Row 641 has latitude and longitude values that are swapped, placing a New York coordinate into negative longitude range for latitude."
+    ]
+  }
+}

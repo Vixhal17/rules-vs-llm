@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:18+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "dff1ab8826067d9eeef202360167a148a814540796792b107f175d253fc74830",
+  "latency_ms": 2007.78,
+  "input_tokens": 85,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Consumer Complaint is a standard complaint type used for issues involving local businesses like barber shops, beauty salons, and nail salons in NYC.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sCJogsf/u4IakLoagBPzvauJ7mwTVtQZNXAAVZ0cA/YJXTCbZ8Rm9XcuxHc8ChQrTTn3cgyjgZ7sUICvfJvpIlYMsppyffpfpQkLpmQSzBNWzrBcksxZ21JqQ476b+/bt74TaKwHF1keI/f7Aoq6dIUG4H+xmv8dQD67b9h0c4uRRJc81X8QViCfQj7gLLrBRWqEp9gSjYj/0RrA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 85,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 129,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 85
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ypAea7Y6sbni3g_FpfTIAg"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Consumer Complaint is a standard complaint type used for issues involving local businesses like barber shops, beauty salons, and nail salons in NYC."
+  }
+}

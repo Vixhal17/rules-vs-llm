@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:18+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "aa522ebe7aab0aa9a17f6ffe766d9751a90ddf36eb8377cf0f631223f49cc2e2",
+  "latency_ms": 1484.89,
+  "input_tokens": 87,
+  "output_tokens": 53,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The DOOR/WINDOW complaint type relates to issues with building doors and windows, whereas a Lead Kit Request is specifically for testing lead paint hazards rather than structural window or door defects.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vEm57Vc8II7+AY7Sy0Xnqf27YybjjPMqt/SAAoRZzT5+EDW6G7pjTSsSHbMvxYqpuGj3NKTVkNGfpqgZLgp0LS+RmVgLKWSA6Auj0PJKd2n3DlV4evTRIQazF2k2RgRBepwB4svxO4AQDqz2jVHrZN6WX2FkvOggAaPg1aNmxibchlf21i8opt7ixz5FlL68RM8CMN6y6mySMsm/4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 87,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 140,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 87
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "upEea8WdHfqn694PntKvyQ8"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The DOOR/WINDOW complaint type relates to issues with building doors and windows, whereas a Lead Kit Request is specifically for testing lead paint hazards rather than structural window or door defects."
+  }
+}

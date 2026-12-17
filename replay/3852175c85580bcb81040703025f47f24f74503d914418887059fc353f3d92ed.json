@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-13T17:53:33+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "3852175c85580bcb81040703025f47f24f74503d914418887059fc353f3d92ed",
+  "latency_ms": 2182.88,
+  "input_tokens": 15686,
+  "output_tokens": 85,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"null_spike_one_agency\"\n  ],\n  \"flagged_row_ids\": [],\n  \"reasons\": [\n    \"DOHMH exhibits a null resolution rate of 12.0% and TLC exhibits 14.3%, indicating a significant null spike in resolution descriptions for specific agencies.\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3ssfuZCKuQAiOC6mly8svAwKukb8KAK+22yysxCqPlbwqcCmcusKC6XyQCBVsxgx3qIbbZBXH/4JzJeNN1g4GkbaClaQu6wxjVIPk09c73s1Q/7p3dWt4U5P38gryiYk0LhKTAlV4Wc8OkI3nGY+9VDn5tbKqi9E5mhLbH2m37ToeVlDH8iBG6tiDGIIoTz6SD8ko1Zfh6j0WFqdg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15686,
+      "candidatesTokenCount": 85,
+      "totalTokenCount": 15771,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15686
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "RY4ea4fWBf3i694Px56rUQ"
+  },
+  "parsed": {
+    "problems_found": [
+      "null_spike_one_agency"
+    ],
+    "flagged_row_ids": [],
+    "reasons": [
+      "DOHMH exhibits a null resolution rate of 12.0% and TLC exhibits 14.3%, indicating a significant null spike in resolution descriptions for specific agencies."
+    ]
+  }
+}

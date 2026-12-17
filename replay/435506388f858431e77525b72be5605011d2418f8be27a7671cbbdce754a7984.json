@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:47+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "435506388f858431e77525b72be5605011d2418f8be27a7671cbbdce754a7984",
+  "latency_ms": 1695.3,
+  "input_tokens": 83,
+  "output_tokens": 33,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor describes construction noise, which is unrelated to a damaged tree complaint.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vW5UmrKparv83V7Tgv9si/nEDm7Bq0yEGSiiLAKSvgUsuuFd7Cvtubq0avCveM7huQGKrvKMmmSY3OBfOEw2DZ56R6OadOGE7YoqW7aEU1FW3vsi76RJ9Z9LP1TAyiL7txI1TrioGVrajG2/6Oe/VEEyag9LgmAGYSH5nLD7Al1y0L0THa5h52VdV05zxkMLj4wra+ssVgLTkYRtw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 33,
+      "totalTokenCount": 116,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "E5Iea5OwHue-4t4P1a2VyA8"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor describes construction noise, which is unrelated to a damaged tree complaint."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-16T19:19:11+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "0d2c5b63c7d38639b5b7fcbd91a3aaab0b4c256d1b5671b0c7cee7bf2b20e146",
+  "latency_ms": 2494.55,
+  "input_tokens": 201,
+  "output_tokens": 271,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"A sidewalk display can cause obstruction on a pedestrian walkway, which is a standard NYC 311 complaint type and descriptor.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Standing water is typically related to street or catch basin conditions, whereas water at a building foundation is usually handled under plumbing, structural, or basement-related categories.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Green taxi drivers can receive complaints from non-passengers, such as pedestrians or other motorists, making this a valid pair.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"Mosquitoes complaints commonly use descriptors related to a large number of mosquitoes or standing water breeding sites.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": true,\n      \"reason\": \"Hazardous materials complaints properly encompass unsafe chemical storage issues.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vk0V8HBTmVLo43cc2/xawHXIyJqpKkninCSmnCCgof/qs0Hh2hWgwi2X/lucq+LQT0sr9fHTkK3B8xwCODErzF7ENC46kEeDeJepZsytVcU5xvbTOq8e9r/cnqobVsYBxXT6lYH0U+t/5xTpCQ1sGF/nGG1aXd6tVS7Y+iyQ5Brl3c9vJ5hAfcgFKAoq7fwT2XeFludVuCAlLyHH0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 201,
+      "candidatesTokenCount": 271,
+      "totalTokenCount": 472,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 201
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "_JYia-T4MMvb4t4PvaikkA0"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "A sidewalk display can cause obstruction on a pedestrian walkway, which is a standard NYC 311 complaint type and descriptor."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Standing water is typically related to street or catch basin conditions, whereas water at a building foundation is usually handled under plumbing, structural, or basement-related categories."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Green taxi drivers can receive complaints from non-passengers, such as pedestrians or other motorists, making this a valid pair."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "Mosquitoes complaints commonly use descriptors related to a large number of mosquitoes or standing water breeding sites."
+      },
+      {
+        "id": 4,
+        "valid_pair": true,
+        "reason": "Hazardous materials complaints properly encompass unsafe chemical storage issues."
+      }
+    ]
+  }
+}

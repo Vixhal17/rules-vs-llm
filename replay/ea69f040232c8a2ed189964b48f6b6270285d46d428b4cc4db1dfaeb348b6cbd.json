@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-12-13T17:56:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ea69f040232c8a2ed189964b48f6b6270285d46d428b4cc4db1dfaeb348b6cbd",
+  "latency_ms": 2868.88,
+  "input_tokens": 15568,
+  "output_tokens": 81,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"status_resolution_contradiction\"\n  ],\n  \"flagged_row_ids\": [\n    \"8\",\n    \"313\"\n  ],\n  \"reasons\": [\n    \"Requests have a status of Closed while their closed_date is null, creating a contradiction.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uNXeu++lax9p4lLxqoKwBgI14zxBOCdRIf5sSX2y8syy6mI3N11JMvPa2G0iz5bgoVVrZgYjRCA/nsH4SSLKcUWMv2MX3+kb9BGoyzq/PNdnMlDdofXiPhyXSdCBSgOFKIKvMqcDGTjv7p1ThT8vm843cl0mYSI1WNMDEZrIyEyvRUa6e8kgAC0b48YR8KcEyc9C3XdtaU/W+y8nM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15568,
+      "candidatesTokenCount": 81,
+      "totalTokenCount": 15649,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15568
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "9I4ea_PML9Gw694PkOXi6Ac"
+  },
+  "parsed": {
+    "problems_found": [
+      "status_resolution_contradiction"
+    ],
+    "flagged_row_ids": [
+      "8",
+      "313"
+    ],
+    "reasons": [
+      "Requests have a status of Closed while their closed_date is null, creating a contradiction."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:09+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "6da30c3e85df05f9d69320ad841da55f519fd5147cf5f4660b82b88258958465",
+  "latency_ms": 1866.22,
+  "input_tokens": 86,
+  "output_tokens": 53,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Issues with a building's bell, buzzer, or intercom system can sometimes be reported to the police as a non-emergency matter if it involves building security or harassment concerns.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vb+eYdVdIv8kCT6JtIPVw2V95LLGg0PEuTH9lTCeg5F8ZHjnhh5Cj0RAC1qTPeR1gqXQeyGRgfi+ackGFvswv7lZUj7gnRONn5rd2LL5XeRTgoFQbpcIjovydd55lgUbsxmWovXjll1Tp2i1gshNrFwChyGOKSEfJUHj0A3Ghba7djCu+Nx/6ECwsRXV19TKCazGx4ph7AJ5s7fQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 86,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 139,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 86
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "sJEea_j-PNLcqfkPvoeiwAY"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Issues with a building's bell, buzzer, or intercom system can sometimes be reported to the police as a non-emergency matter if it involves building security or harassment concerns."
+  }
+}

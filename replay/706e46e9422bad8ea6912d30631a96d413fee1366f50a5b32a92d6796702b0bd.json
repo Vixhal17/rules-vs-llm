@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:02+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "706e46e9422bad8ea6912d30631a96d413fee1366f50a5b32a92d6796702b0bd",
+  "latency_ms": 1553.0,
+  "input_tokens": 90,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Air quality and vehicle idling descriptors are unrelated to the Noise - Residential complaint type, which typically deals with loud music, talking, or barking dogs.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uBr54pa6iu74RNyMmxsyR2Vdu7McdbzCw+reUDpWob7aUYQTE79lF/MVinp2xamEd2LOumBl8mKrGcq/SSVB7chBXVjA/gxsjZ63XCV+EPPDgwOvsa/oP5/cAPfr9kJnYpnsVBi61sPeslupyuPTGfsoCyXcTrNaYGr4W7hX0WMd5754rvv5dnJLxY2jhyFn11Zm+Ajc8EVzX+aw=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 90,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 138,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 90
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "IpIea-HCBOb4694PufSL6AU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Air quality and vehicle idling descriptors are unrelated to the Noise - Residential complaint type, which typically deals with loud music, talking, or barking dogs."
+  }
+}

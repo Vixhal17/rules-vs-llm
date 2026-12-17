@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:46+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "538c6e57d10bb0457fa6fc296138faa76a420223285d0b6f30b19f9f8b577c74",
+  "latency_ms": 2035.24,
+  "input_tokens": 326,
+  "output_tokens": 198,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 62,\n  \"parents_age\": null,\n  \"gross_salary\": 1000000.0,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Contradiction in age: user initially stated 28 years old, then corrected to 62 years old.\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3trNBZLXqfoBWY+CTvOwviu/dBqJfG2WRpv9g39gKkNeVMi+5+ezPDtIJSlL1pwAk8bQbTiFFd8303E3LGHhS0AmsuWRMIaRfvnuVuJXVbLQ0w1L59EL4BCHkJ+fGGTQN2NR0GMX+MJU77tceZ52jR+VL0FEEllU0J/eUETpZoR2dQG84YCDAMs9Qg0J3FQv8Rma4Tg+OH1Zftj4A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 326,
+      "candidatesTokenCount": 198,
+      "totalTokenCount": 524,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 326
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "QoAea80k1LLr3g-y2NTJBA"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 62,
+    "parents_age": null,
+    "gross_salary": 1000000.0,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [],
+    "contradictions": [
+      "Contradiction in age: user initially stated 28 years old, then corrected to 62 years old."
+    ]
+  }
+}

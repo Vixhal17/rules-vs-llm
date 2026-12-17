@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:20+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "fef2b3f3269a61716d02983076c9eafac2adcbd8f3e189637360725bbde3e3d3",
+  "latency_ms": 1698.9,
+  "input_tokens": 80,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Branch Cracked and Will Fall' relates to tree maintenance, whereas 'Illegal Parking' pertains to traffic and vehicle violations.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t+TEHC4bgGW0EGqTUCnKS9fMS8UB4VEb4Vh/DIGt9bM8hzmEEjN//imZYrjJcMP9NyWFgurxNv6XdHMnWBagrH2xNs/Coae1t1UYo3UNS8YgVLdboyeKpIWRqv0enttzEKT3ZH+iWukwnc7IhWyv2dq4aED0dqRIoYWFOJQkD2jeMOjhDHcElW3GmJIDU+sBoBfKDbLczedpvmESI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "vJEea5-eEu31694P0MaJ0Ag"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Branch Cracked and Will Fall' relates to tree maintenance, whereas 'Illegal Parking' pertains to traffic and vehicle violations."
+  }
+}

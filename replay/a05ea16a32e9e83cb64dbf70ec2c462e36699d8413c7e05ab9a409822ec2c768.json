@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:21+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a05ea16a32e9e83cb64dbf70ec2c462e36699d8413c7e05ab9a409822ec2c768",
+  "latency_ms": 2195.73,
+  "input_tokens": 78,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Consumer Complaint is a broad category used for various business-related grievances, and Hotel or Motel is a plausible descriptor for issues concerning lodging establishments.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sCs2WvXVAUYpjuFJ9bixChEa2bHg0g7tsWZrT7sdnprwxTfXQo/wdLtpl+v/v9nlNmQbOwkB76RCJJqNETK9M9Xu0oXDtql25ZY1O9ec9X5bVYLJhjCsapYRCeMm2Z48Se9e91dRB07p9rlcBIx2yrI9SR53mOdWyz3xoOTd59qwIga2oZSqFwy2r1xfZsgElwis+X5wNAm/WlCA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "VZAea-GuC7_AjuMP35eo2AE"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Consumer Complaint is a broad category used for various business-related grievances, and Hotel or Motel is a plausible descriptor for issues concerning lodging establishments."
+  }
+}

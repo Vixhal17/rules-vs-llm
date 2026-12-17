@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d902c992c218ef7294c63a50991454b9d228512d2c2e38114a4f8401e0396dcd",
+  "latency_ms": 1743.11,
+  "input_tokens": 81,
+  "output_tokens": 31,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"License plate issues are not related to Missed Collection service requests.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s1Mwr6KCWblzWkDq8MYi0oV1a2Mw0z7FTFh3DmjLq1re7Vg59R/bvRkD67Gp+yvJ3ekRIJnIhdYOaUC/Op5xUTXoRmTFq0JVrDb26TeVkQdLsxOG+pGe+5wiHq3D+B7TtSoEdCBIgj3yogZENlolbaIaAq2cz675LGpRi5O5XTqBV5ysEJJpWCDe1XO89jDlv2MOVJs9D7DODci78="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 31,
+      "totalTokenCount": 112,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "sJIea-jXNeCx694P-6mK0Ao"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "License plate issues are not related to Missed Collection service requests."
+  }
+}

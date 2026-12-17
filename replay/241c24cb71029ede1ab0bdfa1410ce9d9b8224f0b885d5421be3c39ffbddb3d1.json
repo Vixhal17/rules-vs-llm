@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:15+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "241c24cb71029ede1ab0bdfa1410ce9d9b8224f0b885d5421be3c39ffbddb3d1",
+  "latency_ms": 2123.03,
+  "input_tokens": 87,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Plumbing complaints are related to building maintenance and are not associated with vehicle or parking violations.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3t5wDL7Y/o+UYZHOaYBi0uVbLnetiFP/mMkeyjmZO4VTPUgQoLZz6923dSLyy2p/ndrPs+FgGWEkEKbpSXydXDRYItLZmeejFhKzfvlvUaKhfmRQsQhmYfyu1x5CZ2D/mhsQLfW0QOeduc+qiGPA3THQoGL2XbC1YxjE/TusK5UyfSgtXaTCEkUI2XlNSedWa1cZoIrmvYusSDhZw=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 87,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 87
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "t5Eea_DxAant4-EP89ChkA4"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Plumbing complaints are related to building maintenance and are not associated with vehicle or parking violations."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:21+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d6e2db8d34a44c4c5ca056efb13298a543c3266d4f7c29158f49c1b5760e6242",
+  "latency_ms": 1460.73,
+  "input_tokens": 76,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The obstruction complaint type typically refers to blocked streets, sidewalks, or driveways rather than an animal like a cat.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uagtvF7IGrh49eC1hkw8aoYhaySl0IlUrT9pDpbKdGSUmyn9R3rIq8F4VbjSZNOK7BgEdWDjzGxMH8IF2J5XiP/sYDRsz8rstyAYiEDgoEkQcc/ne91HLle8Qa+u45MeTCnlxX9fyxvdQksR7R6i7k+jGyGdC0aGqTGAGVzvhoCiTYTdB3QLE2qlxErVNE0jotPUqDY0zBvC+80wM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 76,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 76
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "6ZIea-HNGNbu1_oPoOy4mAQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The obstruction complaint type typically refers to blocked streets, sidewalks, or driveways rather than an animal like a cat."
+  }
+}

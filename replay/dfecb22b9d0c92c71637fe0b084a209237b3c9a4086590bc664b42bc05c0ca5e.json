@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:31+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "dfecb22b9d0c92c71637fe0b084a209237b3c9a4086590bc664b42bc05c0ca5e",
+  "latency_ms": 1527.17,
+  "input_tokens": 80,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Condition Attracting Rodents is a descriptor typically associated with Sanitation or Health complaints, not Illegal Parking.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sFhRZnnTZbJKyotdFbF+p5KwERtQUPDF8EII3x/QpiMOSKmtZdWCm95TJGvCizUhDtexNUg860TM28G+LkxetpSxDjEcvoziCWdhz/MR7BvbsIdlgRMIYQvsI+C3q4vDemnkO0VhEQU/W88LzdWTK4MUxTVocGoT/znHvy4xd8tBbtGMinD5SeQOK1c/SrVq1Et2+22vkarZx+Xg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "epIea8-aPKW84t4Py4GIgAI"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Condition Attracting Rodents is a descriptor typically associated with Sanitation or Health complaints, not Illegal Parking."
+  }
+}

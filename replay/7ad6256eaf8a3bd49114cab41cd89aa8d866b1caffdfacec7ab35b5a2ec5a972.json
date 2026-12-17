@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:22+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7ad6256eaf8a3bd49114cab41cd89aa8d866b1caffdfacec7ab35b5a2ec5a972",
+  "latency_ms": 1821.22,
+  "input_tokens": 85,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Harboring bees or wasps in NYC commonly involves managed beekeeping activities, making honeybees a valid descriptor for this complaint type.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t6Zzzd+hxAHB80E8uuOlz9uIXknzJgFwMVvs1ZgsThspOS9jrLO6rWwPdRFBbR4d++FfAlLE+5oTzOyqfaHV+a1A3ysEyGiYeA3AcK6qMir3Acgbdk11hTM6edLJkIZITb8XoniYW5+EhKkRJWhLFOhn8gbSOLTKE/TFb7a4Kc4weWeBRmzYBpqkGbKPJRWZ0Xm1H4B8SqqsYZvMA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 85,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 129,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 85
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "zZAea_GRN7nF4t4PkuD_6Ak"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Harboring bees or wasps in NYC commonly involves managed beekeeping activities, making honeybees a valid descriptor for this complaint type."
+  }
+}

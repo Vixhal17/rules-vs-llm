@@ -1,0 +1,156 @@
+{
+  "timestamp": "2026-12-13T16:41:37+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 105,
+  "cache_key": "6a96f96ac26df7aba9c2b1e4b8fb720e373c0e56e6cb4b781b8e058d421e6397",
+  "latency_ms": 3490.27,
+  "input_tokens": 5736,
+  "output_tokens": 916,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 119600,\n  \"old_tax\": 74360,\n  \"recommended_regime\": \"old\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Total Income\",\n      \"amount\": 1425000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Income Tax on Total Income\",\n      \"amount\": 115000,\n      \"clause\": \"New regime slab rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4600,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 119600,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"House Rent Allowance Exemption\",\n      \"amount\": 180000,\n      \"clause\": \"Section 10(13A) and Rule 2A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Deduction under Section 80C\",\n      \"amount\": 150000,\n      \"clause\": \"Section 80C\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Deduction under Section 80CCD(1B)\",\n      \"amount\": 50000,\n      \"clause\": \"Section 80CCD(1B)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Deduction under Section 80D\",\n      \"amount\": 75000,\n      \"clause\": \"Section 80D\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Deduction under Section 24(b)\",\n      \"amount\": 200000,\n      \"clause\": \"Section 24(b)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Income\",\n      \"amount\": 795000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Income Tax on Total Income\",\n      \"amount\": 71500,\n      \"clause\": \"Old regime slab rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 2860,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 74360,\n      \"clause\": \"Computation\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uTUbHSiy6EFfhofGf5fS37VKQ1Msof9o6EAgMs2QsFgD211HHtWa7F0GZK1H7zhKVVhHYqI/Y7La+RZVRH/k74mtbgbjDMcitzfJAZD6KN15vpVBJQYHxsZhMbqfiQR64BtMYHjQW7JLMBQLetX4A0qnNbjtkmhu7iz0Zm11ILvj42nYJFGoCg+TSYqUEa0CyIJBDi1ZJPh2Q+bMU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5736,
+      "candidatesTokenCount": 916,
+      "totalTokenCount": 6652,
+      "cachedContentTokenCount": 2012,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5736
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2012
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Z30ea7PHNrG54t4PxaX0yAI"
+  },
+  "parsed": {
+    "new_tax": 119600,
+    "old_tax": 74360,
+    "recommended_regime": "old",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Total Income",
+        "amount": 1425000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "new",
+        "step": "Income Tax on Total Income",
+        "amount": 115000,
+        "clause": "New regime slab rates"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 4600,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "new",
+        "step": "Total Tax Liability",
+        "amount": 119600,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "House Rent Allowance Exemption",
+        "amount": 180000,
+        "clause": "Section 10(13A) and Rule 2A"
+      },
+      {
+        "regime": "old",
+        "step": "Deduction under Section 80C",
+        "amount": 150000,
+        "clause": "Section 80C"
+      },
+      {
+        "regime": "old",
+        "step": "Deduction under Section 80CCD(1B)",
+        "amount": 50000,
+        "clause": "Section 80CCD(1B)"
+      },
+      {
+        "regime": "old",
+        "step": "Deduction under Section 80D",
+        "amount": 75000,
+        "clause": "Section 80D"
+      },
+      {
+        "regime": "old",
+        "step": "Deduction under Section 24(b)",
+        "amount": 200000,
+        "clause": "Section 24(b)"
+      },
+      {
+        "regime": "old",
+        "step": "Total Income",
+        "amount": 795000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Income Tax on Total Income",
+        "amount": 71500,
+        "clause": "Old regime slab rates"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 2860,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Total Tax Liability",
+        "amount": 74360,
+        "clause": "Computation"
+      }
+    ]
+  }
+}

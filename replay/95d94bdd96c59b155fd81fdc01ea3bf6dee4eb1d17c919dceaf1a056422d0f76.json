@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:39+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "95d94bdd96c59b155fd81fdc01ea3bf6dee4eb1d17c919dceaf1a056422d0f76",
+  "latency_ms": 2375.95,
+  "input_tokens": 371,
+  "output_tokens": 205,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": 40000,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [\n    \"Parents' age is not provided for section 80D deduction limit determination.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vZowO4k51cki90fhg/3LauIXG+e8GABnyEk8d+11K47rFylvDKSq1dgNDpRT+0JdyIyz3la+sEZC1Gxz9S842xoRY0eLGP7Z3Jq/rtJoWCv2uRdPILJMBeDHN6ExTb7HbKuYHSOiCzmH9Az2woDbrW48ADdT94S66q7gWZC3hz2pJFRbqP7i2Hz/l90H3UdvlE4vrM6gMo1YfjCaE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 371,
+      "candidatesTokenCount": 205,
+      "totalTokenCount": 576,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 371
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ooEea6PfGeKm0r4PyuuCwA8"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": 40000,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [
+      "Parents' age is not provided for section 80D deduction limit determination."
+    ],
+    "contradictions": []
+  }
+}

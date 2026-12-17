@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:00:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a62c930bacd7eded97f94b59e5b754f47c9a545f70c3096088b8b145819737b0",
+  "latency_ms": 2566.18,
+  "input_tokens": 79,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The descriptor 'Remove Debris' is a plausible and logical action requested for a 'Wood Pile Remaining' complaint.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3seRd9dt8Gq8Ogj9ROjqpVrre3ZQOVD7WhigfnkEshm3Vb8sm+nH8/9wd1RHkY/IffhI/iukMYkFzqj72Z7rzARSQU6OyDuink3eNc3saxJp+c0Zmwx+h+LY13TqjYK/jNWA7uoVkEXvlGXrFm3nodKL80bOP3CZz20KlL5750vR/Pki+zq+bHfGZApLqatsLGKOhPrc7DUuirK9A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "4o8ea7SvD-D9jNAP_5jb6AI"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The descriptor 'Remove Debris' is a plausible and logical action requested for a 'Wood Pile Remaining' complaint."
+  }
+}

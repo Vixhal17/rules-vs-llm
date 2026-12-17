@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T16:53:34+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5a487b8253acb5d905cb8245b3561dd80cd3581f3d1dd9b01b8073896382a935",
+  "latency_ms": 1976.36,
+  "input_tokens": 321,
+  "output_tokens": 218,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": 300000,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"City is missing, which is required for HRA calculation.\",\n    \"Basic plus DA is missing, which is required for HRA calculation.\",\n    \"HRA received amount is not specified.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vyXuIqqWolLJxjLDzseBCKlRNCM1x6SYkM4S3Rlrox6Ts1B4+CvoDu3SCZ3xYXygfMLCHxz2IVtaQGW3WnSmar/oLOzig1HUDKH/kcVnczWyDYMbasfnayWKLsm24QN+im0MAKl1Fben+00C+61N99j8pkCyOiEYDH+BL6fJNb1FFkLD+CdwdPN9DC80gBGErks98lZl1jhWqcaCU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 321,
+      "candidatesTokenCount": 218,
+      "totalTokenCount": 539,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 321
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "NYAea5rYJLXn694Put7zoAw"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": 300000,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "City is missing, which is required for HRA calculation.",
+      "Basic plus DA is missing, which is required for HRA calculation.",
+      "HRA received amount is not specified."
+    ],
+    "contradictions": []
+  }
+}

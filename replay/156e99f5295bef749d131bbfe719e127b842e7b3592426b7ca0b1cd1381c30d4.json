@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-12-13T17:53:21+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "156e99f5295bef749d131bbfe719e127b842e7b3592426b7ca0b1cd1381c30d4",
+  "latency_ms": 1820.91,
+  "input_tokens": 15597,
+  "output_tokens": 29,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [],\n  \"flagged_row_ids\": [],\n  \"reasons\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3ut+wuIu/isULuz/IAVNHjTTPnmMouwe1UMSzTPDYr4kxNed0vK8LZbzS0RL/wd/J9c8noAGEa1zC2Xw6PG2O+K6mCsyy/TRNv4fj3RHoIiY9rn5iqR+IQ0Moy7V+RBUhXFl0z+aNcM3Cz/B4zsA2BTLtUb6Xu1rZQzvAMj3WyDHczLDhDcWPIo1P+c4ltWrEM7IKqHEmvMd9jejA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15597,
+      "candidatesTokenCount": 29,
+      "totalTokenCount": 15626,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15597
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "OY4ea_TRCPCwmNMPtpKM8QM"
+  },
+  "parsed": {
+    "problems_found": [],
+    "flagged_row_ids": [],
+    "reasons": []
+  }
+}

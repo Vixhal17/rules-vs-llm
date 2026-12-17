@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-12-13T17:54:23+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "446a0fb337375cb1e915204bf03a6a11df5377db4b4d30e6caade66859c34ea2",
+  "latency_ms": 2618.23,
+  "input_tokens": 15483,
+  "output_tokens": 93,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"date_format_switch\"\n  ],\n  \"flagged_row_ids\": [\n    \"985\",\n    \"993\"\n  ],\n  \"reasons\": [\n    \"Some rows use MM/DD/YYYY HH:MM:SS format for created_date while others use ISO 8601 timestamps.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tnLGHU5f71zWpmL9zmzwx9b7hTVBrttPhJLc6ORmTiMCAWylFUXbyplRaZeZhorQgs8TFOOvEGFyK9JytYShgD8EKvw9oFFmJQnm7VL7vu4qvTjC87v6bSdnNEi1zCjF0J66LdWj5ZxHzz1nXlKrOvezhHh5KdOmRNNW4PFJhz+r1MU9D3PVHqd1ddhmz2opyxjzCFDd/Q/W7Tgt4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15483,
+      "candidatesTokenCount": 93,
+      "totalTokenCount": 15576,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15483
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "do4ea7vQKebh694PvIK0iAU"
+  },
+  "parsed": {
+    "problems_found": [
+      "date_format_switch"
+    ],
+    "flagged_row_ids": [
+      "985",
+      "993"
+    ],
+    "reasons": [
+      "Some rows use MM/DD/YYYY HH:MM:SS format for created_date while others use ISO 8601 timestamps."
+    ]
+  }
+}

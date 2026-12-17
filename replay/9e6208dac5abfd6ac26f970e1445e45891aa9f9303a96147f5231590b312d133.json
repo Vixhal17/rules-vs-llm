@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:14+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "9e6208dac5abfd6ac26f970e1445e45891aa9f9303a96147f5231590b312d133",
+  "latency_ms": 1764.27,
+  "input_tokens": 81,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Scale Dealer or Repairer' relates to weights and measures inspection, which is unrelated to vehicle noise complaints.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tkE+ylfI90SMI7Tf1b+8edt+7QGqS40zOBvZGTsZ6RaW73DgO7SfJIpKO+Rqlp9VioPj5nMBTMHHKjUqBYITR/f3sVzZ/Vm1G1k3GiiV06pzC2igVZrr/CRJr4WoRRhFvFJ0Uc4TvL3aXzdZcU2SzDxPYrSZUkV5zPBpQa0nO5RmbKgnO/c0z9emMQFH9DVvXJ+ng3v/aRQJ8nPA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "8pEea_mMBqCzz7sP3oK2uQY"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Scale Dealer or Repairer' relates to weights and measures inspection, which is unrelated to vehicle noise complaints."
+  }
+}

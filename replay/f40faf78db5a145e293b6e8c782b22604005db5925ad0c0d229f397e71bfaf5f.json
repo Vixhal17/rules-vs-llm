@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-13T17:54:20+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f40faf78db5a145e293b6e8c782b22604005db5925ad0c0d229f397e71bfaf5f",
+  "latency_ms": 2362.5,
+  "input_tokens": 15659,
+  "output_tokens": 126,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"date_format_switch\",\n    \"status_resolution_contradiction\"\n  ],\n  \"flagged_row_ids\": [\n    \"980\",\n    \"987\"\n  ],\n  \"reasons\": [\n    \"Row 980 uses an inconsistent date format (MM/DD/YYYY HH:MM:SS) compared to the standard ISO format used elsewhere.\",\n    \"Row 987 has a status of Closed despite having a null closed_date.\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3ugjT1mSNoDE4cTFPeUP+WQi0Q7T1vVQ5JYN1PA+E6LozCRZuOYFmZGL7h/JigrH3W2dcaaXpo870Vz2NeMCrGWzH6PT9+NPGJvrDq/Z85rYdkW3fGUog3WzxWGBotkl5nhkVNv3wC5/qmUId4JnjW/3Y9KqXy2+OtaZzeQ/275ReFYbA7b7dlksAeQm3TK5hjf2hJm+AhQJVYDow=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15659,
+      "candidatesTokenCount": 126,
+      "totalTokenCount": 15785,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15659
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "dI4ea_uWB5mWjuMPkcKLqA4"
+  },
+  "parsed": {
+    "problems_found": [
+      "date_format_switch",
+      "status_resolution_contradiction"
+    ],
+    "flagged_row_ids": [
+      "980",
+      "987"
+    ],
+    "reasons": [
+      "Row 980 uses an inconsistent date format (MM/DD/YYYY HH:MM:SS) compared to the standard ISO format used elsewhere.",
+      "Row 987 has a status of Closed despite having a null closed_date."
+    ]
+  }
+}

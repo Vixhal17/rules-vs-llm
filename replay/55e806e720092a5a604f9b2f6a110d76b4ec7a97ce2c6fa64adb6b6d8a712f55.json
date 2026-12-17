@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:11+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "55e806e720092a5a604f9b2f6a110d76b4ec7a97ce2c6fa64adb6b6d8a712f55",
+  "latency_ms": 2090.23,
+  "input_tokens": 80,
+  "output_tokens": 45,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Playing in Unsuitable Place' corresponds to the 'Homeless Encampment' complaint type, not 'Dirty Condition'.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vssbtBoRJ003R6M0t8Igj5islfWQ2cjhH8gsv118i9nbsFLA2IM56RPKegrVCT4Pj1U2egaIKPv4L07w3E/1d8Gi9wA1kFsy34esB/KAPQsjGJ38O5fsUn6ceRLApCYCoPO26x9yEXXQnCAwWXLBS4bUAal0y12jboWe40xby8FI+yf6w/4JELGEcK/wG/9IZrx93eGcbQ2NHNqu4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "spEea6uiOdGw694PkOXi6Ac"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Playing in Unsuitable Place' corresponds to the 'Homeless Encampment' complaint type, not 'Dirty Condition'."
+  }
+}

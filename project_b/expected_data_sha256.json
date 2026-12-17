@@ -1,0 +1,6 @@
+{
+  "file": "project_b/data/nyc311_2023_sampled.csv",
+  "sha256": "96c62a518c9728be3110f1cc86d04d517f54eed325c81522263a10337a3ed44c",
+  "total_rows": 49920,
+  "download_date_utc": "2026-12-13T12:07:37.243547+00:00"
+}

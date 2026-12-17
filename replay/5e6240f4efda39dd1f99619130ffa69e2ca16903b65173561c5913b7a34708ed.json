@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-13T16:40:07+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 102,
+  "cache_key": "5e6240f4efda39dd1f99619130ffa69e2ca16903b65173561c5913b7a34708ed",
+  "latency_ms": 3683.47,
+  "input_tokens": 5580,
+  "output_tokens": 487,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 0,\n  \"old_tax\": 27300,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 700000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Income\",\n      \"amount\": 25000,\n      \"clause\": \"New regime tax slab rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 25000,\n      \"clause\": \"New regime section 87A note\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 0,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 725000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Income\",\n      \"amount\": 26250,\n      \"clause\": \"Old regime tax slab rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 1050,\n      \"clause\": \"Health and Education Cess\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v3m4g2X5Y7kJd8SBZIiQFVT2aFwjmyq3dJiIVnPP2H0jOsAvN69DJ7+/9l5buZAOqtLjvT2tDV6aW8YCEibaa2zHciRJ6Fp+RNSRANPGQSbrscXmvAYYnSFKdEAvo8RtVKKFMyXVV7+JErRkHgZg0KwReTflCO18h6PeNqvvUU2ZWXHpWQlRKpSeTBNDqtUHBHPgU6Y6XxGzX+oXw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5580,
+      "candidatesTokenCount": 487,
+      "totalTokenCount": 6067,
+      "cachedContentTokenCount": 2011,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5580
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2011
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "DX0ea_q7K5vF4t4Pv4ykgAc"
+  },
+  "parsed": {
+    "new_tax": 0,
+    "old_tax": 27300,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Taxable Income",
+        "amount": 700000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Income",
+        "amount": 25000,
+        "clause": "New regime tax slab rates"
+      },
+      {
+        "regime": "new",
+        "step": "Rebate under section 87A",
+        "amount": 25000,
+        "clause": "New regime section 87A note"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 0,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Taxable Income",
+        "amount": 725000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Income",
+        "amount": 26250,
+        "clause": "Old regime tax slab rates"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 1050,
+        "clause": "Health and Education Cess"
+      }
+    ]
+  }
+}

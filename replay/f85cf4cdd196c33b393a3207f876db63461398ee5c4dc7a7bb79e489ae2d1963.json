@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:20+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f85cf4cdd196c33b393a3207f876db63461398ee5c4dc7a7bb79e489ae2d1963",
+  "latency_ms": 1682.24,
+  "input_tokens": 76,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Trash is a primary attractant and breeding ground for rodents, making it a very common and plausible descriptor for rodent complaints in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uiQhb0+u7PxIwuVv4dM9PUZORgW/gdb8q+Io99WmV0O4UVgE8Y6yWHHlpJe1CUMtateiQ/Q9YNKUWfYeWsSVwKXZtNQwCnAoI3IhJ+cjyYkXlQkW0yCF+zhqwUYKv+89L4eNMfA1DK8BSIb9u/XB2RPF0K7sMMQjZMQU/Chbv1kfbrFJcZ099tOuRwAbc+n2HcL+EMjy9GRX77AuQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 76,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 76
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "cJIea8nUMYX9juMPrfDTsAQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Trash is a primary attractant and breeding ground for rodents, making it a very common and plausible descriptor for rodent complaints in NYC 311."
+  }
+}

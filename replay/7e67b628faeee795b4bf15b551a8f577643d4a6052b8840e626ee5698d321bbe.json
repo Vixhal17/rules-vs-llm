@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T17:01:53+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7e67b628faeee795b4bf15b551a8f577643d4a6052b8840e626ee5698d321bbe",
+  "latency_ms": 2212.22,
+  "input_tokens": 473,
+  "output_tokens": 190,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000.0,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"annual\",\n  \"ambiguities\": [],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uPAofPKXOPdLYFKXst3+lVwzouyT4ygzp9pQuuz5XlXzGvcxAUQnd7xpzsHjPTzO2JKPkD+v7qRwRpk8LDs9y6LrMb8bKo4BZrBUO+/j13OLfaO9TRV01P68GpTa6z8CNtSqPGs0AoMjtcySEU3TVwYSosW4tEcNvHfnRgLDWvWwn+nBIF0STnFR3kFeIYy9Bsn0Jw3HIoGyTbcD4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 473,
+      "candidatesTokenCount": 190,
+      "totalTokenCount": 663,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 473
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "KYIea9TQEPS54t4P076C8As"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000.0,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "annual",
+    "ambiguities": [],
+    "contradictions": []
+  }
+}

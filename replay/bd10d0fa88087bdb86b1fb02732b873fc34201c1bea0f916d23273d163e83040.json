@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:22+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "bd10d0fa88087bdb86b1fb02732b873fc34201c1bea0f916d23273d163e83040",
+  "latency_ms": 2008.33,
+  "input_tokens": 79,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Street Light Dayburning is a street lighting maintenance issue rather than an illegal parking complaint.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3stvyXMdB2YRWW2NaEDqIRHVJ5kjDRZIhLoR+8/YP7/FmN+JZpr06eT/P44sxUHGTYbj6F/LgEezlVzdOLRZkX5TF8VSqOFXHFXc9PfFjOd80aFkm3y1tTI2+MhLyh/QGjSA2mnnIyeLy/7WAWN8lJg9/NG3O0QKv8oq6J2twzg+T2rM5BmET9sf09kCMvsIx6vnQ/3jlMC1g0R5Yg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 114,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "cpIea9GWNKnt4-EP7qWu6AQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Street Light Dayburning is a street lighting maintenance issue rather than an illegal parking complaint."
+  }
+}

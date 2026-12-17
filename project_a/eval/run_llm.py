@@ -13,7 +13,7 @@ from project_a.llm.query_calculator import build_prompt, query_tax_with_llm
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ANCHOR_CSV = ROOT_DIR / "tests" / "anchor_cases.csv"
-CACHE_DIR = ROOT_DIR / "llm" / "cache"
+CACHE_DIR = ROOT_DIR.parent / "replay"
 RESULTS_CSV = Path(__file__).resolve().parent / "results_llm.csv"
 
 

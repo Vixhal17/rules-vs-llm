@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:23+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7bbbbe16cea8f0d92679481bb70120ae8d6300be08d32b7072d7e22660301b98",
+  "latency_ms": 1546.49,
+  "input_tokens": 90,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor describes a clogged or flooding catch basin, which relates to drainage or sanitation issues rather than an animal in a park.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t4Evn2Cdk+2FoRc+ijFNs7QNlBuas315r94NgEpzfbWj9Q/s9UzWL5uWnUv+8zg4t8zL0Fc4GPnE7QxbcO7++ZXqLFvc63HW28+Sofd4f0ttl5jrPx1Czg3fTN2qENE4/KJ3TM663Cz3+vQz11FXmZVQaG3AaiV53yDgHtyyr18gkylfsHGM0z+yjXVSVvGDb8DUdzdDswKv6xblc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 90,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 133,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 90
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "6pIea5H4NbavmNMPkISO4Aw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor describes a clogged or flooding catch basin, which relates to drainage or sanitation issues rather than an animal in a park."
+  }
+}

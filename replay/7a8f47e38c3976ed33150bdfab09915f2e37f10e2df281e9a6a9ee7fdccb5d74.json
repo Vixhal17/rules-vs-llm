@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:25+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7a8f47e38c3976ed33150bdfab09915f2e37f10e2df281e9a6a9ee7fdccb5d74",
+  "latency_ms": 1941.18,
+  "input_tokens": 78,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A skylight is located on the roof outside the main interior envelope of a building, making it a plausible descriptor for an exterior building complaint.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ugxmgJpDVplZXZwpiHguQumEBCnPWp6xHN721Hkgd9dycZzvb4XfLlTDNYbQxZLQYX6yJ2A+CLx86m/fnmHAcBYmvRMQQTfT6hxNNqT+GNJh8EBQUdqoMxdFY42pD0Jz+6KKatheNHjb9ocDzFGKWm7C/5kAEwIA1Uj0Kq20JgqaVyFi9d6far0epVN270WErRlE9w1nau6YNN0so="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "0ZAea4CWKdKvjuMPq7bauQM"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A skylight is located on the roof outside the main interior envelope of a building, making it a plausible descriptor for an exterior building complaint."
+  }
+}

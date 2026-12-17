@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:36+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "4f575802e2bc0e38f3b1131ce85b4b37bc1a8c3a947aafefd35fd6f2d2f97cb3",
+  "latency_ms": 1467.16,
+  "input_tokens": 82,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid NYC 311 complaint type and descriptor combination used when reporting tree damage related to the Trees and Sidewalks Program.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3soNvkZuUdnMCWWTyJt+vB54pXxvcHtKB75VcSJM4zpiUZKvrUTBpgaVUAr51MmErf8YtHLLeGJqLzrlHwKlS1H2vsPo8ZqkBI4MAHDcLgfUYb6V/9Xv1/qqZwfmAqcUTRmYxxHNUO7nbHTICgkvdEqFLuloiXblCcCA2QF+JFilJH6hEQfN0Ny6vhP3qvfLKZ18QmcrKBrvy+PIKU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "zJEea7a1Mf35juMP9L6bsQY"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid NYC 311 complaint type and descriptor combination used when reporting tree damage related to the Trees and Sidewalks Program."
+  }
+}

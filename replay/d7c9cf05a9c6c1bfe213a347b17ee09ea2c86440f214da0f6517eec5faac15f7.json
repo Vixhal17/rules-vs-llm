@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:21+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d7c9cf05a9c6c1bfe213a347b17ee09ea2c86440f214da0f6517eec5faac15f7",
+  "latency_ms": 2049.57,
+  "input_tokens": 78,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"A pedestrian signal is traffic infrastructure managed by the Department of Transportation, whereas illegal parking refers to improperly parked vehicles.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3urRIiyxoQmNFNhAI1NigWiVYkMLyFu21Oz8U3bd+GzvdscoK/2UWI3qbj16fmR3pHxzYEcOqBzTlaOuo1NTnrRc21Mvb1uzcweFzb3RQBFP81tPS6hdC5aLL0BQ1aK3cdseJIBsnZ+XLNggjvdi0jmFE4UIlexUayDthF1WkkesHv8xvxVM/rxV8N+SATUX8IdkzUeP19z367/690="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "rJIea6L2Ou3g694Pp-WZsAo"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "A pedestrian signal is traffic infrastructure managed by the Department of Transportation, whereas illegal parking refers to improperly parked vehicles."
+  }
+}

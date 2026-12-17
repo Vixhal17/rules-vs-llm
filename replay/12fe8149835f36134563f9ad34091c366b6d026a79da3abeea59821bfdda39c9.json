@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:40+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "12fe8149835f36134563f9ad34091c366b6d026a79da3abeea59821bfdda39c9",
+  "latency_ms": 2292.83,
+  "input_tokens": 321,
+  "output_tokens": 196,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000.0,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": 40000.0,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"Parents' age is missing for Section 80D deduction limit determination.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uRe+mRUHtXV7SkpcmMSDoF04HIInWbGFbA1ZBHlcjySOS3gbfz2MbYnKYa++79F8L8i3mn6RmQUZRA8AJX8WwSLWOWMkRwvn2d9Is/XYHsOeQyW5kewwuKvo/GxiWwOyGuZdT+BI6V/AMlUrg8TE/ykW7gu7rBHT2KGFTvfjyfH3d7fw4ixkU6Ld88R6t/JtodYGC12aSGJ/wDvQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 321,
+      "candidatesTokenCount": 196,
+      "totalTokenCount": 517,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 321
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "PIAea5LADf213LUP2bKB6As"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000.0,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": 40000.0,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "Parents' age is missing for Section 80D deduction limit determination."
+    ],
+    "contradictions": []
+  }
+}

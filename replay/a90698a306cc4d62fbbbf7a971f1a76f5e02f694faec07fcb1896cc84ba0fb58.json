@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:26+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a90698a306cc4d62fbbbf7a971f1a76f5e02f694faec07fcb1896cc84ba0fb58",
+  "latency_ms": 1514.7,
+  "input_tokens": 79,
+  "output_tokens": 52,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Drag Racing is a traffic and noise concern typically associated with complaint types like Traffic or Street Condition, not UNSANITARY CONDITION which deals with pests, mold, and garbage.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sT+l73ioLXqalC6Ki+hcSFKV4nKC8gznMDARk87baLemoEYKN9Txsh3UzqHoMx/ga3QM2UYqbJb9+WN9D5Tb4dmTfHkSq0C9h4nFW7OBJaQtHAiA4sUyp+DMD6+0EIhBE4sC3O8iU/nY1/yd50N2ZA5GjdpmEGlwxfFcHSfmN3HIu4O9kkh3PMQvFy9winuij9Oqfgg2b4qSG90V0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 52,
+      "totalTokenCount": 131,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "dpIea_TvEaun694Pqp3vyQw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Drag Racing is a traffic and noise concern typically associated with complaint types like Traffic or Street Condition, not UNSANITARY CONDITION which deals with pests, mold, and garbage."
+  }
+}

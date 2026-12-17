@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:28+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e07b9e088c1291d5c5f4077ec6cfde4b4ca0dcf074142b2a30957a83df0e6859",
+  "latency_ms": 1382.91,
+  "input_tokens": 78,
+  "output_tokens": 37,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Injured wildlife is handled by animal care or parks departments, not as a food establishment complaint.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t2oRQRAY6Zg3vPYWAHl/uq8DmHppOp6qcA0dAeAuAMDLsgbdRTcA3kJpVwdHDy+HrfATHf9LAxURG5CNCCZQ8QHkpI0lQ0jGlBUGRLwAgGyWY3inYGmptUxLwBT9h54Ky0h5HhBpUi07fOOnviAAxQA8Azfa9KgjATmXhUjNVMP/2pCp7H5C+0VaAtHkrun402G2P8reiI9HUpVaM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 37,
+      "totalTokenCount": 115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "xJEea6r6NoHIz7sP1ZDomA0"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Injured wildlife is handled by animal care or parks departments, not as a food establishment complaint."
+  }
+}

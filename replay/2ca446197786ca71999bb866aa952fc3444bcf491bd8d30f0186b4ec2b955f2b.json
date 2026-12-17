@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T17:03:50+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2ca446197786ca71999bb866aa952fc3444bcf491bd8d30f0186b4ec2b955f2b",
+  "latency_ms": 2091.47,
+  "input_tokens": 468,
+  "output_tokens": 209,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1800000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 2,\n  \"salary_period\": \"unstated\",\n  \"ambiguities\": [\n    \"Salary period (monthly or annual) is unstated for both jobs.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tFXkzfXGFU26MIPRpIGK6jWHvHcvsJlP8jvAlM9KsTFkNlsZvw2DioZRUIim3MYxiIAeORtrwVcH2oZbT96bvvOHzdImJB/HbEUKmhGFYJZwfL6/HZrlUygY7VFnP2m7nTHzl1Lh8FasHGG4uPAhO2d1tvD0X5wuvXkM5zcEkr+kmUSYpnH/aanaoUoaFtquiXdpLyTYK4bjOK9Q=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 468,
+      "candidatesTokenCount": 209,
+      "totalTokenCount": 677,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 468
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "noIea-2_A9XC694P_6PPyQw"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1800000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 2,
+    "salary_period": "unstated",
+    "ambiguities": [
+      "Salary period (monthly or annual) is unstated for both jobs."
+    ],
+    "contradictions": []
+  }
+}

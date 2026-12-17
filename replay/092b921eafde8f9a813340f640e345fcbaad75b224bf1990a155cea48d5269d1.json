@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:20+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "092b921eafde8f9a813340f640e345fcbaad75b224bf1990a155cea48d5269d1",
+  "latency_ms": 1632.12,
+  "input_tokens": 80,
+  "output_tokens": 49,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Containers Left Out After Collection' relates to sanitation issues, whereas the complaint type 'Elevator' pertains specifically to vertical transportation failures in buildings.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s1naMKCypIc+QE2/ixaCvz3h8yGpLRBlR4HevPIJyUJPYligie2e69htK5Xhn4NKr1JS49/xa4zVi9C0cAC4vKGXJXiIyJAurYOyd5Mj4U8hQdtOeNPAmBEQXSsHE1T0INOxRcp5Xbbxl/TznQtYLcuSWZ5kqj6WWQ42W31ZjHbECPHAmkJk4OZClxWjcdTJk4I6R04igg+jyxcd0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 49,
+      "totalTokenCount": 129,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "55Iea9e1OKKP3LUPtdyMwAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Containers Left Out After Collection' relates to sanitation issues, whereas the complaint type 'Elevator' pertains specifically to vertical transportation failures in buildings."
+  }
+}

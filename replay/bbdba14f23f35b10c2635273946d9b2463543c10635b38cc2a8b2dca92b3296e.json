@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:54:36+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "bbdba14f23f35b10c2635273946d9b2463543c10635b38cc2a8b2dca92b3296e",
+  "latency_ms": 2415.71,
+  "input_tokens": 15650,
+  "output_tokens": 79,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"lat_lon_swapped\"\n  ],\n  \"flagged_row_ids\": [\n    \"422\"\n  ],\n  \"reasons\": [\n    \"Latitude and longitude coordinates appear swapped or invalid based on typical NYC geographic bounds in row 422.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u1OKfi3S6FkElevoEBczV8jLN68JePO+vIwAwT8Eak9YPzo5bKxsw32JQMcRz8Oaq1qjEIwNU5G9X1FHDXEVG5NrvLTAzJiBgxQwdGbL6th4LxYkKLujpGvDljWIo/JS+E6+TC38ZLgGwLU3t1zR0r99uCxXmlGCWE9wtxETjKn4onq10UVEmFf+2Bwx5JXXyQnGBTF3tTQfAzVK0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15650,
+      "candidatesTokenCount": 79,
+      "totalTokenCount": 15729,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15650
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "g44ea6zuJuSj694P_t7gCQ"
+  },
+  "parsed": {
+    "problems_found": [
+      "lat_lon_swapped"
+    ],
+    "flagged_row_ids": [
+      "422"
+    ],
+    "reasons": [
+      "Latitude and longitude coordinates appear swapped or invalid based on typical NYC geographic bounds in row 422."
+    ]
+  }
+}

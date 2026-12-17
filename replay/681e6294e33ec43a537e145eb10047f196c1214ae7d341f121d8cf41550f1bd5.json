@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:17+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "681e6294e33ec43a537e145eb10047f196c1214ae7d341f121d8cf41550f1bd5",
+  "latency_ms": 2131.23,
+  "input_tokens": 82,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Double Parked Blocking Vehicle' pertains to traffic and parking violations, which is unrelated to the housing maintenance issue 'PAINT/PLASTER'.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tpLa92ig6RKXtTv8K0HUFmK0hSaTTOCvGr4a4Rv09dXtES/MLcVDDtghM3iqw8Yqac7CrBdwAzpm+kSmfnhCbIe339ZxGSziVdEQUa3l9lzwjlSs48ZZYk4SlgQoi/hRJjPzoXl0coTc0+IugasojiIm+0O6xr3rnRqWja/RULa0SwnNI8LkwpHh/D2dGb+ktVWcrCKA88S5nzkA4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "MZIea6y6JaeX0r4Pq9ivmQc"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Double Parked Blocking Vehicle' pertains to traffic and parking violations, which is unrelated to the housing maintenance issue 'PAINT/PLASTER'."
+  }
+}

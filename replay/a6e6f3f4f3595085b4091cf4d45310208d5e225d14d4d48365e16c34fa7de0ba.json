@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T16:53:48+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a6e6f3f4f3595085b4091cf4d45310208d5e225d14d4d48365e16c34fa7de0ba",
+  "latency_ms": 2314.06,
+  "input_tokens": 319,
+  "output_tokens": 214,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": null,\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"Salary type (gross vs basic) is not explicitly specified.\"\n  ],\n  \"contradictions\": [\n    \"Multiple financial years (FY 2024-25 and FY 2025-26) provided for a single calculation query.\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3u+HXJJgIGQ6/8Jtrez9Lc8WNslZ90NAMYCgY2gXZeRdAQoV5P9xWpmqVYiN4xtTSH0PkVReHdBbmXGzry+gRFBGTDDYIWdqM5zslDfOmMVgwjbXKifI5c/ur0iL4ScCdyAVmjzrnbvz+WKfFqOYEMK59ftOKXQydQ47D80Lfq9FRWdZUMJb62r+N/ZB4wKZiqy8wq4WACx5u0FEQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 319,
+      "candidatesTokenCount": 214,
+      "totalTokenCount": 533,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 319
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "RIAea42ODsPkjuMPotD-kAI"
+  },
+  "parsed": {
+    "financial_year": null,
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "Salary type (gross vs basic) is not explicitly specified."
+    ],
+    "contradictions": [
+      "Multiple financial years (FY 2024-25 and FY 2025-26) provided for a single calculation query."
+    ]
+  }
+}

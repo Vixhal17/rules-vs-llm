@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:31+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "488d65dbd2b664291d8c499aec3ddc4c595737b2ca354bcc68a5773f240b6f13",
+  "latency_ms": 1586.34,
+  "input_tokens": 78,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Trespassing is a legal and security concern rather than a physical sidewalk maintenance issue handled by Sidewalk Condition.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vk7G+7g4dXJMyZehAP7tfNSKw9ZfQYywiwNqCWHE6ZHO2coJm23j6VDtW6myqb3JRsnmgniGePgVf3H1JgK9Xj/e/ISMfy/9sJUmZmpgG93yb8wBhHnd6FOvxcUS/zTDMZt4tTBbQnQRt1hisACHrZS1c+F8Oil60gbhlC5aa2uDYEIGhSoaOPTOKK9sOxq5VspBMewcIxeod841k="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "A5Iea7C9G_S54t4P076C8As"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Trespassing is a legal and security concern rather than a physical sidewalk maintenance issue handled by Sidewalk Condition."
+  }
+}

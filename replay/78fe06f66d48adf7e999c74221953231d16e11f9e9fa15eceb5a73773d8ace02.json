@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:57+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "78fe06f66d48adf7e999c74221953231d16e11f9e9fa15eceb5a73773d8ace02",
+  "latency_ms": 2308.03,
+  "input_tokens": 318,
+  "output_tokens": 180,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Salary is stated as either 10L or 12L\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s89ig7Umk0cI6I37UaiRo4BNs5Or2TBMGytyuIwAcm8qnwH8rofV6WJZd6wGuwRPHSKrNMT1tU4YbZaoiiB1zTvsbPEmvT5uE7icYLrHqI/UMHYumYj1nV2gxdrr9vCbTglSjmRZLiR5Xl+kAeu2FSajfOouF/uFc8LPud8HBjxneRsd4qTThlCX8V6GBB3PYMefP4Xcs2HabJSnM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 318,
+      "candidatesTokenCount": 180,
+      "totalTokenCount": 498,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 318
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "TIAea-GWMq3qz7sPlIiD4A4"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [],
+    "contradictions": [
+      "Salary is stated as either 10L or 12L"
+    ]
+  }
+}

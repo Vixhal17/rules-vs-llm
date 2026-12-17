@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:10+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a412f1c55346edb747161687d98ab12c55404e858f4411c8dfbde900fb2bd175",
+  "latency_ms": 2384.21,
+  "input_tokens": 78,
+  "output_tokens": 56,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The complaint type 'OUTSIDE BUILDING' paired with the descriptor 'PAVEMENT' is plausible for reporting defects, damage, or maintenance issues involving the pavement immediately outside or adjacent to a building.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sq3V90HgTtrL6dOR2c93/hIUoj70qWnHqQgoSMD+bd4uMBNdsHeXuFUrBNowmmBwh7lkw21bnyxZ2XxzBfBwILF3x2uvB26uzXIrXMjFj1ChruuSpxazmkew220p0SE4qT8q+d0BZluwUXHyd/dSz0V7MGHi6AosQdQR0Qz83PkXL7LdS2c3YjPNCcmzMqfFHIe42O9LktNOVt5Vw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 56,
+      "totalTokenCount": 134,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "hpAea7_XGsO4694P6oCtqAI"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The complaint type 'OUTSIDE BUILDING' paired with the descriptor 'PAVEMENT' is plausible for reporting defects, damage, or maintenance issues involving the pavement immediately outside or adjacent to a building."
+  }
+}

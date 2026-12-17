@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:43+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "1ef6e35c6c0e24b0d1c85e3f85581b8414518995768bf12158630ab348c95d4c",
+  "latency_ms": 1560.06,
+  "input_tokens": 84,
+  "output_tokens": 51,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The descriptor 'Unsafe Chemical, Storage (HC1)' is a plausible and specific concern related to 'Hazardous Materials' complaints in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3thot1YArf0pN8cMm2lP4YnVQl9EZaRw4vSTSPlb3L8m1lvJXCcZRJrxEro7+4sr5ofryLcV5ntI7NVlsxi/pky8fZ/9shGeLbJbD8ijjeAIfBOK4mfGdPuJKp6Wk+b2F1+K6+4kJHO81K0suwxvow1pYRsQHZHWPy8VFV9B5JgPgpOMzrHvzi8u1OeMW2rjKYo8GVh/bk5zULmTtM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 84,
+      "candidatesTokenCount": 51,
+      "totalTokenCount": 135,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 84
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "p5Aea7_GHbqljuMP8te1qAU"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The descriptor 'Unsafe Chemical, Storage (HC1)' is a plausible and specific concern related to 'Hazardous Materials' complaints in NYC 311."
+  }
+}

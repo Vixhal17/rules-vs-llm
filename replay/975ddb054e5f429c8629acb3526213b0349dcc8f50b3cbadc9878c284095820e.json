@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:26+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "975ddb054e5f429c8629acb3526213b0349dcc8f50b3cbadc9878c284095820e",
+  "latency_ms": 1732.39,
+  "input_tokens": 79,
+  "output_tokens": 45,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"An unauthorized bus layover involves a bus parked illegally for an extended period, which falls under the category of abandoned or illegally stored vehicles.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vfjQW/intT3cqi64q3/GKeC02pLHDyLovUDa9r162UWMpOPIZLWAb9Ccy77+/o75ieQPHgz76lyrdVsFzLMVutiEwGPmzyRqyfl3hlLF4Iql/H9Cn/ytCW1AAJY7uDVxGKZ9hr9ut7CWsh4rsVJhqhNohTq5Na6/GPpTi1v6h16bGJJfWw/GyBBIiZQdWWoPJd0mAVuP7xWqPdhl4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "7pIea-TXG4bVqfkPzb-rMA"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "An unauthorized bus layover involves a bus parked illegally for an extended period, which falls under the category of abandoned or illegally stored vehicles."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:55:07+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "90cdb0d89115149623daa120d9c05d7ea3e431a929975964b4db0eae6929ded7",
+  "latency_ms": 2079.69,
+  "input_tokens": 15507,
+  "output_tokens": 85,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"zip_borough_mismatch\"\n  ],\n  \"flagged_row_ids\": [\n    \"817\"\n  ],\n  \"reasons\": [\n    \"Row 817 lists incident_zip as null and city as null with a Bronx borough, but the address corresponds to Queens.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3silwcqWCMueLwfv+n3XxH5PZhZmz7exvpcfoVW+Nk2o717S1175ykU2ngILSnOsMiAbn2WYuhmtBEzQkoopqfcmsSLQScp17ankp10B6Z30ZRvMpmOu2zXT+7lY2o2xXkuQVeqXGh2/EPDRS4+qJvFU1nSIkTj0amJw5aNgkXK/UIrztLJ5Dz0Iw7KlzBrwnNiWj62+RtWqHPv8+k="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15507,
+      "candidatesTokenCount": 85,
+      "totalTokenCount": 15592,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15507
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "o44ea9eJENzLqfkPj5bTiAc"
+  },
+  "parsed": {
+    "problems_found": [
+      "zip_borough_mismatch"
+    ],
+    "flagged_row_ids": [
+      "817"
+    ],
+    "reasons": [
+      "Row 817 lists incident_zip as null and city as null with a Bronx borough, but the address corresponds to Queens."
+    ]
+  }
+}

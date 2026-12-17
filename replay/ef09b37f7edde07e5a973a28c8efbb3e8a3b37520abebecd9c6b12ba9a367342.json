@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ef09b37f7edde07e5a973a28c8efbb3e8a3b37520abebecd9c6b12ba9a367342",
+  "latency_ms": 2490.54,
+  "input_tokens": 307,
+  "output_tokens": 189,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"Salary unit '1 lakh' is ambiguous as to whether it is monthly or annual\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tam4Af7076Vn+l9TRI0uZHNHp8xhzU2aaiIiNGdMdIVfGCELCCUyeHIfUdsqS9PfIDgJ4pEFdp8rEDPjLbuCQDhSsIyzZJPLouK5BnAwxl5zrtl+xSvTL+aHeIPoI9mt4cxqqNvhY0Qo+e7TkjRvo5Svgr8DRw+hmaYdee0YcX0Q7NwGhITjoFDjIIB/qEG4mk00gJh17tATALi58="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 307,
+      "candidatesTokenCount": 189,
+      "totalTokenCount": 496,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 307
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "LoAea9_SLZfZjNAP3LTvyAc"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "Salary unit '1 lakh' is ambiguous as to whether it is monthly or annual"
+    ],
+    "contradictions": []
+  }
+}

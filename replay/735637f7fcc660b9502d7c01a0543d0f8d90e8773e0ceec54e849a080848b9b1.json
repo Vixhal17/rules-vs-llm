@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "735637f7fcc660b9502d7c01a0543d0f8d90e8773e0ceec54e849a080848b9b1",
+  "latency_ms": 1608.56,
+  "input_tokens": 84,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Tree Leaning/Uprooted is related to street tree maintenance and is not associated with abandoned or derelict vehicles.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s5TcqzdJC0fIuHgQdiFmw6k0319KArNclfJgMaKCR27DmR3Yn8AA3mPVt62zdyzS+pKXOF2JlrpLxh9f4OUn7S38PFwOXMUJNGMDq183tyam4ByX++9kMERrjXpjouTnDs+mJ0j7kKI8SQZ/5sJixREDEYaGaJPV0/W3HjwXRsDXoLFnZo7p0Pp1o8ISDh+QrVFeu5nPVwCO7Aen0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 84,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 84
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "fJIea8e8JbL9694Pns3CmAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Tree Leaning/Uprooted is related to street tree maintenance and is not associated with abandoned or derelict vehicles."
+  }
+}

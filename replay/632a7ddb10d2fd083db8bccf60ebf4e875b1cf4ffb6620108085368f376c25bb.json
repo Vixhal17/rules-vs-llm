@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:05:15+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "632a7ddb10d2fd083db8bccf60ebf4e875b1cf4ffb6620108085368f376c25bb",
+  "latency_ms": 1626.92,
+  "input_tokens": 80,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Consumer complaints regarding department stores or megastores are common issues handled by NYC 311 involving local businesses.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u0sHCZMB7Q6WqiUCqqDVenAUUPTGIQ+GHAekNVc90gU1n/GEhCo2Yr3St8ENtD8p2z7dfCZWzTKOJYKeiWZiLA1wS2wY7XG5jrkUWBLUI3dju1aLQwfJlTq7S0SKS3TkGb9KSG9DLeS1HA949XuhECEfYCgaKnGS90f0VD9pXWDlN6QlHffmVdfJuwB4VoDBRioZ6YoTtOSV+hsMg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "A5Eea8z9MYHIz7sP1ZDomA0"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Consumer complaints regarding department stores or megastores are common issues handled by NYC 311 involving local businesses."
+  }
+}

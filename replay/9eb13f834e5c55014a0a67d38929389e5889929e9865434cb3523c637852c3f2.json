@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "9eb13f834e5c55014a0a67d38929389e5889929e9865434cb3523c637852c3f2",
+  "latency_ms": 2066.3,
+  "input_tokens": 87,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor regarding an illegal curb cut or driveway is unrelated to a helicopter noise complaint.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tCrj3fpJfT0MC7HKR3sP8yU8/chBYo88qCu2zTQoYgXrEUnTLGabyNyHTBW/2lfcasrPzAbd0kJPe5391N8K9kRhWg4/Z6oBavRtA+FowUKhZMbgwOi8NxK1udRwBqprApqyBbH5P4pZr3AzN2FE/CnzLUhh/8iTx8cbRUG1MeVcIaMCXlztitv21iy/Dg/qOvmWq5RSZpzuCdNiM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 87,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 87
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "4JIea47LFK3qz7sPlIiD4A4"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor regarding an illegal curb cut or driveway is unrelated to a helicopter noise complaint."
+  }
+}

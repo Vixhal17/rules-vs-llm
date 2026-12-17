@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T17:58:01+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "b8e0e46034f76d2d870cb608527e27961a6709fea61357a263e666f763722903",
+  "latency_ms": 2245.15,
+  "input_tokens": 3055,
+  "output_tokens": 138,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"flagged_row_ids\": [\n    \"351\",\n    \"159\",\n    \"289\",\n    \"264\",\n    \"302\",\n    \"67\",\n    \"380\",\n    \"355\",\n    \"303\",\n    \"192\",\n    \"40\",\n    \"471\",\n    \"464\",\n    \"169\"\n  ],\n  \"reasons\": [\n    \"Resolution description contains a personal phone number and personal email address.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uAmiv+6it/+EzGbxgSwxirPSiVYDNJxoP+XPu9QUhhA2vPhzhT1Vg3efRx0iK0YmCuOaLw+nQdRROuufdetSjbwSnrJxVg4XHZd3CsUkUKjggLpnKO8lcBifTwQ0hSbtFUwJ0Vr3J3R+BDq3pQwguAUXMlQgoXY+XbHkVlCpSitS4TiLUvIB3Dxr+NOMPDeM6X3KByts6TKMrl9Mk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 3055,
+      "candidatesTokenCount": 138,
+      "totalTokenCount": 3193,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3055
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "UY8ea5u7GvOz4t4Ps46IqAU"
+  },
+  "parsed": {
+    "flagged_row_ids": [
+      "351",
+      "159",
+      "289",
+      "264",
+      "302",
+      "67",
+      "380",
+      "355",
+      "303",
+      "192",
+      "40",
+      "471",
+      "464",
+      "169"
+    ],
+    "reasons": [
+      "Resolution description contains a personal phone number and personal email address."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T19:01:53+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "4668adfd6a8e425fabcd3e15eeafa21a3bc23796e6faa2c6cc28ab0fdb9f9c7c",
+  "latency_ms": 3183.28,
+  "input_tokens": 86,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Noise related to air conditioning or ventilation equipment is categorized under 'Noise' complaint types rather than 'Illegal Parking'.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tZ/yhiI+ik/GUkIrnfoPHUmGgyWUKylm7r1ljiXmGE0T+8CtlJJiKdpy4QVLF3cmcr1q3P6XyBR6zxfBGDt4pqyJoS29tj7b3ji73Dt9bGuRY/fIXBVWynWWo+Zgic/PEkRFPBww1WS8sxxIYSbQnB1lPtul/5cfcOy0tQ0KhlfS9hs3Hedp99PZS4pdaNK6joEO0+26Lfa7nQFbk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 86,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 86
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "SZ4ea-SEIeCx694P-6mK0Ao"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Noise related to air conditioning or ventilation equipment is categorized under 'Noise' complaint types rather than 'Illegal Parking'."
+  }
+}

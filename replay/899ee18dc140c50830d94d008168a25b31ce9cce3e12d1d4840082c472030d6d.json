@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:14:15+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "899ee18dc140c50830d94d008168a25b31ce9cce3e12d1d4840082c472030d6d",
+  "latency_ms": 2053.32,
+  "input_tokens": 78,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Food worker activity is unrelated to illegal parking complaints, which typically involve blocked driveways, hydrants, or double parking.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sdcv9ABLcxu66gofTKH2OWjufug6RnhRt0rEA/2Hw0LTWM/oDXZPSwnmQwaJUQyZKt6jhlLsCZpxGHf6qI0EysMFJvLa7UeUTKiLJbbQBG+Pew39kUcT/R1CXqyMp+oQb22QPHPLS2btRb8n8Ogcq0VtApW+x8p154sEM+7KW/0dRsS9oXyynY3JY0Wt1ovZ69dEwTcosZTGINbYA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "H5Mea_ztL7-5694PrszSsAs"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Food worker activity is unrelated to illegal parking complaints, which typically involve blocked driveways, hydrants, or double parking."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:01+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d225b680332d9feecccc6d6864349e8188984a4ca51501158ca3ba5af8051b29",
+  "latency_ms": 1570.45,
+  "input_tokens": 83,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Posted Parking Sign Violation' belongs to parking or traffic-related complaint types, not street noise issues.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t645Ozvq7GR65fo9872VspQZBOkiDFPNmeYxH6cYv0RyvQsLmVcxctBXHUXuWo+9qTulk3byMCuSaF2zJQDwnKK2eGv66lxP6LWXDORnEmBnnD2iJjnAO/ZecG2xrz3Df6IcUX3JiTpqD/LKRvTonZknSOAOsVwWrljj7IEPm/3umimKzbnEEEJ50/xZE2zqeGZ5zmJThSaA01dWc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "qZEea7L-J5Co3LUPxoHk2QQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Posted Parking Sign Violation' belongs to parking or traffic-related complaint types, not street noise issues."
+  }
+}

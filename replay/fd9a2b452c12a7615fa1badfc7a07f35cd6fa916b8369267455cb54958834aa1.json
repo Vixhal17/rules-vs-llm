@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:00:31+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "fd9a2b452c12a7615fa1badfc7a07f35cd6fa916b8369267455cb54958834aa1",
+  "latency_ms": 1985.68,
+  "input_tokens": 78,
+  "output_tokens": 31,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Air conditioning problems are a common maintenance issue reported in school buildings.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u+sKJNY6fS3CpA2jXriX3RpFMSMq/M4SpweyJaynz/yX6lnUgAyFZC3ZSE8CQ79uGn22S1aL3y+9LZDiQORghFb+A7LYJRrZb37iDN4hdbkqTUgLnlziwy8aLvO5Gl36FM9qMSll735DHt+aolDBJSdH9jzLFnLYsbIRPqe6bUIMpuOVO8G1mlh8HRYa6Qt5TT2B90UK9VjT0YmCI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 31,
+      "totalTokenCount": 109,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "5o8ea7TILcnvz7sPtquL8Qg"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Air conditioning problems are a common maintenance issue reported in school buildings."
+  }
+}

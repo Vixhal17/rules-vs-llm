@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:35+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "b0a2b37a7318a4f68a117d7134730f58676692a2cce139c29d73e953b175ce54",
+  "latency_ms": 1975.45,
+  "input_tokens": 90,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The complaint type pertains to street noise, whereas the descriptor refers to airborne dust from construction, which belongs to an air quality category.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3utvErZ56+gQs8DVMUbYk8o8Yai5zDAnX5iqPRBkh3YCYQZ3IAJx0PGL0iFoTc0D7FM/N9OvFpNKllQut3AbriRZ1gbUTlODGSG4zoiYvLhsaYxz29cM1Lcz1W++bvEXuKY8CdbmkrIzXPve74NDFxD3GHS/ot3hhN+LM/2+Lmoecy3Vtj88A8pChJml136Gkkn4tw/TGo7TBnG8Q=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 90,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 134,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 90
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "B5Iea6-rCLSg4t4Piv_pmAw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The complaint type pertains to street noise, whereas the descriptor refers to airborne dust from construction, which belongs to an air quality category."
+  }
+}

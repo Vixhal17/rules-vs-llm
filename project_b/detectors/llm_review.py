@@ -19,7 +19,7 @@ TEST_DIR = DATA_DIR / "batches_test"
 RESULTS_DIR = Path(__file__).resolve().parent.parent / "results"
 BATCH_CSV = RESULTS_DIR / "llm_batch.csv"
 ROW_CSV = RESULTS_DIR / "llm_row.csv"
-CACHE_DIR = Path(__file__).resolve().parent.parent.parent / "project_a" / "llm" / "cache"
+CACHE_DIR = Path(__file__).resolve().parent.parent.parent / "replay"
 
 # Paid-rate estimate for cost per 1M rows (test runs used free tier)
 INPUT_USD_PER_M = 0.30

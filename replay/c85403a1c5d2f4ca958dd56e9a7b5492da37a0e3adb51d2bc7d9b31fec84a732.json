@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:05+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c85403a1c5d2f4ca958dd56e9a7b5492da37a0e3adb51d2bc7d9b31fec84a732",
+  "latency_ms": 2217.69,
+  "input_tokens": 83,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The descriptor accurately describes an odor-related issue associated with a municipal water or sewage plant in the NYC 311 system.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3siU058er/63Gsc0bkXwnV4dSXIMB26mQXlCCViQ2m54e5vpVRyDThV8o/WA19YvaDPSqFEgye2WyDPmRgjRrFPojTTn/zpksxTxt+S62Narucj2MjmRT3EFXtcZyPNUOEcgaTssxV4JjKCHnqCV8RxuaJePRc5YYHVoHW0a2uLIQ3jvYZ7x8l5o5iv8BFQU0FIkEypOk+/V69oUgw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 127,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "CJAea7XyO7He694P6IWTsQ4"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The descriptor accurately describes an odor-related issue associated with a municipal water or sewage plant in the NYC 311 system."
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-16T19:27:51+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a40051d001783662f1ca0429ec97bb88cda05c4099cb8fcffb041b85e9626fea",
+  "latency_ms": 3645.1,
+  "input_tokens": 614,
+  "output_tokens": 798,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"Elevator descriptor is unrelated to Graffiti.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Driver report is not a valid descriptor for Rodent.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Street Zone Blocked is a valid descriptor for Illegal Parking.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"1 or 2 is a valid descriptor for Rodent sightings count.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": true,\n      \"reason\": \"WINDOW FRAME is a valid descriptor for PAINT/PLASTER complaints.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"Trespassing is unrelated to Sidewalk Condition.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Air smoke descriptor is unrelated to Abandoned Vehicle.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"Air dust/construction descriptor is unrelated to Noise - Street/Sidewalk.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"Trees and Sidewalks Program is unrelated to Illegal Parking.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": true,\n      \"reason\": \"BASIN/SINK is a valid descriptor for WATER LEAK.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Private Carter Decal Not Posted is unrelated to Noise - Residential.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": true,\n      \"reason\": \"Other (complaint details) is a valid descriptor for UNSANITARY CONDITION.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"Noise construction equipment is unrelated to Damaged Tree.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": false,\n      \"reason\": \"TOILET is unrelated to Traffic Signal Condition.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Air odor/fumes vehicle idling is unrelated to Noise - Residential.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": false,\n      \"reason\": \"Opossum is unrelated to Dumpster Complaint.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"Air odor/fumes restaurant is unrelated to Rodent.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": true,\n      \"reason\": \"Trash is a valid descriptor for UNSANITARY CONDITION.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": false,\n      \"reason\": \"Recycling Posters Not Posted is unrelated to Illegal Parking.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tWtsgCjIISxg23fexqO3E6FkhMg8Q9ke/qIb7IGw7T/qVAJXfkR4tcqrkEcZp44Cu5uJCEQym2OMN2RIzm96LvVDUHPutoC2qwxtZhgL4hQEuGBh9tWkvvph0WYWEgbRqlntrW4e8latu6ST8PdjSqiYGMn3VLdJZboraKiZukHbZrF3nnd043IuXXpZ35Cc4l3RZKBayXVb5oirw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 614,
+      "candidatesTokenCount": 798,
+      "totalTokenCount": 1412,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 614
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Apkia8naOri_694PpeCS4QY"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "Elevator descriptor is unrelated to Graffiti."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Driver report is not a valid descriptor for Rodent."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Street Zone Blocked is a valid descriptor for Illegal Parking."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "1 or 2 is a valid descriptor for Rodent sightings count."
+      },
+      {
+        "id": 4,
+        "valid_pair": true,
+        "reason": "WINDOW FRAME is a valid descriptor for PAINT/PLASTER complaints."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "Trespassing is unrelated to Sidewalk Condition."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Air smoke descriptor is unrelated to Abandoned Vehicle."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "Air dust/construction descriptor is unrelated to Noise - Street/Sidewalk."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Trees and Sidewalks Program is unrelated to Illegal Parking."
+      },
+      {
+        "id": 9,
+        "valid_pair": true,
+        "reason": "BASIN/SINK is a valid descriptor for WATER LEAK."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Private Carter Decal Not Posted is unrelated to Noise - Residential."
+      },
+      {
+        "id": 11,
+        "valid_pair": true,
+        "reason": "Other (complaint details) is a valid descriptor for UNSANITARY CONDITION."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "Noise construction equipment is unrelated to Damaged Tree."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "TOILET is unrelated to Traffic Signal Condition."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Air odor/fumes vehicle idling is unrelated to Noise - Residential."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "Opossum is unrelated to Dumpster Complaint."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Air odor/fumes restaurant is unrelated to Rodent."
+      },
+      {
+        "id": 17,
+        "valid_pair": true,
+        "reason": "Trash is a valid descriptor for UNSANITARY CONDITION."
+      },
+      {
+        "id": 18,
+        "valid_pair": false,
+        "reason": "Recycling Posters Not Posted is unrelated to Illegal Parking."
+      }
+    ]
+  }
+}

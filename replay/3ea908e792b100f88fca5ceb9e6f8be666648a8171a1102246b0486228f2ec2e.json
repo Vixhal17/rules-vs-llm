@@ -1,0 +1,144 @@
+{
+  "timestamp": "2026-12-13T16:41:55+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 110,
+  "cache_key": "3ea908e792b100f88fca5ceb9e6f8be666648a8171a1102246b0486228f2ec2e",
+  "latency_ms": 3574.75,
+  "input_tokens": 5736,
+  "output_tokens": 822,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 117000,\n  \"old_tax\": 124800,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 1425000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 112500,\n      \"clause\": \"New regime slab rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4500,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 117000,\n      \"clause\": \"Rounding under section 288B\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"HRA Exemption\",\n      \"amount\": 180000,\n      \"clause\": \"Section 10(13A) and Rule 2A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80C Deduction\",\n      \"amount\": 150000,\n      \"clause\": \"Section 80C\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80CCD(1B) Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 80CCD(1B)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80D Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 80D\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Home Loan Interest Deduction\",\n      \"amount\": 200000,\n      \"clause\": \"Section 24(b)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 795000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 74000,\n      \"clause\": \"Old regime slab rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 2960,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 76960,\n      \"clause\": \"Rounding under section 288B\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uox7615+D7p2ydAa/ooF9itqTRU7VzGAZehZV6m1kr20RhumVJhm4FKrIyOVR5ny2rPEAIzOUVO4T/75+a/js3rUti5WpGPCy/LecWuCFesTTjWGl9DwTbr4wtQYzVScoArDfbesTAyylTFqtHGVXZSmMUJ7jxwYaaAdRSczQRhJy3XEWwUcN0BbkCx2ohvrhtQq/MWr/KlK7cAw=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5736,
+      "candidatesTokenCount": 822,
+      "totalTokenCount": 6558,
+      "cachedContentTokenCount": 2012,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5736
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2012
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "en0ea6r_AZPS4t4PzKCL-Ag"
+  },
+  "parsed": {
+    "new_tax": 117000,
+    "old_tax": 124800,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Taxable Income",
+        "amount": 1425000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Total Income",
+        "amount": 112500,
+        "clause": "New regime slab rates"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 4500,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "new",
+        "step": "Total Tax Liability",
+        "amount": 117000,
+        "clause": "Rounding under section 288B"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "HRA Exemption",
+        "amount": 180000,
+        "clause": "Section 10(13A) and Rule 2A"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80C Deduction",
+        "amount": 150000,
+        "clause": "Section 80C"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80CCD(1B) Deduction",
+        "amount": 50000,
+        "clause": "Section 80CCD(1B)"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80D Deduction",
+        "amount": 75000,
+        "clause": "Section 80D"
+      },
+      {
+        "regime": "old",
+        "step": "Home Loan Interest Deduction",
+        "amount": 200000,
+        "clause": "Section 24(b)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Taxable Income",
+        "amount": 795000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Total Income",
+        "amount": 74000,
+        "clause": "Old regime slab rates"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 2960,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Total Tax Liability",
+        "amount": 76960,
+        "clause": "Rounding under section 288B"
+      }
+    ]
+  }
+}

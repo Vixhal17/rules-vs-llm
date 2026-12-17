@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:31+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7ce666fb2150bbc73136af4a5cd937820d96bd1de509010cecb5af16f11871ec",
+  "latency_ms": 2357.49,
+  "input_tokens": 82,
+  "output_tokens": 37,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"An unsanitary pigeon condition frequently involves a strong odor resulting from accumulated droppings and feathers.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vX4Z0zoZtITlRHex6kD2TiYz4KGMNHYzvPmOSV2jLQHVQqjiiazlFRNvAXba0mKOe1ViFQbg8hAslzozMdgcnZ0M45ApyY1RaZWVTcgwjytuE66nV4EUOp/gyE76DIhwdQcVfVABhq1oLotRjeG0pncWhMCvjZPbOGAHQH+Qxa9rT0/A25h28VX9BYL0OuuOolRUMoAz4+PHipCm0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 37,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "15Aea5KHGr7Nz7sPvdyswAw"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "An unsanitary pigeon condition frequently involves a strong odor resulting from accumulated droppings and feathers."
+  }
+}

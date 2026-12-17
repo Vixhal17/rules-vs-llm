@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:38+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f53ec08ed6aa21f59acca4e500fae71fe099d614448e0c9678e37cc9f0bd2ddc",
+  "latency_ms": 1477.58,
+  "input_tokens": 100,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid pair because BEST/Site Safety handles construction safety violations such as damaged or inadequate safety netting and guardrails on buildings over six stories.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3stCfNE3PBLe8uLg8YSTb82SRmPoz0MSpOwSl+mibuz4oKuAHPJ6bRtCDK+T1Y1jrIIUcbyX73sWAQUyYCV/oRbEUmwNsYRC5VBIrLdAeRgIDAppOmL4218biNb86qwPCoj9OQ8Y3OQyL0coBz8pjeKqVSLIeBoW+ZL6Nl5x6vfo/Eg6e/MSJP8LrHKHYgXi3Enq+bk5mxePNkKMt8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 100,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 148,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 100
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "3pAea9jkH5L5694Po-mniAU"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid pair because BEST/Site Safety handles construction safety violations such as damaged or inadequate safety netting and guardrails on buildings over six stories."
+  }
+}

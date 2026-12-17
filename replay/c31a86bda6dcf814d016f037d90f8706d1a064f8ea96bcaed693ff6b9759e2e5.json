@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:28+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c31a86bda6dcf814d016f037d90f8706d1a064f8ea96bcaed693ff6b9759e2e5",
+  "latency_ms": 1470.28,
+  "input_tokens": 91,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor relates to structural scaffolding and sidewalk sheds, which is not a plausible sub-category for vehicle-related noise complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vviwG1q8MSaFM79VXmw3YHhfILipcUl09sC1TYrgwkQoIipVD6u2r1YGS/3jeaRRTYdvVX/3rRPTiaH7LXMEMJVBWMr3OdxXt739MqIOHjCNOz463QY8mbLsX1cOmFX7cTiWZ5E6JqT4CzLYbGAoLdkDkeHcdSlZIpxwPQ/yqc4N0XVoNYQwz0LB7xRk4N46DsBxhk+i3/5b0Qpm0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 91,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 134,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 91
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "s5Iea6nCO6n2z7sPlrebgQU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor relates to structural scaffolding and sidewalk sheds, which is not a plausible sub-category for vehicle-related noise complaints."
+  }
+}

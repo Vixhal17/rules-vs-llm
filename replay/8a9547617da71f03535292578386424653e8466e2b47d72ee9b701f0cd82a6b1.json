@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:15+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8a9547617da71f03535292578386424653e8466e2b47d72ee9b701f0cd82a6b1",
+  "latency_ms": 1746.89,
+  "input_tokens": 77,
+  "output_tokens": 45,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Blocking Street is a standard and plausible descriptor used for Illegal Parking complaints in NYC 311 when a vehicle obstructs traffic flow.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vkx8+/bgQcndAFkTwbjvBLVMV0yimJ+koRsJfQH6TjNZcj4V82dd2ZarbUp0yC4LuV19dlI5Hw69C+aNfk5dRIQaB8r1BNyt1tc9vd423O3d9R504t/gJhr38H3C3lMzjEdkKOI2D8Zdc25YK5nkCQOXPTGMw4bIvfuasnHjEoXq61G4OxpNZ9hxbrxrOQsMTcvUXKq8HbjHHEuL0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "L5Iea7zTHofs4-EPmYTV0Qc"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Blocking Street is a standard and plausible descriptor used for Illegal Parking complaints in NYC 311 when a vehicle obstructs traffic flow."
+  }
+}

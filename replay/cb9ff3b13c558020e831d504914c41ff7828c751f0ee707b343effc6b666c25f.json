@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "cb9ff3b13c558020e831d504914c41ff7828c751f0ee707b343effc6b666c25f",
+  "latency_ms": 1614.33,
+  "input_tokens": 77,
+  "output_tokens": 49,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"An electrical issue involving outdoor structures such as poles, wires, or public installations is a plausible and commonly reported ELECTRIC complaint type in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uNWfe613OhAw5+xaZEK0qo1IJTXfkTeyoODjNJmQPcXtTGmCqlU/t9u1a78vMqSlw7bwgFV7y1u0TOh75axfKQwYMBQerAUUOzbVIi7xmkpj1K/67/CDhLTSEDeJrfR5R57pRb/TgIQKmKzrEwFmCjfox3ft2NZ3AMDw8GSAA0QLeQY8XJYIsLJk5JhGpJzx9If4F6fOXIZtBvm3o="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 49,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "tJEea5eSL5Wz694PtpqDuAQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "An electrical issue involving outdoor structures such as poles, wires, or public installations is a plausible and commonly reported ELECTRIC complaint type in NYC 311."
+  }
+}

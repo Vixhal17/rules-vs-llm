@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8a9595e4ba46d77c3bf244dea60999347275d3bd3faa7b8e982d65fe00e4d4fd",
+  "latency_ms": 1786.6,
+  "input_tokens": 79,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Engine Idling is typically categorized under Air Quality or Traffic complaints rather than residential noise.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3v7G48RH3Ln/3hOfRwy8iZlWQXMP7Zg4yGzKBpEjHiIdsaMWFdkYMBpsCj+2QwbGLyQge1zfdNMY0zxO2lXx+tsPEnLZ6Uz83W1UvYibmntVuZpYg6Pk/TBNllMvqgZg9jfA5NHSqYhJ2Z+y0A4qg1TveOusztmIclX42jAE4yCRfzPZfp2/oTBwJYDlHjmDblGO7GnPSg+tJPR+g=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 114,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "iZEea9ULto3ctQ_DsrLRCw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Engine Idling is typically categorized under Air Quality or Traffic complaints rather than residential noise."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:17+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "db570b0ef5513e715319cba47a2e568afc52d8710137086193f2de66494dbd38",
+  "latency_ms": 1813.7,
+  "input_tokens": 80,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A damaged bench at a bus stop is a common maintenance issue reportable under bus stop shelter complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ty+Mipr48nvz0qy5+xD+BTOnwO2aXkuQkwjtXwAdryr150F7H3DPePYVnfruUm2r/w3e4F2xVP/t8KgzY0WbWUAPEVetYUrByU8AIFI2byquSr5ZDdiftYeNzvZK/oGeEZEQ9NBOzfc20C6etYqSeIv7kDrt/JAbqw081+OKqVLpkNWYsyW9gs929CN1M/MaoRZNkCnP0gNEiu6g8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "UZAea_TfFJaT694P8q2cuAQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A damaged bench at a bus stop is a common maintenance issue reportable under bus stop shelter complaints."
+  }
+}

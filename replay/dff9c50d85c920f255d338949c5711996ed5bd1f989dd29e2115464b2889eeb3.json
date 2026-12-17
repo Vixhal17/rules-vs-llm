@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:49+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "dff9c50d85c920f255d338949c5711996ed5bd1f989dd29e2115464b2889eeb3",
+  "latency_ms": 2311.07,
+  "input_tokens": 364,
+  "output_tokens": 200,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [\n    \"Salary is given as a range between 12 and 15 lakh, so exact gross salary is unclear.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v9o986h9AFJxCcK7DAaCgP7ZAcc3SdlyVMoZ+zb6SXBQwQFBR4Jg9bl6YxGodMujVlPDuo5YQmrMEy/1xdAu0KRD/9cVkSCWoufqAPgAgvaMhIa+bfBTOqSIRuexi0c2uMbSQJqQ4/z2iYhLZz/VXm8AOu1TIBKZYj8E7UxB9VbVXpBke6+QURQEJtUpubWXVe0KQKT/+TEsSkfro="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 364,
+      "candidatesTokenCount": 200,
+      "totalTokenCount": 564,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 364
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "rIEea9_yKuD2694P2_rckQI"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [
+      "Salary is given as a range between 12 and 15 lakh, so exact gross salary is unclear."
+    ],
+    "contradictions": []
+  }
+}

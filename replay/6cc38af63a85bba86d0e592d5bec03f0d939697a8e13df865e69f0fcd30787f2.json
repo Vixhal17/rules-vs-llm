@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:03+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "6cc38af63a85bba86d0e592d5bec03f0d939697a8e13df865e69f0fcd30787f2",
+  "latency_ms": 1629.39,
+  "input_tokens": 362,
+  "output_tokens": 184,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": null,\n  \"ambiguities\": [\n    \"Gross salary and income details are missing.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t6+CIG8Q/ZJgatGBIgsUQjU7yQcD/zdiys/CYIJduThoss+ukTkzG89KrLk+WkXwziRVMWjwICFB5iLnR7Qxn2VUSZy5Q0WR+QcZkMiLnF06UXZMsjpWFRFEebnjfLk00wxAPHv/zmG+PslzsEnCcqvr2OevxM79R0FYz90aErjT2Gg09PmsJ9pUelx/6rHc5Jh+XUmirSKAPSIUE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 362,
+      "candidatesTokenCount": 184,
+      "totalTokenCount": 546,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 362
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "foEea_mlONC4694Pn_ay0QY"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": null,
+    "ambiguities": [
+      "Gross salary and income details are missing."
+    ],
+    "contradictions": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:22+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "cc9d08163540268eec335d4e966c70420ab994aa08a642384013b5e77ac19b4e",
+  "latency_ms": 1455.56,
+  "input_tokens": 81,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Street Light Condition issues frequently involve coordination with Con Ed for new electrical service or power connections.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sLV0RJT84oSSU8iObDDUvuwMA5XR3odNmzgsfKUiQ1djmNEFHm4vzg0f8ajWUlHKvdbd0LHI6GNkifAu0CPHvipfdlHy0uAaYQsoabjIjTRcp1gMaS5Tu2es4GknE/SOuZQU+//zuo1Sd8J0C718M8VeQJFfSHlvzqSqd5I3p5FoJxmw3GweZDKWj++Eb6XptcyBGqZngxxUcqWm0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "kpAea4TpFP2y694PophX"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Street Light Condition issues frequently involve coordination with Con Ed for new electrical service or power connections."
+  }
+}

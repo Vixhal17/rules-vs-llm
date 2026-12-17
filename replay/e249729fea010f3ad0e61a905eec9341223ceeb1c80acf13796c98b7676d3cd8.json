@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:13+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e249729fea010f3ad0e61a905eec9341223ceeb1c80acf13796c98b7676d3cd8",
+  "latency_ms": 1617.15,
+  "input_tokens": 81,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A missing fixture or luminaire is a common and plausible physical defect reported under street light maintenance conditions.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uxOJ6mj0ieBaHizJ1WcNIE+yrfptOpj0o3oSzXMNtUxb+PEGqtT5gMI1ndm0Zu16eVMxRFUSeLwLE/z2PZ776lGY1kcozrMpOUKt5Co29WG2jt39ja/kkBnCPT9rD+fAa7T4AStCRHEh2lWk4NCuYXS76a9mLFn6peMr7+M6Q4j8MTovg7asTnUHrpI3Uqy98l6XnUafhbkt6GW/c="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "xZAea7KSMJKL4t4PyZDAuAo"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A missing fixture or luminaire is a common and plausible physical defect reported under street light maintenance conditions."
+  }
+}

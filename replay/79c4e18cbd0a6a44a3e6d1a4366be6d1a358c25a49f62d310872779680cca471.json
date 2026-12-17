@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-13T17:55:41+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "79c4e18cbd0a6a44a3e6d1a4366be6d1a358c25a49f62d310872779680cca471",
+  "latency_ms": 2483.29,
+  "input_tokens": 15589,
+  "output_tokens": 74,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"null_spike_one_agency\"\n  ],\n  \"flagged_row_ids\": [],\n  \"reasons\": [\n    \"DSNY has a null percentage of 10.1% for resolution descriptions, which is significantly higher than other agencies.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sa7QcN69+qPKuU5GTA3UqB2heGSfevKuzBJW9+r5yqUXbC/PXkLV1kVtO2jkw9HhNOlI4fJ803/3a5Y6iE9liz5a3wMlTuqbrzI2DOEuGuZBtncD2/QARdxmVHhUYSa1ghe4z8+x2WJgP0lPddrnV82qSTxpJcmQEckPHW+6JzJMxHSqYrmVG0N2X6B069U8MTqw8ayTGoU/UgYDs="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15589,
+      "candidatesTokenCount": 74,
+      "totalTokenCount": 15663,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15589
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "xY4ea87-IN_LqfkPlua50Ag"
+  },
+  "parsed": {
+    "problems_found": [
+      "null_spike_one_agency"
+    ],
+    "flagged_row_ids": [],
+    "reasons": [
+      "DSNY has a null percentage of 10.1% for resolution descriptions, which is significantly higher than other agencies."
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "timestamp": "2026-12-13T16:41:23+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 101,
+  "cache_key": "f01847cff22736eed3ca5c04a6316ff8ff7d5c91c54332e651d26a36ab1299da",
+  "latency_ms": 3700.98,
+  "input_tokens": 5736,
+  "output_tokens": 1002,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 117000,\n  \"old_tax\": 114400,\n  \"recommended_regime\": \"old\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Income\",\n      \"amount\": 1425000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 112500,\n      \"clause\": \"New regime slab rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4500,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 117000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"HRA Exemption\",\n      \"amount\": 180000,\n      \"clause\": \"Section 10(13A) and Rule 2A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80C Deduction\",\n      \"amount\": 150000,\n      \"clause\": \"Section 80C\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80CCD(1B) Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 80CCD(1B)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80D Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 80D\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Home Loan Interest Deduction\",\n      \"amount\": 200000,\n      \"clause\": \"Section 24(b)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Income\",\n      \"amount\": 695000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 52250,\n      \"clause\": \"Old regime slab rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Rebate under Section 87A\",\n      \"amount\": 42250,\n      \"clause\": \"Section 87A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax after Rebate\",\n      \"amount\": 110000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4400,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 114400,\n      \"clause\": \"Computed\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3semJ+k5a5sPBh9xuWBq9h1Apy56JRoW/Ouo5LUtZTBpQgi7Ixt4RNr7vOhvgB/8yzupqUzJ7nLxSs88oFmmmxl/ukdzXsbeff408CaPKkisJx+R2ngPRRMfcUPn36dX0nK7kziTvp40fEec036g4Bw+yrjXCn0qgUf5NsguoGkdJfpaREzZAPmxTbgXruBJDROb5qHYk5qKCtFtg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5736,
+      "candidatesTokenCount": 1002,
+      "totalTokenCount": 6738,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5736
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "WX0ea7CXD_qn694PntKvyQ8"
+  },
+  "parsed": {
+    "new_tax": 117000,
+    "old_tax": 114400,
+    "recommended_regime": "old",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Income",
+        "amount": 1425000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Net Income",
+        "amount": 112500,
+        "clause": "New regime slab rates"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 4500,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "new",
+        "step": "Total Tax Liability",
+        "amount": 117000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "HRA Exemption",
+        "amount": 180000,
+        "clause": "Section 10(13A) and Rule 2A"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80C Deduction",
+        "amount": 150000,
+        "clause": "Section 80C"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80CCD(1B) Deduction",
+        "amount": 50000,
+        "clause": "Section 80CCD(1B)"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80D Deduction",
+        "amount": 75000,
+        "clause": "Section 80D"
+      },
+      {
+        "regime": "old",
+        "step": "Home Loan Interest Deduction",
+        "amount": 200000,
+        "clause": "Section 24(b)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Income",
+        "amount": 695000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Net Income",
+        "amount": 52250,
+        "clause": "Old regime slab rates"
+      },
+      {
+        "regime": "old",
+        "step": "Rebate under Section 87A",
+        "amount": 42250,
+        "clause": "Section 87A"
+      },
+      {
+        "regime": "old",
+        "step": "Tax after Rebate",
+        "amount": 110000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 4400,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Total Tax Liability",
+        "amount": 114400,
+        "clause": "Computed"
+      }
+    ]
+  }
+}

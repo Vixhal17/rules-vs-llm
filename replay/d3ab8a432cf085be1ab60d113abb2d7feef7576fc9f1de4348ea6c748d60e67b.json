@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:07+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d3ab8a432cf085be1ab60d113abb2d7feef7576fc9f1de4348ea6c748d60e67b",
+  "latency_ms": 2094.12,
+  "input_tokens": 81,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Residential Disposal Complaints often involve sanitation and recycling violations, including the failure to post required recycling notices in buildings.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3saOAINmaF890c9OQQ1BJhCNOx44UinwLJDrbu6pvDYe6J8bvV5dyNbS8i8mEQY976N8Im3maMPoTUwng41rm97B60XWYyfDF52s0p3gUUGpD95FHLudTuvwN7MQconJz+0S1J6sLbO6FxC0PA5ehjqEscfKI6EIGRaROOjZUikms27tGET3/xnLJSWhIKwgrMpeX7ET/nPi2XB1R4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "C5Aea53DEZfZjNAP3LTvyAc"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Residential Disposal Complaints often involve sanitation and recycling violations, including the failure to post required recycling notices in buildings."
+  }
+}

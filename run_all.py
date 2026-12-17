@@ -1,13 +1,14 @@
 """Reproduce every reported number across Project A and Project B with one command.
 
-Uses existing disk caches (project_a/llm/cache/) and existing downloaded NYC 311 data
-(project_b/data/nyc311_2023_sampled.csv) so Gemini is never called unless a cache entry is missing.
-Saves reproducible outputs without overwriting prior runs (tags each run with RUN_ID).
+Default mode replays all Gemini responses from replay/ with zero live API calls.
+Pass --live (with GEMINI_API_KEY in .env) to allow new live Gemini calls on cache misses.
 """
 
 from __future__ import annotations
 
+import argparse
 import csv
+import hashlib
 import json
 import os
 import re
@@ -18,6 +19,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 RESULTS_DIR = ROOT / "results"
+DATA_CSV = ROOT / "project_b" / "data" / "nyc311_2023_sampled.csv"
+EXPECTED_SHA_JSON = ROOT / "project_b" / "expected_data_sha256.json"
+LIVE_CALLS_LOG = ROOT / "project_a" / "llm" / "logs" / "run_all_live_calls.txt"
 INPUT_USD_PER_M = 0.30
 OUTPUT_USD_PER_M = 2.50
 
@@ -32,6 +36,31 @@ def _run(title: str, cmd: list[str], env: dict[str, str], capture: bool = False)
     if res.returncode != 0:
         raise SystemExit(res.returncode)
     return res.stdout if capture else ""
+
+
+def _compute_sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _check_or_download_data(env: dict[str, str]) -> None:
+    expected = json.loads(EXPECTED_SHA_JSON.read_text(encoding="utf-8"))["sha256"]
+    if not DATA_CSV.exists():
+        print(f"Data file missing ({DATA_CSV}); downloading via project_b/download.py...")
+        _run("0. Download NYC 311 2023 sample", [sys.executable, "project_b/download.py"], env)
+    actual = _compute_sha256(DATA_CSV)
+    if actual != expected:
+        print(
+            f"WARNING: SHA-256 mismatch for {DATA_CSV.name}!\n"
+            f"  expected: {expected}\n"
+            f"  actual:   {actual}\n"
+            "  (NYC Open Data source records may have changed since original download.)"
+        )
+    else:
+        print(f"Data SHA-256 verified: {actual}")
 
 
 def _parse_pytest_summary(output: str) -> dict[str, object]:
@@ -86,7 +115,6 @@ def _compute_and_save_costs(run_id: str) -> None:
             }
         )
 
-    # Project A direct live LLM (latest run_id)
     llm_rows = list(csv.DictReader((ROOT / "project_a" / "eval" / "results_llm.csv").open(encoding="utf-8")))
     latest_llm_rid = llm_rows[-1]["run_id"]
     cur_llm = [r for r in llm_rows if r["run_id"] == latest_llm_rid and r["input_tokens"]]
@@ -97,7 +125,6 @@ def _compute_and_save_costs(run_id: str) -> None:
         len(cur_llm),
     )
 
-    # Project A parser (v3_salary_period latest run_id)
     parser_rows = list(csv.DictReader((ROOT / "project_a" / "eval" / "results_parser.csv").open(encoding="utf-8")))
     v3_rows = [r for r in parser_rows if r.get("run") == "v3_salary_period" and r["input_tokens"]]
     latest_p_rid = v3_rows[-1]["run_id"]
@@ -109,7 +136,6 @@ def _compute_and_save_costs(run_id: str) -> None:
         len(cur_p),
     )
 
-    # Rules / compiled runtime = $0
     add_cost_row("project_a_rules_engine", 0.0, 0.0, 0)
     add_cost_row("project_a_compiled_runtime", 0.0, 0.0, 0)
 
@@ -128,12 +154,22 @@ def _compute_and_save_costs(run_id: str) -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Reproduce Project A & Project B results.")
+    parser.add_argument("--live", action="store_true", help="Allow live Gemini API calls when cache is missing.")
+    args = parser.parse_args()
+
     run_id = os.getenv("RUN_ID") or time.strftime("%Y%m%d_%H%M%S")
     env = dict(os.environ)
     env["RUN_ID"] = run_id
-    py = sys.executable
+    env["REPLAY_ONLY"] = "0" if args.live else "1"
+    if LIVE_CALLS_LOG.exists():
+        LIVE_CALLS_LOG.unlink()
+    env["LIVE_CALLS_LOG"] = str(LIVE_CALLS_LOG)
 
+    py = sys.executable
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+
+    _check_or_download_data(env)
 
     # 1. Project A pytest & compiled checks
     out_a = _run("1. Project A pytest", [py, "-m", "pytest", "project_a/tests", "-q"], env, capture=True)
@@ -147,19 +183,19 @@ def main() -> None:
         json.dumps({"run_id": run_id, "results": compiled_stats}, indent=2), encoding="utf-8"
     )
 
-    # 2. Project A evals (cached)
-    _run("2. Project A live LLM eval (cached A1-A5 + D1)", [py, "-m", "project_a.eval.run_llm"], env)
-    _run("3. Project A 10x determinism benchmark (cached LLM + engine + compiled)", [py, "-m", "project_a.eval.determinism"], env)
-    _run("4. Project A NL parser 52-row eval (cached)", [py, "-m", "project_a.eval.run_parser"], env)
+    # 2. Project A evals (replayed from replay/ unless --live)
+    _run("2. Project A live LLM eval (A1-A5 + D1)", [py, "-m", "project_a.eval.run_llm"], env)
+    _run("3. Project A 10x determinism benchmark", [py, "-m", "project_a.eval.determinism"], env)
+    _run("4. Project A NL parser 52-row eval", [py, "-m", "project_a.eval.run_parser"], env)
 
     # 3. Project B pytest & pipeline
     out_b = _run("5. Project B pytest", [py, "-m", "pytest", "project_b/tests", "-q"], env, capture=True)
-    _run("6. Project B dataset coverage check (no re-download)", [py, "project_b/download.py"], env)
+    _run("6. Project B dataset coverage check", [py, "project_b/download.py"], env)
     _run("7. Project B data quality profile", [py, "-m", "project_b.profile"], env)
     _run("8. Project B clean & batch split", [py, "-m", "project_b.clean"], env)
     _run("9. Project B baseline detector eval (rules + statistical)", [py, "-m", "project_b.evaluate"], env)
-    _run("10. Project B LLM batch & row eval (cached)", [py, "-m", "project_b.detectors.llm_review"], env)
-    _run("11. Project B hybrid pipeline eval (cached)", [py, "-m", "project_b.pipeline"], env)
+    _run("10. Project B LLM batch & row eval", [py, "-m", "project_b.detectors.llm_review"], env)
+    _run("11. Project B hybrid pipeline eval", [py, "-m", "project_b.pipeline"], env)
 
     pytest_counts = {
         "run_id": run_id,
@@ -169,7 +205,13 @@ def main() -> None:
     (RESULTS_DIR / "pytest_counts.json").write_text(json.dumps(pytest_counts, indent=2), encoding="utf-8")
     _compute_and_save_costs(run_id)
 
-    print(f"\nAll Project A & Project B results reproduced under run_id={run_id}.")
+    live_calls = len(LIVE_CALLS_LOG.read_text(encoding="utf-8").splitlines()) if LIVE_CALLS_LOG.exists() else 0
+    if live_calls == 0:
+        print("\nReplay mode: no live API calls")
+    else:
+        print(f"\nLive mode: {live_calls} live API call(s) made")
+
+    print(f"All Project A & Project B results reproduced under run_id={run_id}.")
 
 
 if __name__ == "__main__":

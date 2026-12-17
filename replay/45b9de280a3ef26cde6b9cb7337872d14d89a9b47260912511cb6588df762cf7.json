@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-12-13T16:47:25+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "45b9de280a3ef26cde6b9cb7337872d14d89a9b47260912511cb6588df762cf7",
+  "latency_ms": 4793.07,
+  "input_tokens": 5616,
+  "output_tokens": 562,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 249600,\n  \"old_tax\": 570960,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 2575000,\n      \"clause\": \"Assumptions\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Income\",\n      \"amount\": 2500000,\n      \"clause\": \"Gross Salary minus Standard Deduction\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 240000,\n      \"clause\": \"New regime slab rates (AY 2026-27)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 9600,\n      \"clause\": \"4% on income-tax\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 2575000,\n      \"clause\": \"Assumptions\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Income\",\n      \"amount\": 2525000,\n      \"clause\": \"Gross Salary minus Standard Deduction\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 549000,\n      \"clause\": \"Old regime slab rates for individual below 60\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 21960,\n      \"clause\": \"4% on income-tax\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ugqpWF/ShsftBCOUfK3nuQaztW3IhwNoT8JNXFcxx5NA48JfeGUzXidXE6gimQACBSzss+FleAa/bnJr6FrgIgMU9N1ZWancDa0dmauXMC2wMHiz1f7oz1D/EBl+CmpdOgJWxTr0wu/XHDYiEZ2VX34XhUbM3VbdbSRRj062i9baVJbjfXs9xx8FjrqrN4J4VJbSAox425aOh5c1w="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5616,
+      "candidatesTokenCount": 562,
+      "totalTokenCount": 6178,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5616
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "xH4ea9ztGbHH694PvMvFEA"
+  },
+  "parsed": {
+    "new_tax": 249600,
+    "old_tax": 570960,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 2575000,
+        "clause": "Assumptions"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Income",
+        "amount": 2500000,
+        "clause": "Gross Salary minus Standard Deduction"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Net Income",
+        "amount": 240000,
+        "clause": "New regime slab rates (AY 2026-27)"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 9600,
+        "clause": "4% on income-tax"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 2575000,
+        "clause": "Assumptions"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Income",
+        "amount": 2525000,
+        "clause": "Gross Salary minus Standard Deduction"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Net Income",
+        "amount": 549000,
+        "clause": "Old regime slab rates for individual below 60"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 21960,
+        "clause": "4% on income-tax"
+      }
+    ]
+  }
+}

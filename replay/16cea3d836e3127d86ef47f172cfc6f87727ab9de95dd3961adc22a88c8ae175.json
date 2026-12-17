@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:30+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "16cea3d836e3127d86ef47f172cfc6f87727ab9de95dd3961adc22a88c8ae175",
+  "latency_ms": 1826.58,
+  "input_tokens": 91,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor for a hydrant locking device request is unrelated to the noise complaint type regarding the street or sidewalk.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tIy+wheJMyya5rAMr1KVIB11u9HiN26pQeGj2770sDdjR0oJBkGA7pC/rU5qHWycWLpP1f1D5wp4jqQ3mQOEUEx0o65I0dlPw3yNIr8fcxAm26Z8byGOtcgeEAleE408d8xtDrmp4BUBkQKT62dYVCHogzyM5Qdhg++E25no6eQwpgXskh7FCG6iLKRAtAySostm52s0Jgbv3gelA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 91,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 91
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ipEea-21KPfRg8UPvMW3-A0"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor for a hydrant locking device request is unrelated to the noise complaint type regarding the street or sidewalk."
+  }
+}

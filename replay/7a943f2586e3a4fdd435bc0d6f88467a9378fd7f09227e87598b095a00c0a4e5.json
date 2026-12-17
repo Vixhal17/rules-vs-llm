@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:06+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7a943f2586e3a4fdd435bc0d6f88467a9378fd7f09227e87598b095a00c0a4e5",
+  "latency_ms": 1578.9,
+  "input_tokens": 77,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Trash is not a standard descriptor for a Blocked Driveway complaint type, which typically uses descriptors related to parked vehicles.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vcVyM0niR2cNFUqHjdpEKT1AQ3sKIJVxQjlv9a2yUuF5TV9ZZWqmr6EncesOVufgBF1V7GKmlnR1nhSUILWevzQSkcSnALY5dURAgCLkTZh02Ux5SjMPB3ZA7TkK7HdQjexM1YjD3fOiSweiCfn1w6kJ+7JTuHlKE1eRpf9icCxc09y8wppTpLEPT53VZCzS3txCjGVM5stwlm6A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "npIea6G1Carr694PwbepuQQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Trash is not a standard descriptor for a Blocked Driveway complaint type, which typically uses descriptors related to parked vehicles."
+  }
+}

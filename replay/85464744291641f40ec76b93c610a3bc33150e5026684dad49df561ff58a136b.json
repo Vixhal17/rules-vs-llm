@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "85464744291641f40ec76b93c610a3bc33150e5026684dad49df561ff58a136b",
+  "latency_ms": 1401.67,
+  "input_tokens": 78,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Consumer Complaint is a standard 311 complaint type used to report issues with local businesses, including laundromats.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vqETF9lmgmo0kQfzGJ05C1EN0rn+fRFqgxnJlz1cypn4fMPnKj0Y32MhuZWGkAvCZ8ycyLbIKazeqEIiSBRW2D6V2BeghQ0BJ2iNcPFPRalMvQzEXg7jT6A7V8SETlUM+dhWwgzfNuu1OE8gAjUASoiwHEZ3sfZneFstU/abGH64XkSFJsmlbzeC4KJNHB2uNEiWd2bApNu3OV1A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "l5Aea4_kAv3i694Px56rUQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Consumer Complaint is a standard 311 complaint type used to report issues with local businesses, including laundromats."
+  }
+}

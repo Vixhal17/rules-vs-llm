@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:53:35+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "85db2d1d2fc3e7ffb1e8f14bcac66c19545120c2b3540e24b556f158d289d8da",
+  "latency_ms": 2212.75,
+  "input_tokens": 15548,
+  "output_tokens": 78,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"numbers_as_strings\"\n  ],\n  \"flagged_row_ids\": [\n    \"996\"\n  ],\n  \"reasons\": [\n    \"Row 996 contains latitude stored as a string with text units instead of a pure numeric value.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vOZYGJm3RXK/W+lxqZL11iA61BhjWV3yvi79yeLX57fPxnLhKkNIOXRfsN8C+JvpnuCfxHPB4xLv1ZOFjfUMqcoaHNFMriMLWIOpCpOx4gmwYB3veOERNOUDm18SJzu9RalUlh1iH1/U9Ro0TZtv/CZszIiCoBHZ6Cm/XKgLUS9xLRvMr9QjkrwEFOv51xUrFc+xxzU0EH9xv9Gw0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15548,
+      "candidatesTokenCount": 78,
+      "totalTokenCount": 15626,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15548
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "R44ea9rgGcPkjuMPotD-kAI"
+  },
+  "parsed": {
+    "problems_found": [
+      "numbers_as_strings"
+    ],
+    "flagged_row_ids": [
+      "996"
+    ],
+    "reasons": [
+      "Row 996 contains latitude stored as a string with text units instead of a pure numeric value."
+    ]
+  }
+}

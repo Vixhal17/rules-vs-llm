@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:34+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8ae4e749641afe44e0c02ef74094b68023fde57553027918b5f14e8fe5ffbec8",
+  "latency_ms": 2176.72,
+  "input_tokens": 78,
+  "output_tokens": 49,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Stores and businesses frequently place merchandise, signs, or displays on the public sidewalk, which can result in pedestrian obstruction complaints filed with NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v01uxOzqdpYLW9S5st91AUaAmKWFJoZmSx/7Abr8hR43uk4wC0S42Gpvq6g0lja98zuyco8Y9/xfDnu5LTrnEwrbr3AaJy+UDAZ5YNV1OzOdbugFO/Mf8gaUMoqaIfv4mBfu9g5UTGmziZlTH4lAzIS4LyCKQuiD/knkGckymgEr0LjSt4UGodiVblpNQzPTuup6M2xYt6Gc+A6Q0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 49,
+      "totalTokenCount": 127,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "nZAea8rEOsSK3LUP3M2LwAg"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Stores and businesses frequently place merchandise, signs, or displays on the public sidewalk, which can result in pedestrian obstruction complaints filed with NYC 311."
+  }
+}

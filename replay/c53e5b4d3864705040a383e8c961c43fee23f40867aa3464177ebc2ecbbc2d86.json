@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:16+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c53e5b4d3864705040a383e8c961c43fee23f40867aa3464177ebc2ecbbc2d86",
+  "latency_ms": 2144.22,
+  "input_tokens": 86,
+  "output_tokens": 49,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Lead Kit Request (Residential) (L10) is related to water quality and drinking water testing rather than physical damage or issues with a street curb.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u0Khd/KU7gbv28Qrjl1i4Y+mdbVB9a8kfQj+IbxXAAF1OlVTMq+Pzhq+12UNTE27YXkLSHPqomz+SVBG1ejSbX+gg1bTgxEquz06eCtBScWVqRiJvPDkP5ZCKvKaZYHkScX+ptdgAHMNOWfc22FPNB9zoUmQePHZVevOpC02Ei5eOl4oA/Jn+DvjjloJQzufTV4O4WbMS0Ip9+l6o="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 86,
+      "candidatesTokenCount": 49,
+      "totalTokenCount": 135,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 86
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "5JIea6nvH-PdqfkPw9el2As"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Lead Kit Request (Residential) (L10) is related to water quality and drinking water testing rather than physical damage or issues with a street curb."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "0ccd6d6f269c57adaab8f2c9ab862d3c116e6ced38a27f05830a695307191c85",
+  "latency_ms": 2382.46,
+  "input_tokens": 80,
+  "output_tokens": 45,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"An obscured license plate is a common and plausible descriptor used when reporting an illegally parked vehicle where the plates are intentionally covered or unreadable.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sZn74XdkMAYHPG+dwww9RAodnC0wcs9KNx341RQggoql5SV5IqJ0w1fV2yeg84GOYwgET7+hegr3g/jtnBlwRQjG3N0NVFC/OzgMVA1SybVf/JZqLnLivC1F4CjypLiDjbIcMqm+6XCCwofRymExcjNGmZId4PNpMQmn5aV9TSQukxvA45R9ryyW6gSFG3N0yEv+ZkbUPp84ercgQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "I5Aea83ULOC54t4PupW0oAU"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "An obscured license plate is a common and plausible descriptor used when reporting an illegally parked vehicle where the plates are intentionally covered or unreadable."
+  }
+}

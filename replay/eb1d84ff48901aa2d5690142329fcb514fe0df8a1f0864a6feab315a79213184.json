@@ -1,0 +1,150 @@
+{
+  "timestamp": "2026-12-13T16:40:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 108,
+  "cache_key": "eb1d84ff48901aa2d5690142329fcb514fe0df8a1f0864a6feab315a79213184",
+  "latency_ms": 3996.61,
+  "input_tokens": 5580,
+  "output_tokens": 927,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 0,\n  \"old_tax\": 10920,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 775000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 700000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 25000,\n      \"clause\": \"New regime tax slab: 3,00,001 to 7,00,000 at 5%\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Rebate under Section 87A\",\n      \"amount\": 25000,\n      \"clause\": \"New regime Section 87A rebate\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Final Tax Liability\",\n      \"amount\": 0,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 775000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 725000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 57500,\n      \"clause\": \"Old regime tax slab: 2,50,000 to 5,00,000 at 5% (12,500) + 5,00,000 to 7,25,000 at 20% (45,000)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Rebate under Section 87A\",\n      \"amount\": 0,\n      \"clause\": \"Section 87A not applicable as net income exceeds 5,00,000\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax after Rebate\",\n      \"amount\": 57500,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 2300,\n      \"clause\": \"4% on income-tax\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 59800,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Marginal Relief\",\n      \"amount\": 48880,\n      \"clause\": \"Marginal relief where total income exceeds 5,00,000\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Final Tax Liability\",\n      \"amount\": 10920,\n      \"clause\": \"Computed\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sHwCa9f8e3P0mo5IbiA9e0SwzVV3Kw4pmU8PLRe7ZwJQEkYEdt6obIrudDH31Bfan+Ni5TTGXkmna9WGdt2X+iaa7OdfwlujWAvrmcloxBZrNPCFKZobhcEmHHK/4m9XEljwbk33z17m6ukzb+DM/C8jXqg5Cb9kKtnoVWGlQX+Sonnj9o9+JSx/vm/EygBiy++9tkSStN4fs3pB4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5580,
+      "candidatesTokenCount": 927,
+      "totalTokenCount": 6507,
+      "cachedContentTokenCount": 2011,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5580
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2011
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "I30ea9zGHKeX0r4P5MWLGA"
+  },
+  "parsed": {
+    "new_tax": 0,
+    "old_tax": 10920,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 775000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Taxable Income",
+        "amount": 700000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Total Income",
+        "amount": 25000,
+        "clause": "New regime tax slab: 3,00,001 to 7,00,000 at 5%"
+      },
+      {
+        "regime": "new",
+        "step": "Rebate under Section 87A",
+        "amount": 25000,
+        "clause": "New regime Section 87A rebate"
+      },
+      {
+        "regime": "new",
+        "step": "Final Tax Liability",
+        "amount": 0,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 775000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Taxable Income",
+        "amount": 725000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Total Income",
+        "amount": 57500,
+        "clause": "Old regime tax slab: 2,50,000 to 5,00,000 at 5% (12,500) + 5,00,000 to 7,25,000 at 20% (45,000)"
+      },
+      {
+        "regime": "old",
+        "step": "Rebate under Section 87A",
+        "amount": 0,
+        "clause": "Section 87A not applicable as net income exceeds 5,00,000"
+      },
+      {
+        "regime": "old",
+        "step": "Tax after Rebate",
+        "amount": 57500,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 2300,
+        "clause": "4% on income-tax"
+      },
+      {
+        "regime": "old",
+        "step": "Total Tax Liability",
+        "amount": 59800,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Marginal Relief",
+        "amount": 48880,
+        "clause": "Marginal relief where total income exceeds 5,00,000"
+      },
+      {
+        "regime": "old",
+        "step": "Final Tax Liability",
+        "amount": 10920,
+        "clause": "Computed"
+      }
+    ]
+  }
+}

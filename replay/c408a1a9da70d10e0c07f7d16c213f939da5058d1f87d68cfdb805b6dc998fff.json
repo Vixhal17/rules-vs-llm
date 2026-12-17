@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:44+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c408a1a9da70d10e0c07f7d16c213f939da5058d1f87d68cfdb805b6dc998fff",
+  "latency_ms": 1865.78,
+  "input_tokens": 319,
+  "output_tokens": 180,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Salary has conflicting values of 12 lakh and 15 lakh.\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sE8q4hjIUz+p34FmzCyemWIoSH1xT/2uuW2aqwraLsp2YB/hTsu4d85CgEfvjMX17AkvM4BNuqeVMb3oF26r+XFlWcoNviSzLw2HyqF/YsadphHHr4VyaStqUweC2icp446BiX1udsOWCvjXx9IYu49HiM2uhzNY7vjfrsNDwrf/aUX8HoqSWrTg1GGxpLGMXxtg+pa+BrsLsVjA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 319,
+      "candidatesTokenCount": 180,
+      "totalTokenCount": 499,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 319
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "QIAea4i0ApKQ694PpqC-IA"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [],
+    "contradictions": [
+      "Salary has conflicting values of 12 lakh and 15 lakh."
+    ]
+  }
+}

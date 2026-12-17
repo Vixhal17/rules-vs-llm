@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T17:04:28+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7aa39755f52ef1b62330331e40dcad5fee335407115934879fd1026693251f34",
+  "latency_ms": 1932.46,
+  "input_tokens": 484,
+  "output_tokens": 234,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": 600000,\n  \"hra_received\": null,\n  \"rent_paid\": 300000,\n  \"city\": \"Delhi\",\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"annual\",\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Contradiction between stating 'I pay no rent' and 'rent paid is 25000 per month in Delhi'\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sU0is874NH/mwOaiI720bqoYQP2lNnsmTD2Ba0s+s4RcXZdMXDxbA0SVSrcgzHH/vc7A/mDtOe7GsO52SFHZitxh/6isvLQEzOByTHgsZaZpB0pS5vgSl5r25BOKXUtWDtlCQ88Q322lViwvntBT0yIyb+toU/KO+V2oE3cxxJas3NpZxywKvZpCcwJYoQlKFgyarofvBB4z9mSw=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 484,
+      "candidatesTokenCount": 234,
+      "totalTokenCount": 718,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 484
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "w4Iea6LYPOD0694Pv8O7OA"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1500000,
+    "basic_plus_da": 600000,
+    "hra_received": null,
+    "rent_paid": 300000,
+    "city": "Delhi",
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "annual",
+    "ambiguities": [],
+    "contradictions": [
+      "Contradiction between stating 'I pay no rent' and 'rent paid is 25000 per month in Delhi'"
+    ]
+  }
+}

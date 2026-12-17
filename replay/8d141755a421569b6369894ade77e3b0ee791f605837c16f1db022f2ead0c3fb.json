@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:25+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8d141755a421569b6369894ade77e3b0ee791f605837c16f1db022f2ead0c3fb",
+  "latency_ms": 1678.0,
+  "input_tokens": 81,
+  "output_tokens": 56,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Food Vendor' is unrelated to the complaint type 'Unsanitary Animal Pvt Property', which typically pertains to issues like animal waste or pests on private property rather than food vending.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vaFsEtJ3iErJJwDGbXO24fCeJVf4h9K63sTGARGWBZBNeaOhd8Hinrx9WCOM0hRPB7BxPH4qsTE4Ii4ba09jkPCZp8YF6dw9IoLtP8T5mHrfTOw00r2vLXG3sUUuBzzzcuATVgtI+hCt5Ng0ceDt7gUyd2SEXQ0U4mAfYQowEfe94fFkG/H65cDhwPOROrdJocYO0DXL6Ey7zj2Ls="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 56,
+      "totalTokenCount": 137,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "wZEea_CSHoO54t4P4aOE4A0"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Food Vendor' is unrelated to the complaint type 'Unsanitary Animal Pvt Property', which typically pertains to issues like animal waste or pests on private property rather than food vending."
+  }
+}

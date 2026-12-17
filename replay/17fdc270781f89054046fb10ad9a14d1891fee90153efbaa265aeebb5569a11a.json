@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "17fdc270781f89054046fb10ad9a14d1891fee90153efbaa265aeebb5569a11a",
+  "latency_ms": 1704.46,
+  "input_tokens": 80,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"After Hours Work - Illegal is typically associated with Construction complaint types rather than Illegal Parking.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sRqk5YX+GOvbXL9xV4F+ESl3QeBp31lq8isqC/0Gx1YvkCW3GYG8HIxSZnEJs6c4efA0kp8dMv4vY8XFIjgcXuyKCKaaRCBBw2HPNddc9Z+xpq/Dg7zCO5rDJ2TaLtAVg2T9cM3VMCNEh8ybjUBV9KQnVG1Nifc2UefSKPA+At7UPbka71ylX74sKB7qnHg/HUmKN7ePA/MSuvhl8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "eZIea577HO31694P5I6KyAo"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "After Hours Work - Illegal is typically associated with Construction complaint types rather than Illegal Parking."
+  }
+}

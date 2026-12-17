@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-16T19:17:13+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c9c7f32d2c861ea7b48bf0c1d3dc0eb803806be186f0cc61279a45daedc485c8",
+  "latency_ms": 1366.12,
+  "input_tokens": 100,
+  "output_tokens": 63,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Municipal parking facility lots can accumulate dirt, litter, and debris, making this a plausible complaint descriptor pair.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s2wE5XWuvRalb9hg0TILwx3EHA4WqQGA1waI1XQ40AcwBCOalE1QV08Qdl0JIaOrjGwMwliQjI9pP8ELzugWWKUuE4gOLHCsucbpsLKtmGQ1c0/oaHuVoTnnjhtqMkFsnfTCLZ0cflV11sN9ULiCH9l6HflbK5L6JLWjP3dzR9D1TPOn5BwDE8jPhKVtEFbwPXg1zw1D/PbUAV8nA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 100,
+      "candidatesTokenCount": 63,
+      "totalTokenCount": 163,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 100
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "hpYia6O9PMjdg8UP0bSy-Qc"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Municipal parking facility lots can accumulate dirt, litter, and debris, making this a plausible complaint descriptor pair."
+      }
+    ]
+  }
+}

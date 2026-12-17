@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:17+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "390ec7e7792bfa3cc296614dedffb13924711f1737f26c1b1586ea48ce238ca4",
+  "latency_ms": 2078.75,
+  "input_tokens": 90,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Plumbing work related to permits, standpipes, or sprinklers falls under plumbing and construction categories rather than a Sidewalk Condition.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sW+ropbmSdC8U+n4sbUxv4KrDYCIjsLqq6lzm/RAY22E8UaTIZVh6eGP+vpfVtarPIsFTTEvSnZv3sDCh57XyDAIOzLUAjgBRyNgYQym8+E8whufTu+NeSrqnEkWRPrqujolw/BLU4oyx9n8fTaEE0yZZN4UwpK/Q4qs7YUqaSF0O3k2z6XWt9ZhlilNsx6+H/4rHa9j/vTjVSNSU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 90,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 134,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 90
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "qZIea9DhKePf694P6pjAsAw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Plumbing work related to permits, standpipes, or sprinklers falls under plumbing and construction categories rather than a Sidewalk Condition."
+  }
+}

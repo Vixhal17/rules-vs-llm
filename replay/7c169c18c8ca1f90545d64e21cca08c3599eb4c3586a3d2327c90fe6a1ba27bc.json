@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-13T17:54:44+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7c169c18c8ca1f90545d64e21cca08c3599eb4c3586a3d2327c90fe6a1ba27bc",
+  "latency_ms": 2274.23,
+  "input_tokens": 15591,
+  "output_tokens": 57,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"exact_duplicates\"\n  ],\n  \"flagged_row_ids\": [],\n  \"reasons\": [\n    \"The batch summary reports 20 exact duplicate records present.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sNvUeMk881JkMQJ7WCSWpRa8cMnRoIWBNt3jg3rq2Qax3IXwTXZgo5nGY/W35nNjkd/Dd81ArFZyHLyklqRenOKF8UnJCtK7VortL2rXXdEC+0EjvLKRvYKGgdZAhcEMPgFUw2xt/NWIw9qX/QsR016+6IJkJJh0wS5BGpfbV2XAvBhE4pT1uAppyaMAM/KFXHvTNG7LB2+lZ+zX4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15591,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 15648,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15591
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "i44ea-TpLIbVqfkP27-rMA"
+  },
+  "parsed": {
+    "problems_found": [
+      "exact_duplicates"
+    ],
+    "flagged_row_ids": [],
+    "reasons": [
+      "The batch summary reports 20 exact duplicate records present."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:14+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7933ee73894518d5f4c09affe5345604cd3d8cb935dcd7be916c874cc15a552b",
+  "latency_ms": 1902.17,
+  "input_tokens": 82,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A complete lack of water in a residential building creates an unsanitary living condition and is commonly reported under this complaint type.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3t7sNAnkH+fM4UTygUWSJKHmr9fkUZSDuIYrsULwfgiKwFZ9w3NN/vfztmfkyauIInvmEAIZWcYANKtFMpwZk8EpVwcbpQpDuDfHMhWDC40MgCoxJ2Seb5FXcx1idXF0dSNmnDqfU7BdmuIoOhYaeYNAph+jBo7Z9rMC9s752ZUsJxD9p7cHkUPWCG0T/TwL7bU+aYy3LlMnb8UQg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ppIea7fDA6rr694PwbepuQQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A complete lack of water in a residential building creates an unsanitary living condition and is commonly reported under this complaint type."
+  }
+}

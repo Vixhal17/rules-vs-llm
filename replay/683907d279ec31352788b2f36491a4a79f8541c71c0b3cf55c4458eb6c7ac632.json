@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:17+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "683907d279ec31352788b2f36491a4a79f8541c71c0b3cf55c4458eb6c7ac632",
+  "latency_ms": 1661.6,
+  "input_tokens": 85,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Planted More Than 2 Years Ago' pertains to forestry and tree maintenance, which is entirely unrelated to 'For Hire Vehicle Complaint'.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ttfe3o0xKrjCs3ey7fxr3y4kgfv2u5iwePd5oLzShyE5fA30/UylwLQwkQcXBJ5CC49TT1SlpFOzMQrnp0da7hdeWv8BUHavqCpYbV5fQQV10pkRucMFA63ZEcYb6yrjn6O+B+zT+JtqAOvuCtDIISsiXXHrNsS+ao3kF2oJvcUYWfCGQkoNL7fiJgPo+PY9npslZqA+teZny5og0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 85,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 133,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 85
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "9ZEea7HIHa3b4t4P9aeseA"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Planted More Than 2 Years Ago' pertains to forestry and tree maintenance, which is entirely unrelated to 'For Hire Vehicle Complaint'."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-13T16:40:03+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 101,
+  "cache_key": "c538806338ec2820654a1fca18b0336bcc53701165f11df93411502ea18d9823",
+  "latency_ms": 3134.4,
+  "input_tokens": 5580,
+  "output_tokens": 621,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 0,\n  \"old_tax\": 0,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 775000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Income\",\n      \"amount\": 700000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 20000,\n      \"clause\": \"New regime tax rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 20000,\n      \"clause\": \"New regime section 87A rebate\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Final Tax Liability\",\n      \"amount\": 0,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 775000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Income\",\n      \"amount\": 725000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 57500,\n      \"clause\": \"Old regime tax rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 0,\n      \"clause\": \"Old regime section 87A rebate\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Final Tax Liability\",\n      \"amount\": 59800,\n      \"clause\": \"Computation with Cess\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s/tTVMmWCL6mL6e6u21BwMWxV+XVAMijkCCfzUmdmCSbVxqK3VV4eQbiyye2b3hEirBHO+vD5pbAEImm5d4/TvAVvLBNHpaGtyLa356v2sAaKhT2Kpqpvg3pM0cXxGGPld9qhNWu+pOUMAhdWDvbZmnI1lEwGVSQeUd5QmXO2/nhDY+RQVfcPN0bSZDmOsXLK8egVVk7mMaNxmFIM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5580,
+      "candidatesTokenCount": 621,
+      "totalTokenCount": 6201,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5580
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Cn0ea53rEMO4694P6oCtqAI"
+  },
+  "parsed": {
+    "new_tax": 0,
+    "old_tax": 0,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 775000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Income",
+        "amount": 700000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Net Income",
+        "amount": 20000,
+        "clause": "New regime tax rates"
+      },
+      {
+        "regime": "new",
+        "step": "Rebate under section 87A",
+        "amount": 20000,
+        "clause": "New regime section 87A rebate"
+      },
+      {
+        "regime": "new",
+        "step": "Final Tax Liability",
+        "amount": 0,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 775000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Income",
+        "amount": 725000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Net Income",
+        "amount": 57500,
+        "clause": "Old regime tax rates"
+      },
+      {
+        "regime": "old",
+        "step": "Rebate under section 87A",
+        "amount": 0,
+        "clause": "Old regime section 87A rebate"
+      },
+      {
+        "regime": "old",
+        "step": "Final Tax Liability",
+        "amount": 59800,
+        "clause": "Computation with Cess"
+      }
+    ]
+  }
+}

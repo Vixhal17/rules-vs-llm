@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-16T19:28:04+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "b56b2ec835773212d237785f77ddc376252e11019a16829c8267fd22cfd346e7",
+  "latency_ms": 2780.48,
+  "input_tokens": 561,
+  "output_tokens": 787,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"Hitting Power Lines is unrelated to Street Condition.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Use Outside is not a valid descriptor for Blocked Driveway.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Blocking Street is a plausible descriptor for Illegal Parking.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"Double Parked Blocking Vehicle is mismatched with PAINT/PLASTER.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"St Name - Attached to Pole is not related to SAFETY.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"DOOR is not a standard descriptor for Dirty Condition.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Bird is unrelated to Illegal Dumping.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"Restaurant is not a valid descriptor for Damaged Tree.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"Injured Wildlife is unrelated to Illegal Parking.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"Blocked Bike Lane is not a descriptor for Water System.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Litter is mismatched with PAINT/PLASTER.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": false,\n      \"reason\": \"Sign/Awning/Marquee - Illegal/No Permit is unrelated to Dirty Condition.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"No Private Carter is not a descriptor for Illegal Parking.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": true,\n      \"reason\": \"Coming into Apartment is a valid descriptor for DOOR/WINDOW.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Plumbing-Defective is unrelated to Illegal Parking.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": true,\n      \"reason\": \"Trash is a plausible condition associated with Rodent complaints.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"Street Light Dayburning is mismatched with Illegal Parking.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Tree Alive - in Poor Condition is unrelated to Blocked Driveway.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": false,\n      \"reason\": \"Drag Racing is unrelated to UNSANITARY CONDITION.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u1Fk/3t3tvbebVXeTEcIgQXpZ61E/ZChIVs7gUFMxUwlTjfATZgFamnz8nxNl9Pj7Qq2eSZNtHElc/Zdm8eRSX4ZWopAviL0Ms9J/QuVyyKC/XkXA7c88MbSBngAc0DWsMz8L2BiLCUrW4y6s541d0YDFCXilOAlgyO0HfMc2ZwbcSaY0przwrpYRX5KOl6U4uFEDFGY4jidp5Vps="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 561,
+      "candidatesTokenCount": 787,
+      "totalTokenCount": 1348,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 561
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "EJkia--DOv-g4t4Pyd72oAw"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "Hitting Power Lines is unrelated to Street Condition."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Use Outside is not a valid descriptor for Blocked Driveway."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Blocking Street is a plausible descriptor for Illegal Parking."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "Double Parked Blocking Vehicle is mismatched with PAINT/PLASTER."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "St Name - Attached to Pole is not related to SAFETY."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "DOOR is not a standard descriptor for Dirty Condition."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Bird is unrelated to Illegal Dumping."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "Restaurant is not a valid descriptor for Damaged Tree."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Injured Wildlife is unrelated to Illegal Parking."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "Blocked Bike Lane is not a descriptor for Water System."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Litter is mismatched with PAINT/PLASTER."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "Sign/Awning/Marquee - Illegal/No Permit is unrelated to Dirty Condition."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "No Private Carter is not a descriptor for Illegal Parking."
+      },
+      {
+        "id": 13,
+        "valid_pair": true,
+        "reason": "Coming into Apartment is a valid descriptor for DOOR/WINDOW."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Plumbing-Defective is unrelated to Illegal Parking."
+      },
+      {
+        "id": 15,
+        "valid_pair": true,
+        "reason": "Trash is a plausible condition associated with Rodent complaints."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Street Light Dayburning is mismatched with Illegal Parking."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Tree Alive - in Poor Condition is unrelated to Blocked Driveway."
+      },
+      {
+        "id": 18,
+        "valid_pair": false,
+        "reason": "Drag Racing is unrelated to UNSANITARY CONDITION."
+      }
+    ]
+  }
+}

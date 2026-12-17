@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-13T17:03:53+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f33ff27182acda8b54e7e40589083810276679b1add39a8969ce325a1ef64f1c",
+  "latency_ms": 2567.13,
+  "input_tokens": 469,
+  "output_tokens": 222,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"unstated\",\n  \"ambiguities\": [\n    \"Salary period (monthly or annual) is not stated.\"\n  ],\n  \"contradictions\": [\n    \"Two conflicting salary amounts are mentioned: 12 lakh and 15 lakh.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uTaM4qzIpZ4tXscmRYL0Sa6Ay1VPe5vEMiEL28w8LyiCA6n5xn6vf85+mkdypPOYBRUkiHGjQoV5oTtkskxdNePUWyq4/T9/xYjyXJRMXt0geKGHkhrlAr/D7Z4EfIOtIMnWTDVZwPxfIT4CG+YFg7RjVeYldblW2Iq93mBP4EpxFFJ0RLRYMT+ZiqbVhNDsBAJ/x/OcPlfxOTnSM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 469,
+      "candidatesTokenCount": 222,
+      "totalTokenCount": 691,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 469
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "oIIea7i4HryijuMPmI-vqAY"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "unstated",
+    "ambiguities": [
+      "Salary period (monthly or annual) is not stated."
+    ],
+    "contradictions": [
+      "Two conflicting salary amounts are mentioned: 12 lakh and 15 lakh."
+    ]
+  }
+}

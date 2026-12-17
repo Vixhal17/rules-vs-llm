@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:30+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c9d598de9ea69c9fa56490aa56000ae479f3a37c41cdf0b3de6223527a87597f",
+  "latency_ms": 1461.38,
+  "input_tokens": 80,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Blocked hydrant complaints are categorized under Street Condition or Hydrant issues, not DOOR/WINDOW.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3suqMP5eK3wNjnypgkBBHCVD2kDIQ/j+ja+1T85Zpe1wL4cQ5dyVSSM2XX801H58Sq2GuP2Jez1hqCVEDPgAIUCoeMZGn5S2W8KH3nJQ1W8prKBxlIHRWklurnGrTZKvGr7BJhKdyfQFk2IR3LynAwj604ilE7z1t+13Uh5ijfIdv3mq8z8/gYqTipW0kLM6UNheQfgkoP6Y9tx9ew="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 116,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "tpIea-bKNv-jqfkPhIHBuAg"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Blocked hydrant complaints are categorized under Street Condition or Hydrant issues, not DOOR/WINDOW."
+  }
+}

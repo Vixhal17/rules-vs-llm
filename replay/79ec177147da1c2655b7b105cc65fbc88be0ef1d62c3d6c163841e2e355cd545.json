@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:00:20+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "79ec177147da1c2655b7b105cc65fbc88be0ef1d62c3d6c163841e2e355cd545",
+  "latency_ms": 6352.87,
+  "input_tokens": 78,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Sewer issues are commonly reported under plumbing complaints as they relate to interior or private drainage systems within a building.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vNZc2/je4AsvP4mPp9Soh9xd4NgTUe8J6QPS3XP0VubeZJewdp/JfO6JEnIpfOmdB9COn6+ndVk1OgpjN/11RPp3dthdkFLU1btaMzGusUdpKka7XLPyVddPMD8qAlS2OJw2imgyWN//2MyAzuL9rusI6TL/k9LFePRIhg/djMcog53mGz+qKzEUrDicYIhCfJV3aIHIvsb/3US38="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "148ea4KwNLPTmNMPqe73uAE"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Sewer issues are commonly reported under plumbing complaints as they relate to interior or private drainage systems within a building."
+  }
+}

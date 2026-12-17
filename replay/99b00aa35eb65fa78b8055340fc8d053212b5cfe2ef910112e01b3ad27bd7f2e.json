@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "99b00aa35eb65fa78b8055340fc8d053212b5cfe2ef910112e01b3ad27bd7f2e",
+  "latency_ms": 1775.29,
+  "input_tokens": 80,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Flyers and handbills are common methods of illegal posting on public property like poles and street furniture in NYC.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tm/Co3peCaZbtL2AsuSvJPBhcvYht1tSyHCHgahKrPxh3QnVsYFYluchFp43TvbYeKGXTsHpJuSWdwLfvC1evvPt0YQBW2RbvDYOZ/8zD1E0rShJ8BJzQKMzyKpQEEIGszEOI3GoAZDNFo89Py+MhwonH/VTEVSEWj2PY1RH5yfI2TLmuAKrPrwrX0sHkihf6uCFohrWM0BbRz344="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "EJAea7XsGtzN694PjoXSkAg"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Flyers and handbills are common methods of illegal posting on public property like poles and street furniture in NYC."
+  }
+}

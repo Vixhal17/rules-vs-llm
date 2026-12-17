@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:59+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ae98bbf14e8acaa39c91eef8cc583ef929c137027a112ebb471f04c1395bd89f",
+  "latency_ms": 1775.22,
+  "input_tokens": 81,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'No Water (WNW)' pertains to water utility issues, which is completely unrelated to the 'Blocked Driveway' complaint type.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vzmSONeCOjH8+Lx4JTaZq+g3xQwR5XtnItGK9cAe6r8nJaop2Gwl4vqbkKIvbOWlAIXQ44xGQ+oAJAmND/Yf+eSASWdYVEOnSs2panBYnmZ6bugUqOE++Az6pAHWh8/9hoXYzxtQS2PM6P46f9qx10fU2w5IzJnIsSU1KoR1ZGltRvzR5hqMWKv4/mrHgBZLYHlaY+QE+vCyyX4w=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 129,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "D5Mea-_zCcPR3LUP8JeEyAc"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'No Water (WNW)' pertains to water utility issues, which is completely unrelated to the 'Blocked Driveway' complaint type."
+  }
+}

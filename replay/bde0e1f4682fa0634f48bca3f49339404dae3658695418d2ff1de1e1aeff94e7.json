@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:55+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "bde0e1f4682fa0634f48bca3f49339404dae3658695418d2ff1de1e1aeff94e7",
+  "latency_ms": 2092.96,
+  "input_tokens": 80,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"A complaint about a large number of mosquitoes is related to vector control and sanitation rather than parking enforcement.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tkZOd9hwjCMQ449s0n1NkmjPV/Wd0i6MNijkakdNc8Ut1UJy2UFcEfS1Nf9WGAdtBo+nJh4BwsaQ8F8uFARSQobJ5In5OqqCZ/ccjDsn+aAg2vLi5qVfgbGSL6RJBtim/mpiEaSBvmtaCS00vA1UOOJroUKNey2k641F77Aoxlcyfb51ZMuIAK6ccn3MI57jn/PuX03WoQbvhE550="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "C5Mea_rQGJL5694Po-mniAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "A complaint about a large number of mosquitoes is related to vector control and sanitation rather than parking enforcement."
+  }
+}

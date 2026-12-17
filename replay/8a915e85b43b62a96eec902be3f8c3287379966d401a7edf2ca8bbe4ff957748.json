@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:15+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8a915e85b43b62a96eec902be3f8c3287379966d401a7edf2ca8bbe4ff957748",
+  "latency_ms": 1966.42,
+  "input_tokens": 87,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor regarding an illegal sign or awning belongs to the Department of Buildings complaint types rather than a general 'Dirty Condition' request.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sGLUY4MNd8Z9r/jXcbiB/RPw42JEbMYo/IsK6ecqjU2RiU4kg8owApesMrZQcDQ7/6iF0qr3oIiB9cLXEVYoRszl3fwLEX1jMyeRNTKz+0SwQ2Mhf0U+5bPoycl6mcimqMMAdBGHV1gSG9JrrAwrk1H1WAqEwFGhsxe+biOrcumeRBjCgCtpiVE4FFFh1cGNBq0/4+/+NkJtJpAjc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 87,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 131,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 87
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "a5Iea5rxEIHIz7sP1ZDomA0"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor regarding an illegal sign or awning belongs to the Department of Buildings complaint types rather than a general 'Dirty Condition' request."
+  }
+}

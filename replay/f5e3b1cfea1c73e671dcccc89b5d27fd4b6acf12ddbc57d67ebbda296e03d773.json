@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:17+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f5e3b1cfea1c73e671dcccc89b5d27fd4b6acf12ddbc57d67ebbda296e03d773",
+  "latency_ms": 1963.86,
+  "input_tokens": 82,
+  "output_tokens": 52,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Clothing, Shoe, or Accessories Store' does not match the 'Water System' complaint type, as it pertains to retail businesses rather than municipal water infrastructure.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sg84EvswNcpZey/Gy9cn+19tQj4VAGEcp9Xu5wet4qv03BPy8C90rBWSzWudsblFN6WqgCwtx5v6e2f1MjK7L/+1coHI2j6zJ93Tlp9FzOpEsQ7en4zYcrQCCRwXzLhqsilEDubt5CF853cuoW1eb53QBQ5v7tNnubq7dxlxEmobeTz0E2XZfoS9NEVkf8oFE9cqfM87RpR6BfO6E="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 52,
+      "totalTokenCount": 134,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "uJEea-KwM43k4t4Pqa-J6AQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Clothing, Shoe, or Accessories Store' does not match the 'Water System' complaint type, as it pertains to retail businesses rather than municipal water infrastructure."
+  }
+}

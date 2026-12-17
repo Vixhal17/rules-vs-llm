@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:48+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "6255441f701a0ae4666fcec823e156dfa98630fffc94443d17376f0fdb3df51a",
+  "latency_ms": 1604.47,
+  "input_tokens": 82,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Working Contrary To Stop Work Order is a descriptor associated with Construction rather than residential noise complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tXDdFOguTvhyuJRBH9BAZskSvJXSrsoynVaw73tV4dmadlW2qeEMdvGGPsGuMegaC/isUF8wM6CMbJVIyyhUQNYv8g/cwX8GcFKU1AWjshRMYYHW/kPDpKUJd/z8OaJ1+psBhfFjViVtmtarr9kzXKb+bcBAcBwW433gM3VEeun3HUlrJBsiGJ+G2N+mkaysYCZW7+UKcd0of0+10="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "nJEea6HNH--74-EPh9Lz4AY"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Working Contrary To Stop Work Order is a descriptor associated with Construction rather than residential noise complaints."
+  }
+}

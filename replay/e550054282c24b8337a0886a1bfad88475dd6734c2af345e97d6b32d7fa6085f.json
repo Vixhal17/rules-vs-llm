@@ -1,0 +1,131 @@
+{
+  "timestamp": "2026-12-13T16:29:43+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e550054282c24b8337a0886a1bfad88475dd6734c2af345e97d6b32d7fa6085f",
+  "latency_ms": 3023.64,
+  "input_tokens": 5736,
+  "output_tokens": 789,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 117000,\n  \"old_tax\": 83200,\n  \"recommended_regime\": \"old\",\n  \"steps\": [\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"HRA Exemption\",\n      \"amount\": 180000,\n      \"clause\": \"Section 10(13A) and Rule 2A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80C Deduction\",\n      \"amount\": 150000,\n      \"clause\": \"Section 80C\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80CCD(1B) Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 80CCD(1B)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80D Self Deduction\",\n      \"amount\": 25000,\n      \"clause\": \"Section 80D(2)(a)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80D Parents Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 80D(2)(b)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Home Loan Interest Deduction\",\n      \"amount\": 200000,\n      \"clause\": \"Section 24(b)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Income\",\n      \"amount\": 795000,\n      \"clause\": \"Section 288A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 80000,\n      \"clause\": \"Old regime individual slab rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 3200,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia) Proviso\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Total Income\",\n      \"amount\": 1425000,\n      \"clause\": \"Section 288A\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 112500,\n      \"clause\": \"New regime individual slab rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4500,\n      \"clause\": \"Health and Education Cess\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tTPo+zNwIrHgKcXQnQu176jBIFJiGwRVzK3ujn0phioTnILfOzsa46MVHlh2gJc1op2Zqc3bgSP/gvElwrOWAT5Zui1UN1hS3XlUHIORHN1Mr7BmLLbFH5aDwvFhW5oqmbLyRQGh7mZ4pkHNPNTG3dxJOyauAcelYZL5Dkx/HcUVaSMobUevmJQshjwaR2pLCCbID13pVYrTeGCGk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5736,
+      "candidatesTokenCount": 789,
+      "totalTokenCount": 6525,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5736
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "nnoea7mJGcWi4t4PsJfYgQg"
+  },
+  "parsed": {
+    "new_tax": 117000,
+    "old_tax": 83200,
+    "recommended_regime": "old",
+    "steps": [
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "HRA Exemption",
+        "amount": 180000,
+        "clause": "Section 10(13A) and Rule 2A"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80C Deduction",
+        "amount": 150000,
+        "clause": "Section 80C"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80CCD(1B) Deduction",
+        "amount": 50000,
+        "clause": "Section 80CCD(1B)"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80D Self Deduction",
+        "amount": 25000,
+        "clause": "Section 80D(2)(a)"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80D Parents Deduction",
+        "amount": 50000,
+        "clause": "Section 80D(2)(b)"
+      },
+      {
+        "regime": "old",
+        "step": "Home Loan Interest Deduction",
+        "amount": 200000,
+        "clause": "Section 24(b)"
+      },
+      {
+        "regime": "old",
+        "step": "Total Income",
+        "amount": 795000,
+        "clause": "Section 288A"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Total Income",
+        "amount": 80000,
+        "clause": "Old regime individual slab rates"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 3200,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia) Proviso"
+      },
+      {
+        "regime": "new",
+        "step": "Total Income",
+        "amount": 1425000,
+        "clause": "Section 288A"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Total Income",
+        "amount": 112500,
+        "clause": "New regime individual slab rates"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 4500,
+        "clause": "Health and Education Cess"
+      }
+    ]
+  }
+}

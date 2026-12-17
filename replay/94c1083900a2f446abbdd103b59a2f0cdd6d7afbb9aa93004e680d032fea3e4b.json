@@ -1,0 +1,114 @@
+{
+  "timestamp": "2026-12-16T19:17:50+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "94c1083900a2f446abbdd103b59a2f0cdd6d7afbb9aa93004e680d032fea3e4b",
+  "latency_ms": 3414.81,
+  "input_tokens": 446,
+  "output_tokens": 572,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Litter baskets can be misused for household garbage dumping.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Plants generally do not generate odor-related complaints in this context.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Residential disposal complaints include issues with missing recycling posters.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"Taxi reports include complaints about drivers by non-passengers.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": true,\n      \"reason\": \"Sewer complaints cover catch basin grating issues.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": true,\n      \"reason\": \"Illegal posting complaints commonly involve flyers or handbills.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": true,\n      \"reason\": \"Dumpster complaints often involve them being left uncovered.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": true,\n      \"reason\": \"General construction complaints include historical safety inspections for retaining walls.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer complaints include issues regarding illegal tobacco sales.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer complaints handle issues related to licensed tour guides.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": true,\n      \"reason\": \"DEP street conditions include severe street cave-ins.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": true,\n      \"reason\": \"Dept of Investigations handles integrity complaint referrals.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"License plate obscured is typically a traffic violation handled by police, not standard parking complaints.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": true,\n      \"reason\": \"Day care complaints can involve summer camp facilities.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vZFpHZ3MethfzhATO10j5XT+PKTL4XfmFDih0zLHeYeSk9f9iVY3DSJbq3ssgQcQdpi66zR7qmO06M/hXu37NUm7wx8CK2LPYqNU7WSgZkE9ENCfTiuze0RzA/VjXnkcQ3cW3Le54awmhM50shjXQ17W+FrplJOxw3ynFIHdOskqipSGGjUbDqm5dLJ501bQDWrLc1jXz8M6rnWaE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 446,
+      "candidatesTokenCount": 572,
+      "totalTokenCount": 1018,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 446
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "qpYia7D2GJKz694P5sC-8As"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Litter baskets can be misused for household garbage dumping."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Plants generally do not generate odor-related complaints in this context."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Residential disposal complaints include issues with missing recycling posters."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "Taxi reports include complaints about drivers by non-passengers."
+      },
+      {
+        "id": 4,
+        "valid_pair": true,
+        "reason": "Sewer complaints cover catch basin grating issues."
+      },
+      {
+        "id": 5,
+        "valid_pair": true,
+        "reason": "Illegal posting complaints commonly involve flyers or handbills."
+      },
+      {
+        "id": 6,
+        "valid_pair": true,
+        "reason": "Dumpster complaints often involve them being left uncovered."
+      },
+      {
+        "id": 7,
+        "valid_pair": true,
+        "reason": "General construction complaints include historical safety inspections for retaining walls."
+      },
+      {
+        "id": 8,
+        "valid_pair": true,
+        "reason": "Consumer complaints include issues regarding illegal tobacco sales."
+      },
+      {
+        "id": 9,
+        "valid_pair": true,
+        "reason": "Consumer complaints handle issues related to licensed tour guides."
+      },
+      {
+        "id": 10,
+        "valid_pair": true,
+        "reason": "DEP street conditions include severe street cave-ins."
+      },
+      {
+        "id": 11,
+        "valid_pair": true,
+        "reason": "Dept of Investigations handles integrity complaint referrals."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "License plate obscured is typically a traffic violation handled by police, not standard parking complaints."
+      },
+      {
+        "id": 13,
+        "valid_pair": true,
+        "reason": "Day care complaints can involve summer camp facilities."
+      }
+    ]
+  }
+}

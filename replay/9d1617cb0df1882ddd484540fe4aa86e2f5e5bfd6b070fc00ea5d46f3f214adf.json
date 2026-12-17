@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "9d1617cb0df1882ddd484540fe4aa86e2f5e5bfd6b070fc00ea5d46f3f214adf",
+  "latency_ms": 1429.48,
+  "input_tokens": 82,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a plausible combination for reporting a missing street name sign located directly over an intersection.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sDNObO+eOBcOwvgpWZ9Dt63u0EKKuCwKdCQTey1AKw4N53N4lox3jqxZZZV2GFnHwfJ1+9tcUeQ2GlBy6XV3Dqy4II12Xi53W073eCNcVP9w3LuZhM5+DcGnrIvjqydmoYzgZ1bu32eKBAt1ym6RdgcTLPJOdc4sv2VQYHohK+yvIg+1IDd8zwIn0vV8d0JugHmB+dapgkNMTR+w=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "xJAea_m9CKvb4-EPwpvu2AI"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a plausible combination for reporting a missing street name sign located directly over an intersection."
+  }
+}

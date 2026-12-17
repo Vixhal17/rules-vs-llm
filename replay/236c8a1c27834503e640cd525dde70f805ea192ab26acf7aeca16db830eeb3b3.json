@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:18+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "236c8a1c27834503e640cd525dde70f805ea192ab26acf7aeca16db830eeb3b3",
+  "latency_ms": 1741.97,
+  "input_tokens": 79,
+  "output_tokens": 33,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Bulky recycling issues in residential areas are properly classified under residential disposal complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uG+Ee/TOeOZRezyUKO3GRszOP8jALy2rOUl26sYN04a21c579OSeS5tejT/vDB583rJZzCpxxi9I3nmyqjSit6+WdGRraKT05sPT9gVf3ys4EIXKLozCPkeSdSGIepFUI69cUX5w9YoiGvpK0CWBhmKg8CO3I/Pc9usq4qY9uGTkwXnsRzb2ZtM8CagnxwBZz0AQXhNAhaY9uPsfk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 33,
+      "totalTokenCount": 112,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "5pIea_XBFK7jjuMPi_X-wAk"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Bulky recycling issues in residential areas are properly classified under residential disposal complaints."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:14+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "30680930cdd1f3148dd583b0e11a1578f65db5442d27b8ba40a2384b1af9d70c",
+  "latency_ms": 2230.9,
+  "input_tokens": 78,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"An uncovered dumpster is a very plausible and common sanitation complaint type in New York City.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tewH75lcJ0CzkWlnMfYSnbzXoGZoEck0EN7WDH3DTW4rFX3mwV3UWLAcqJEcckN/acl8Zgwj1gFPHJiSzyA2N63KdVcNDAVVgyOOblfAznyUlji1yeHzFRj1r3oe+a/G4qc3FKAqMKeJhkueDjUHoUPkRht/A0Hd7Tk9atXpGcGN9J8iSyYFcquJ97a1q9JvQvFO/+AeCc1SaI1Qk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 113,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "EpAea-zzIL-5694PrszSsAs"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "An uncovered dumpster is a very plausible and common sanitation complaint type in New York City."
+  }
+}

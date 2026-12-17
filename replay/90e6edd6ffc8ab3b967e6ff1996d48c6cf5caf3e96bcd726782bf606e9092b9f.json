@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:18+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "90e6edd6ffc8ab3b967e6ff1996d48c6cf5caf3e96bcd726782bf606e9092b9f",
+  "latency_ms": 1932.58,
+  "input_tokens": 82,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A roof door or hatch is located on the exterior of the building, making OUTSIDE BUILDING a plausible complaint type for related issues.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tNsw6H66xkZqil4aA7i0whzU7DSwEcvca68MdXMrITmeiMVf6CtxqVKCaHxyxvmWjp5+MA7YSJivC+ssA+oHLSyfu4KklL6dWtvdZrcBvuagsYhqmA/xbhWcmHe5PpIviilvL0G38pfceZZjmbULiyx50jsQ/DMzM0fFLB1Ip2TWw2pYxBFYkV/yRel0hVQHXqbRC7c/XVMLHc6FA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "jZAea8ybOqu94t4PtZL54A0"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A roof door or hatch is located on the exterior of the building, making OUTSIDE BUILDING a plausible complaint type for related issues."
+  }
+}

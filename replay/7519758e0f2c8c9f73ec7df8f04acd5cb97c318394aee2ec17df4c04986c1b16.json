@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7519758e0f2c8c9f73ec7df8f04acd5cb97c318394aee2ec17df4c04986c1b16",
+  "latency_ms": 1569.56,
+  "input_tokens": 77,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Locksmith complaints fall under Consumer Complaint because the Department of Consumer and Worker Protection regulates and licenses locksmiths in NYC.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3s5fhZQcTZo72nxWXWkGzvXnkGc1RcWiFop+FFf5gHsk2J7slK05hBj8Js/p5hg3MMuVXGe+7FmN/cTSr9lJufZa1Fa7OrkvUXFj05gVCIWS1HKoIhs4tsXWFyeK2UbgV5KFFNUiPy4ksuAVbRi/jZ1m0YR59UfhpVs4visPtHVftu0QftYVkHknO6d0/brW6DnVyqXdbTw3sf5kg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "iJAea7j0DM6x694P_pfomAs"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Locksmith complaints fall under Consumer Complaint because the Department of Consumer and Worker Protection regulates and licenses locksmiths in NYC."
+  }
+}

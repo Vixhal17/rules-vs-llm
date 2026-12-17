@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f12cb739a72a3319d3c5ef796955b5a6ac817d6f9e58c2b47e682e709a2a1117",
+  "latency_ms": 1967.88,
+  "input_tokens": 82,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Tree Alive - in Poor Condition' pertains to street tree maintenance, which is unrelated to the complaint type 'Blocked Driveway'.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tCXgZAG2GOMU2KL/A/+c9EuSSiGV5u1zWTH/Ts+W58pPwdnAEWc7uNl+4sz9smLoyg7py0Fvhno4CoDLqCG7agQacBLOrBE/uQP6SOM+Cvh7vO2stRFyovC0ZSAs5YCB/U6fJtc0pOi4vWmbe3B5MkvZmyd4/U+mAoY1zXhyn/NtUtVmHUf/f6G+5AZvSlxhG745JDI58TRkZv4oQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "dJIea432NZn4694P16DouQE"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Tree Alive - in Poor Condition' pertains to street tree maintenance, which is unrelated to the complaint type 'Blocked Driveway'."
+  }
+}

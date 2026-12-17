@@ -1,0 +1,132 @@
+{
+  "timestamp": "2026-12-13T16:40:48+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 103,
+  "cache_key": "9e24cb33c80334b612da4a38e4a03e8d1a98bca92f971b26c6393317d48b52aa",
+  "latency_ms": 3883.1,
+  "input_tokens": 5580,
+  "output_tokens": 695,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 0,\n  \"old_tax\": 10920,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 785000,\n      \"clause\": \"Assumptions (not law text)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 710000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 28000,\n      \"clause\": \"New regime tax rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 25000,\n      \"clause\": \"New regime Section 87A note\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Marginal Relief on Rebate\",\n      \"amount\": 3000,\n      \"clause\": \"New regime Section 87A note\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax Payable\",\n      \"amount\": 0,\n      \"clause\": \"Rounding under section 288B\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 785000,\n      \"clause\": \"Assumptions (not law text)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 735000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 60500,\n      \"clause\": \"Old regime tax rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 2420,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Tax Payable\",\n      \"amount\": 10920,\n      \"clause\": \"Rounding under section 288B\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tWxR4iuJEue8USJGjHR4NuS2YBSQpt4LBoX6m12sjND/abCd/18pYaPYqe2inSixYYF+ejHsYYgWWfwLmsRs37Ks8CJyxvYB9NGK8RvGXNFLOa31/C1ssB2uvS1rO2KQR4bYDq/1HOoQPImrgTz5PRL3jrUR0c+8CS94/w66blud6415RLDB71lmcr17uZCX9duQqej5Aa1CtnVA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5580,
+      "candidatesTokenCount": 695,
+      "totalTokenCount": 6275,
+      "cachedContentTokenCount": 2011,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5580
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2011
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "N30ea4f3AqDHjuMPv6zzMQ"
+  },
+  "parsed": {
+    "new_tax": 0,
+    "old_tax": 10920,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 785000,
+        "clause": "Assumptions (not law text)"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Taxable Income",
+        "amount": 710000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Total Income",
+        "amount": 28000,
+        "clause": "New regime tax rates"
+      },
+      {
+        "regime": "new",
+        "step": "Rebate under section 87A",
+        "amount": 25000,
+        "clause": "New regime Section 87A note"
+      },
+      {
+        "regime": "new",
+        "step": "Marginal Relief on Rebate",
+        "amount": 3000,
+        "clause": "New regime Section 87A note"
+      },
+      {
+        "regime": "new",
+        "step": "Tax Payable",
+        "amount": 0,
+        "clause": "Rounding under section 288B"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 785000,
+        "clause": "Assumptions (not law text)"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Taxable Income",
+        "amount": 735000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Total Income",
+        "amount": 60500,
+        "clause": "Old regime tax rates"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 2420,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Total Tax Payable",
+        "amount": 10920,
+        "clause": "Rounding under section 288B"
+      }
+    ]
+  }
+}

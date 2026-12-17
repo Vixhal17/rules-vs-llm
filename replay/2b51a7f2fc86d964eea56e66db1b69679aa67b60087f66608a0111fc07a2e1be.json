@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2b51a7f2fc86d964eea56e66db1b69679aa67b60087f66608a0111fc07a2e1be",
+  "latency_ms": 1420.46,
+  "input_tokens": 78,
+  "output_tokens": 32,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Mouse Sighting is a pest control complaint rather than a parking violation.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tBTlwMwsvk9E9tzOKyCYR4NqvfuKX4o2ObGH6jB+9kD0E88iM2D7g47WtVsU/81jP3ge5P31ZUPV0toxfYLSyiS+9uFsLZGeLFIyiz1K6Qnzezc/YPqoju91vDVNWHtV55GeFDm5vYwG7VrqNJ26JubHJUV3vtjEtsMeUYLGbxsnfVNDx23IG43AWH0tHk1retMR7kE4tC+aSWZiI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 32,
+      "totalTokenCount": 110,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "tZIea9KxH56z694Pwf7gqQc"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Mouse Sighting is a pest control complaint rather than a parking violation."
+  }
+}

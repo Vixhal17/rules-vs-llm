@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7390730b716c02469bb6d0e7931bf07fb7b116a3b1220047fb9c71d04eb9d16a",
+  "latency_ms": 1586.66,
+  "input_tokens": 79,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Building roofing issues visible from the exterior are commonly reported under the OUTSIDE BUILDING complaint type.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v+bCOg+P/weBAUQqU24AWbQJ6Bk7TcOUc+QxUrapEeGVAKI3Xy2OcuOsIZ6WkaQtb8p2Yl1O7rYNnGnxk6xsTD1OEhwE43a8dKNXdSSDIfbDSesFwDWnSLyI/1sMnqC+r6AlVoaTK4GKTBkycurZw3HfyAvK425XllVuTG84VM3G/uNQuUmm3hxUVjR2Nnhm6cxP+2aBHWu1builo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "05Aea8GVGNXOmNMP2aGR-As"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Building roofing issues visible from the exterior are commonly reported under the OUTSIDE BUILDING complaint type."
+  }
+}

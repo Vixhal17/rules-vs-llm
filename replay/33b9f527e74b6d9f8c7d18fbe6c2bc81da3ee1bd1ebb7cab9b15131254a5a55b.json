@@ -1,0 +1,99 @@
+{
+  "timestamp": "2026-12-13T17:53:26+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "33b9f527e74b6d9f8c7d18fbe6c2bc81da3ee1bd1ebb7cab9b15131254a5a55b",
+  "latency_ms": 2853.38,
+  "input_tokens": 15682,
+  "output_tokens": 411,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"numbers_as_strings\"\n  ],\n  \"flagged_row_ids\": [\n    \"264\",\n    \"725\",\n    \"637\",\n    \"129\",\n    \"591\",\n    \"632\",\n    \"812\",\n    \"609\",\n    \"422\",\n    \"531\",\n    \"146\",\n    \"783\",\n    \"236\",\n    \"833\",\n    \"140\",\n    \"635\",\n    \"803\",\n    \"705\",\n    \"851\",\n    \"213\",\n    \"255\",\n    \"758\",\n    \"49\",\n    \"496\",\n    \"393\",\n    \"522\",\n    \"181\",\n    \"973\",\n    \"446\",\n    \"526\",\n    \"595\",\n    \"613\",\n    \"835\",\n    \"551\",\n    \"947\",\n    \"15\",\n    \"117\",\n    \"78\",\n    \"141\",\n    \"305\",\n    \"159\",\n    \"148\",\n    \"813\",\n    \"332\",\n    \"808\",\n    \"819\",\n    \"653\",\n    \"440\",\n    \"868\"\n  ],\n  \"reasons\": [\n    \"Latitude and longitude coordinate columns are stored as text strings containing non-numeric characters instead of numeric float types.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tLEnQThaI392n7g/P6dxSjQhIO+c6pCJwSfUmO51iPAD1sM4Rykhk9RZOk5tr38l0eIB5O+8KYx4/p8JdpGZh/cgoJrnBzQgFUFqia+L6KnNix6qu4JqlOBUfEplNHe+wvzxH8tNUWTatFGwjRvJWrWi0e9Ax+ZD+oOdpOGqTAdh05xoZ+4RTt+jo29hgT6WmyWkBtKGoYsoj6KIs="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15682,
+      "candidatesTokenCount": 411,
+      "totalTokenCount": 16093,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15682
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "PY4ea4XxKq-y4t4Pj4yN8Ag"
+  },
+  "parsed": {
+    "problems_found": [
+      "numbers_as_strings"
+    ],
+    "flagged_row_ids": [
+      "264",
+      "725",
+      "637",
+      "129",
+      "591",
+      "632",
+      "812",
+      "609",
+      "422",
+      "531",
+      "146",
+      "783",
+      "236",
+      "833",
+      "140",
+      "635",
+      "803",
+      "705",
+      "851",
+      "213",
+      "255",
+      "758",
+      "49",
+      "496",
+      "393",
+      "522",
+      "181",
+      "973",
+      "446",
+      "526",
+      "595",
+      "613",
+      "835",
+      "551",
+      "947",
+      "15",
+      "117",
+      "78",
+      "141",
+      "305",
+      "159",
+      "148",
+      "813",
+      "332",
+      "808",
+      "819",
+      "653",
+      "440",
+      "868"
+    ],
+    "reasons": [
+      "Latitude and longitude coordinate columns are stored as text strings containing non-numeric characters instead of numeric float types."
+    ]
+  }
+}

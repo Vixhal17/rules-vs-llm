@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T17:00:03+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ed424af804e2bb2b8d5345491c2c11ed98559843b2058e2ad39341309745c24f",
+  "latency_ms": 2436.44,
+  "input_tokens": 368,
+  "output_tokens": 192,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [\n    \"In-hand salary is provided instead of gross salary for annual income calculation.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3txNJ6vcJd8FAS2oIbDhZFTrrm3+SUf39GzuMwuN976YKHXanu9wCex3sN3l2CHVnbhJUMXkMM3KP62mD/+jGbYcapQ97ijW4YkXaI0ZwOFewi7JQyj8l64bzgnTKubvt1pSICoZJI9UdsJsWQzueJtMe2xKimvMYtSxXAl6D9Vdf95WHgssquz0tSs9+sZDRhlb/aGcI8YbpIDiXg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 368,
+      "candidatesTokenCount": 192,
+      "totalTokenCount": 560,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 368
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "u4Eea7OlEdKvjuMPq7bauQM"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [
+      "In-hand salary is provided instead of gross salary for annual income calculation."
+    ],
+    "contradictions": []
+  }
+}

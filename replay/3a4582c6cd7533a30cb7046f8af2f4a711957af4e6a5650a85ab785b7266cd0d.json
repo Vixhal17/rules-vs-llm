@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-12-16T19:17:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "3a4582c6cd7533a30cb7046f8af2f4a711957af4e6a5650a85ab785b7266cd0d",
+  "latency_ms": 13490.77,
+  "input_tokens": 315,
+  "output_tokens": 429,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Street con games are typically reported to the police as non-emergency matters.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Plumbing complaints typically deal with indoor pipes, while sewer issues are handled by DEP as drainage/sewer complaints.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Wood pile remaining and remove debris are valid descriptions for sanitation or property maintenance issues.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer affairs handles business licensing and regulation for scale dealers and repairers.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": true,\n      \"reason\": \"School maintenance includes fixing and addressing air conditioning problems in school facilities.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer complaints can involve disputes or issues with clothing, shoe, or accessories stores.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer complaints frequently involve supermarkets or grocery stores regarding pricing, food safety, or business practices.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": true,\n      \"reason\": \"Tanning salon complaints often involve facility general conditions overseen by consumer affairs or health departments.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": true,\n      \"reason\": \"Cranes and derricks complaints directly correspond to violations regarding permits, licenses, and unsafe crane or scaffold setups.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tAyUWfk+MmAxflNNQLt01PyW+EfhCx+lAODuygg6OCdEbudJyFO1jyEXcPzE1RwYqTAybvr37GgGrghY21I7hAOBl0rTqlxG/IS2rPswvD4JqvgJIcNqP8m8AUXbnjvwz098czyj0mL+F6OF4m6qVJRtJAcOwVdZWPvbUqdrve6hQ9sMNENBX/jrXUeNIglNdV9c5ZPStnMETwuJ8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 315,
+      "candidatesTokenCount": 429,
+      "totalTokenCount": 744,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 315
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "iZYia7_eJonRjuMPooL6gA8"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Street con games are typically reported to the police as non-emergency matters."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Plumbing complaints typically deal with indoor pipes, while sewer issues are handled by DEP as drainage/sewer complaints."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Wood pile remaining and remove debris are valid descriptions for sanitation or property maintenance issues."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "Consumer affairs handles business licensing and regulation for scale dealers and repairers."
+      },
+      {
+        "id": 4,
+        "valid_pair": true,
+        "reason": "School maintenance includes fixing and addressing air conditioning problems in school facilities."
+      },
+      {
+        "id": 5,
+        "valid_pair": true,
+        "reason": "Consumer complaints can involve disputes or issues with clothing, shoe, or accessories stores."
+      },
+      {
+        "id": 6,
+        "valid_pair": true,
+        "reason": "Consumer complaints frequently involve supermarkets or grocery stores regarding pricing, food safety, or business practices."
+      },
+      {
+        "id": 7,
+        "valid_pair": true,
+        "reason": "Tanning salon complaints often involve facility general conditions overseen by consumer affairs or health departments."
+      },
+      {
+        "id": 8,
+        "valid_pair": true,
+        "reason": "Cranes and derricks complaints directly correspond to violations regarding permits, licenses, and unsafe crane or scaffold setups."
+      }
+    ]
+  }
+}

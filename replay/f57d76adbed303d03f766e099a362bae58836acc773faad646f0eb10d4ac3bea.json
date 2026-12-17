@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:08+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f57d76adbed303d03f766e099a362bae58836acc773faad646f0eb10d4ac3bea",
+  "latency_ms": 1950.43,
+  "input_tokens": 77,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Consumer Complaint is a broad category used for various marketplace issues, and Tour Bus is a plausible descriptor for complaints regarding unregulated or problematic tour bus operations.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3ur4UF9Q4ROkG3yXDjorUzbMW/uBb2zKyCGttnGXRXUTzinilRpcqL0Afufn80/t5/heoM0aUwfln//xrRp1zIowWX9JxCDxmRnENSuzwuEizqMVNKr0gWg9N4J9WlZ6srmnXkbW7xKiSbQ6Qc1HCGTniVv2R8BoVjjBMSRXQUExYLhD9jR+eQZQROXfKryofBy2kgHiAFg4Vbe/A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "hJAea9rLCveP3LUP9vKCuA8"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Consumer Complaint is a broad category used for various marketplace issues, and Tour Bus is a plausible descriptor for complaints regarding unregulated or problematic tour bus operations."
+  }
+}

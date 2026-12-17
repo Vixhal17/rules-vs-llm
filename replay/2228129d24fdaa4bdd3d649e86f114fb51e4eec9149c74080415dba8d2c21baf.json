@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:00:34+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2228129d24fdaa4bdd3d649e86f114fb51e4eec9149c74080415dba8d2c21baf",
+  "latency_ms": 2820.18,
+  "input_tokens": 82,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A consumer complaint regarding a clothing, shoe, or accessory store is a plausible service request for issues such as refund disputes or deceptive business practices.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s/lkDHZ6mX85U8GFrwHO6r4s8+TNnVlPQ4Db1UBiphQ6n+FfE/3CgCnb8QqKQQlhZ/06H+bfa+bQ4ISFgKQk8f4dVWZGpXqZKD+FMbz8KP7SyhuQOV+efeWZahIYfWKsgj255CdhvI+ckQJ7aYsL7v7fMHrv3bC/lYOO4G1AmCtcfJpbSu08rajN6XX6ldoDg8GIz1rZAMbUyrGWc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "6Y8ea7nkFPmQ694P3MCnSQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A consumer complaint regarding a clothing, shoe, or accessory store is a plausible service request for issues such as refund disputes or deceptive business practices."
+  }
+}

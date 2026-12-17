@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:19+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2efe899b0f47c3840d5594a66145d1be6f902578731407da50d1913c1ba51bd3",
+  "latency_ms": 1616.23,
+  "input_tokens": 80,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Coming into Apartment' does not match the complaint type 'DOOR/WINDOW', which typically handles maintenance issues like broken locks or drafts.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tnl0MCMJAl0nU9Pq5dbdT1a35xbKJN1QsO2B8d0akmG80S+Syqna31lEBczudg9SZCJQKZMe1Ta1U1/acs1Ycg6NR1HUBrfl2H1BIdX/hYeMZX8nKx60sCwd6zdV2fRdfaHckMYG3IJlBg0+W9NZuwWfmEQ9IGy43VV6PhKQuvX9xL7BIws/YHXB1kuOtf6yxffTu3T5xfC5h8Ig=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "b5Iea4bLCILY4t4P58DfiAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Coming into Apartment' does not match the complaint type 'DOOR/WINDOW', which typically handles maintenance issues like broken locks or drafts."
+  }
+}

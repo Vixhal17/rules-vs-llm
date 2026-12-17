@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:00:58+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "053481d2f3aeb1ca6c739461cccfb2880049d0002d66455560bdb8ba134f12d5",
+  "latency_ms": 1909.71,
+  "input_tokens": 77,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The descriptor 'Facility General' is a plausible subcategory for a 'Tanning' complaint type concerning general facility operations or conditions in New York City.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uOiE6/s0jGA/PiWr+KCkBgSvqpVMCF3QS02lRq/b+0b8f4/Als7V1DR2UHWPSj4aRnb7PXE9yqI9aO/WZmNNqAR9wAepwrftVUQlidFayRdl6Dok/Du6M/H5PYvBkughrdfR4uk8L0ezwZjhKHV3FbUHadc+w53pLUL8R45xjQ+XT914qht3oaEYdKvRcrSz+UeyOYJT2rCieEgh0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ApAea82tF5KL4t4PyZDAuAo"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The descriptor 'Facility General' is a plausible subcategory for a 'Tanning' complaint type concerning general facility operations or conditions in New York City."
+  }
+}

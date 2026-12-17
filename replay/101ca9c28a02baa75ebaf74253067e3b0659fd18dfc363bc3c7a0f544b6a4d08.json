@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-12-13T16:58:39+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "101ca9c28a02baa75ebaf74253067e3b0659fd18dfc363bc3c7a0f544b6a4d08",
+  "latency_ms": 1857.07,
+  "input_tokens": 366,
+  "output_tokens": 178,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2025-26\",\n  \"age\": 35,\n  \"parents_age\": null,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s1RUPoWphqteKQWF/jc7/Bs8ZCPcLxqcUB896xg6wlAtEnDYGDV2g4lCS9AS6G00CY5858vvPcnbm8s281cOQ4dFYO6ZCQJceAimF+BNw660P9ayPXRFFV/PddEXYBTUpJURP7ZQCOFpQnWlTm2gotNnYwMKNHi7d8OnPiOOHe8f9Sa3nEogrLdDT9DPWiH/qeAg5HghpLJAfjnKE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 366,
+      "candidatesTokenCount": 178,
+      "totalTokenCount": 544,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Z4Eea4PqFObh694PvIK0iAU"
+  },
+  "parsed": {
+    "financial_year": "2025-26",
+    "age": 35,
+    "parents_age": null,
+    "gross_salary": 1500000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [],
+    "contradictions": []
+  }
+}

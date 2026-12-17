@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:28+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "96f7a266c622f6131752578e8af2a2f801ddcf81af2fab2c711aa921ecd6c7c8",
+  "latency_ms": 2518.62,
+  "input_tokens": 361,
+  "output_tokens": 205,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 29,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": null,\n  \"ambiguities\": [\n    \"Income of 85000 is stated without specifying if it is monthly or annual, and whether it is salary or another income source.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tabMijqCVrC1pmPXNnyDlglA9udsqYXF3uL715zJuNfYadQFWJB7lVpsIGp/TYSPOfC70z7SyJg/n0EHW0KMHwn42EayLeAF2O+5nVBb36TJmlR+mtQolgSz4WooJfJK36S2Zj6HGVG2zJIoINldcjzC0p5C/m+V7yTrJdTrDmN0sFXjiFD0esNVZf5OpCSJO3VX7Lq9xJY9L5VA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 361,
+      "candidatesTokenCount": 205,
+      "totalTokenCount": 566,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 361
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "mIEea9WBCNui694PlZ6CoAs"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 29,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": null,
+    "ambiguities": [
+      "Income of 85000 is stated without specifying if it is monthly or annual, and whether it is salary or another income source."
+    ],
+    "contradictions": []
+  }
+}

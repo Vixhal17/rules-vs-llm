@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:58:59+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7e0387ab4302dcb3758e4bcd2282d233b1860e0b4d95ae317bd48b368a4cb3d0",
+  "latency_ms": 2177.42,
+  "input_tokens": 342,
+  "output_tokens": 181,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": null,\n  \"age\": null,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": null,\n  \"ambiguities\": [\n    \"No financial details, income, deductions, or personal details were provided.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sItm+5NuO63s8KgVWQ44XKChv0LomAkmBvTKBdCn4qYcIEHvhfuA1oNH9zuB5H1oNoqjF95QqtMx4u/9l11OTECA/J0W9AiWmNUZJCOpvBl1bauP9gpeJ/TqEDWiOoZKQ7V0uX4UpvTE+1AD4oqNJVOHaxV8Kob4MRTeqa9hmb5fgoV7TjWXcKvtfXwsDoNSRFwOMG0MINxUcF5A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 342,
+      "candidatesTokenCount": 181,
+      "totalTokenCount": 523,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 342
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "e4Eea56pD6vb4-EPwpvu2AI"
+  },
+  "parsed": {
+    "financial_year": null,
+    "age": null,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": null,
+    "ambiguities": [
+      "No financial details, income, deductions, or personal details were provided."
+    ],
+    "contradictions": []
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-13T17:53:31+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "6060bde21a86b79a2265e566cec62349194ffed5ac309fe4bdc1c3ecd61dab1b",
+  "latency_ms": 2183.96,
+  "input_tokens": 15530,
+  "output_tokens": 69,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"null_spike_one_agency\"\n  ],\n  \"flagged_row_ids\": [],\n  \"reasons\": [\n    \"DSNY and TLC show significantly elevated null rates for resolution descriptions compared to other agencies in the batch.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t8KHEOowCw8BahnTP4cuJZmRXAj8Q6rrvJjxxjES2B4Z4dfLTXm/dAxMlQ5nv1amiF/hE4kDrebf3UPi3ZudYWKAtZF9LRXIPzaS2l/1foAvyQpw9WIbnmf6lj9tH1e8AAs2u4TIIZJIvpnVW1QwZ4avWm76+HdJzkmJCSMhyxrrvjDDDPiVExvQ1N79yMe2YHY7qmgTTx+OK0xUo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15530,
+      "candidatesTokenCount": 69,
+      "totalTokenCount": 15599,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15530
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Qo4ea-yhMNCkqfkPl86eSQ"
+  },
+  "parsed": {
+    "problems_found": [
+      "null_spike_one_agency"
+    ],
+    "flagged_row_ids": [],
+    "reasons": [
+      "DSNY and TLC show significantly elevated null rates for resolution descriptions compared to other agencies in the batch."
+    ]
+  }
+}

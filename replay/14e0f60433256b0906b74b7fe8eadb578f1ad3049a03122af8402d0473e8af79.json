@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "14e0f60433256b0906b74b7fe8eadb578f1ad3049a03122af8402d0473e8af79",
+  "latency_ms": 2016.22,
+  "input_tokens": 83,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Cloudy or milky water is a common and plausible water quality complaint reported in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ul75xXkLuD9FSEedKdVL4j1boGmw2sqPQgR9o02hIaR3RXuXaHo40X/NZkoFFrGFi8E4qAa5VVhfkvlc2BUK0Wxhgi3hp6sYnJhcQ45lKhnzQxXHlh4tCUvOPzVu+BXnAnzQHEDpNad0ltW/gnnCbzst8Em6MrF7KbpRpoM4f6ZQ3oszfUWdbm2f0AJEVTbSynDtDlWsjiqoElaFI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "mJAea6_7O-aqjuMPz9W2EA"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Cloudy or milky water is a common and plausible water quality complaint reported in NYC 311."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:10+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "94130267e13ea2753cbd0b181bfcaf2f4683f2921dcdabef9f1111c9c9bbe438",
+  "latency_ms": 1942.89,
+  "input_tokens": 81,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Dumpster and construction waste issues are typically categorized under Street Condition or Construction-related complaint types rather than Sidewalk Condition.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3stE5V8/q7ItjBRJ8crCRuR+VUrJVJToDuzEHmDVj8YHdM617AHsMJy50K6OpRrzhaioz4sW6kG4loK7xG2Kcy1qKJr17xDWB0ATV7lir6BqLmtD5AYm6pAB+zw9f7tVVXvcs3FBwNn0gt8k4y6443Cu9Cc1DWas9PoBuulZRV8ZtyeJxZUaINQK9JASY0W7GUucye2nkXPLKxNPDQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "wpAea8GoJ7qljuMP8te1qAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Dumpster and construction waste issues are typically categorized under Street Condition or Construction-related complaint types rather than Sidewalk Condition."
+  }
+}

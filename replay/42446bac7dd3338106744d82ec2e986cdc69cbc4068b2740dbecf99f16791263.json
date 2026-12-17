@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:37+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "42446bac7dd3338106744d82ec2e986cdc69cbc4068b2740dbecf99f16791263",
+  "latency_ms": 1563.38,
+  "input_tokens": 81,
+  "output_tokens": 49,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A Green Taxi Complaint regarding a Driver Complaint - Non Passenger is a plausible scenario for incidents involving pedestrians, other drivers, or property owners interacting with green cabs.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uhqj6ebzzB28w7fpxwO24IedO22w2ugq3gL00WkzxsaxcESyP/TJ+KJxMd5r2UUl/WtE5rLQJFASjjiuyX4SuMCoQ452LgeJ1QYqDs6Re5DPsP/stPmJyIl216GYUUCyKNPiV6u7XsXvk0EMulFdlsOV2EnZGqOH6lU7dkf+OltQzBYapfm1FqAbo6K4FPzkGjdXnUOaBqPn3PFjI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 49,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "oJAea7nEMpfZjNAP3LTvyAc"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A Green Taxi Complaint regarding a Driver Complaint - Non Passenger is a plausible scenario for incidents involving pedestrians, other drivers, or property owners interacting with green cabs."
+  }
+}

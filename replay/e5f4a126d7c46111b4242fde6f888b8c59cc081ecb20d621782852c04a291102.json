@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:38+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e5f4a126d7c46111b4242fde6f888b8c59cc081ecb20d621782852c04a291102",
+  "latency_ms": 1651.31,
+  "input_tokens": 81,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Large Number of Mosquitoes is a standard and plausible descriptor for mosquito-related complaints in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v48bJzgo5TXCh05GCQc2AlYhy4JVGCnnSH4KXbdlk+cHN2ABGT8dHsyvXa5U02HI91yGx8Mu3aKBsEPDxhJOhUD2kzy9K6KruHV4YANLC2jCd+/Buy1KjvWgRrn7RPBOK5wkfjlmrngq3sgXKUi0n1oeBNU3CPTkv9Ie/4DAV659QTKa8o9R+euO6Gp1auxrnlcqsGFwVDLKZTdDw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "opAea82tIY_Oz7sP-qSkkAY"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Large Number of Mosquitoes is a standard and plausible descriptor for mosquito-related complaints in NYC 311."
+  }
+}

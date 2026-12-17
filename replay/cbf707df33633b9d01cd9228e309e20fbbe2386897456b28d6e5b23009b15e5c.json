@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:03+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "cbf707df33633b9d01cd9228e309e20fbbe2386897456b28d6e5b23009b15e5c",
+  "latency_ms": 1530.82,
+  "input_tokens": 79,
+  "output_tokens": 49,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A Litter Basket Complaint with a descriptor of Misuse is a plausible NYC 311 combination representing public waste baskets being used for residential or commercial disposal.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sAOa/P5euTF7puwUAJfS/6F6HJPYk0+34ZTmbj2sDYeYWGq23p8kKky988yyUiV5KimGYUasWHHiWd+blqgPTlFsURTGkzmDBZmBm1dSag1cJcC7pu4rKS0a0A5uirp74QRX0Fmgtz+9BYJ7pexizElrigfKthrm7WOUC3gd8tIBpAewjkoBG680jU142wt+3ic++A4NMuwzYU3sc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 49,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "BpAea-r3OI7t4-EPjsS_kA4"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A Litter Basket Complaint with a descriptor of Misuse is a plausible NYC 311 combination representing public waste baskets being used for residential or commercial disposal."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:33+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "48fb23800afa7e9a55b531b949d479b514c8c3522169aab2c754d38597550e30",
+  "latency_ms": 1651.25,
+  "input_tokens": 86,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor for air pollution or smoke is unrelated to the complaint type for an abandoned vehicle.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sQvG/hmZaUJvQLPDaMgqWDUA+Y81NTPeBU7WPzG9hsqD2KZplYdfoJ+hjyeupU9q1mxZr6UNJJ7CCmDEwywMZj5t5S1URoGl/wHG+gK1vepgB2vGK0BkrHhy5fZ6Z7TIXBMOoq9hjm8EKqFR3u2+FQ9C+a+ygKkwk+KIudmLttuq6LZ81PYrMBkmefJ7I3tYRwBYDq3nekbW2lAAo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 86,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 86
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "BZIea7GBE9LcqfkP9aCO4A4"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor for air pollution or smoke is unrelated to the complaint type for an abandoned vehicle."
+  }
+}

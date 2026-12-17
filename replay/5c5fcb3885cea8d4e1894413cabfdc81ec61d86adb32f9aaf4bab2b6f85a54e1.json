@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5c5fcb3885cea8d4e1894413cabfdc81ec61d86adb32f9aaf4bab2b6f85a54e1",
+  "latency_ms": 1989.97,
+  "input_tokens": 79,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Bulky trash is a sanitation issue, whereas Noise - Residential specifically pertains to noise disturbances from neighbors.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uopq+iZhNQ2UNQW29V9sj7g5RSuXh+u1KI77gFu8usUYMlxuBu688cuorAi0QCZyAHphPxbsLU1xD2llBgtbUDlYLKTIDhfxNK9bhjApal3QoYJfPTxiIesKXLwEqd3kBEuJuZedG7hWpPQY1JE5p5fzoalM0ZH+sl5YLJ3IyLiPs9mpUbkNqhcGUtklSd8sTGOb0H7Y8Vy8jdANk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "yJEea6ziE6CF4t4P8vyfgAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Bulky trash is a sanitation issue, whereas Noise - Residential specifically pertains to noise disturbances from neighbors."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:52+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "4e6f08cd29c31d1051fdbea53fd66f0abc8df5597dd21fa71fea654508d5f57b",
+  "latency_ms": 1474.33,
+  "input_tokens": 79,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"A toilet issue is unrelated to traffic signal conditions, which deal with malfunctioning lights or timing.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tVWw0RmGYAQ68MeaM7G/6j5iPoYUE5j++WcpTZ1X2xGgMk4dwSgSyPMiGcIIxdfGDGyTyLGwSvE+LwYLZ1ge389j+a9/OY+W5QmOYy1NGUFndCH+tAW48kGwbD4YgjQ/6VhRYiMmOSlhRZmeCu159I8wk/QeEitqspEmmU747fHpmhIAoPZHtXVLGhbrNLx+w918oo6FKDd8u3mA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "GJIea7SLB_S54t4P076C8As"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "A toilet issue is unrelated to traffic signal conditions, which deal with malfunctioning lights or timing."
+  }
+}

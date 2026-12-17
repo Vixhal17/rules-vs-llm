@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:26+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c009f6461ed7ce6246ec93e342d2219eb234c715bea7aa493cdb7ac2fde444b9",
+  "latency_ms": 2030.41,
+  "input_tokens": 79,
+  "output_tokens": 53,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid pair because 'Street Zone Blocked' is a common descriptor used in NYC 311 for vehicles illegally blocking a specific street zone or traffic lane.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uM+/X/0G7atld+g/CWZyFfgUESpAimLMl/kfddReDXMgN5t8ARZWWXuW68OWFjMd1d6RLya6RjzotkAH+2Y2zBRpHA21PPjw1fEbjw/pVGCcDW+WqiH+msnUcMUAA2jkvG2Q3IExQrTj/BO2bLUL0BcKKSkJHoUsNDjoLNot4PtyJZYizJ4SsD5zcnJWm7PgjYiihiQbf2DNBi6A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 132,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "_pEea5nVBoim694P3-SYoQk"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid pair because 'Street Zone Blocked' is a common descriptor used in NYC 311 for vehicles illegally blocking a specific street zone or traffic lane."
+  }
+}

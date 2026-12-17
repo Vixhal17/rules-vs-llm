@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:09+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "87f65ebe0e0b1c94de58162e4ddcb7474d2296d9ec78857526e207021ed1bbe3",
+  "latency_ms": 1543.65,
+  "input_tokens": 80,
+  "output_tokens": 37,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Recycling posters not posted is a sanitation or recycling code enforcement issue, not a parking violation.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3s8R9qlfv7v76n8suq9hZNy6o9AN4mAEPHg5jdkK71r+b45yZKdVMJMteZAycimR4wBuNuYVq/ZeAxNhVe5yErHNIglRUGqotyL5dOE5Mzs/NmP7bANlO05Wkl08lNKzpVRvLFrDf8Uw++fO5B5Qsc/L84Soi//8oieAvelKrqhRPrl/DaYWwz2peEgjOsCcElmkNbl7mZu+peHtQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 37,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "KZIea_r3BZGp4t4PgIz6uAk"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Recycling posters not posted is a sanitation or recycling code enforcement issue, not a parking violation."
+  }
+}

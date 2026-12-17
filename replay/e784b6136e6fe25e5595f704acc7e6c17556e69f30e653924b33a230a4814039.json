@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-12-13T16:40:41+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 101,
+  "cache_key": "e784b6136e6fe25e5595f704acc7e6c17556e69f30e653924b33a230a4814039",
+  "latency_ms": 3721.38,
+  "input_tokens": 5580,
+  "output_tokens": 597,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 0,\n  \"old_tax\": 33800,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross salary\",\n      \"amount\": 785000,\n      \"clause\": \"Assumptions (not law text)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia): Standard deduction\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net taxable income\",\n      \"amount\": 710000,\n      \"clause\": \"Section 288A: Rounding\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on total income\",\n      \"amount\": 26000,\n      \"clause\": \"New regime\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 26000,\n      \"clause\": \"New regime\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 0,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross salary\",\n      \"amount\": 785000,\n      \"clause\": \"Assumptions (not law text)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia): Standard deduction\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net taxable income\",\n      \"amount\": 735000,\n      \"clause\": \"Section 288A: Rounding\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on total income\",\n      \"amount\": 32500,\n      \"clause\": \"Old regime\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 1300,\n      \"clause\": \"Health and Education Cess\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tukTnVLFejCoP0esO1emqVP2TucpGlzlFwUtzB0syfk7f5oXVlkFchTBiE7bDtOB5N5JmVOJK3H+LGC6k/te4rjfBRQGbamMG1LLsvPlxec3Xf0tePNM6tWRX6SBYPJR+9tEaPrAGnnd4ZFENHeyXh6AKQ6MsK76WGKfo9XkGZdIdwWTn4iAKaX684diJe6FZhsPxXQgYvQr51ewQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5580,
+      "candidatesTokenCount": 597,
+      "totalTokenCount": 6177,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5580
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "L30ea8zeOqfd4t4PqI33mQs"
+  },
+  "parsed": {
+    "new_tax": 0,
+    "old_tax": 33800,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross salary",
+        "amount": 785000,
+        "clause": "Assumptions (not law text)"
+      },
+      {
+        "regime": "new",
+        "step": "Standard deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia): Standard deduction"
+      },
+      {
+        "regime": "new",
+        "step": "Net taxable income",
+        "amount": 710000,
+        "clause": "Section 288A: Rounding"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on total income",
+        "amount": 26000,
+        "clause": "New regime"
+      },
+      {
+        "regime": "new",
+        "step": "Rebate under section 87A",
+        "amount": 26000,
+        "clause": "New regime"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 0,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Gross salary",
+        "amount": 785000,
+        "clause": "Assumptions (not law text)"
+      },
+      {
+        "regime": "old",
+        "step": "Standard deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia): Standard deduction"
+      },
+      {
+        "regime": "old",
+        "step": "Net taxable income",
+        "amount": 735000,
+        "clause": "Section 288A: Rounding"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on total income",
+        "amount": 32500,
+        "clause": "Old regime"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 1300,
+        "clause": "Health and Education Cess"
+      }
+    ]
+  }
+}

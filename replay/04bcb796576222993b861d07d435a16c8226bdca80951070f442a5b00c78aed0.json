@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:00+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "04bcb796576222993b861d07d435a16c8226bdca80951070f442a5b00c78aed0",
+  "latency_ms": 1575.19,
+  "input_tokens": 292,
+  "output_tokens": 169,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": null,\n  \"age\": null,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"No financial details, salary, deductions, or personal information provided.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u894e+1Wx+w/qGq+jBz/df9fOl9QmmGLDsQHDabF4lO8/XWD3yUXUmAOU68+rj2U9bLRhm23qhlIoph9jtyugYi3Maty7eWOND/4BXNv3U1ZiE+Yz3rA63VTNmCbtblzjXqVS3yV3p+zzRcJWGEQa6Q++uIeC4VnS068fj0U8ptrL/PsSHBoPt97B82CRPCdjx+8YmEAtBaflpalo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 292,
+      "candidatesTokenCount": 169,
+      "totalTokenCount": 461,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 292
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "E4Aea8moO7jN694P4JOSiQU"
+  },
+  "parsed": {
+    "financial_year": null,
+    "age": null,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "No financial details, salary, deductions, or personal information provided."
+    ],
+    "contradictions": []
+  }
+}

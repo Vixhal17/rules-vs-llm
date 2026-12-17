@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:20+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "6df1fc18e362121d016753615d62070dd1380e98a061898ef3ce02af2e689c92",
+  "latency_ms": 1779.65,
+  "input_tokens": 77,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Dead animals found on highways are commonly reported under the Highway Condition complaint type for prompt removal.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tnhu9cppapKuKQMJxdRuS86j3elWkcEpq7p93QPSFY4ZGd9+dJh0p/0yuGmqOIrfU2b1vb7I1kycleR+QNT5bY8z+Yi64qFxKcO4ItngKGC0dP/1GclHbqzWb7LMXJFLuV83Yl1YRhKX6eafbTrJxWPEh9y2TZFpHTPXqNcUXmNpTcY57Iwty2K6aV+TsOAMwuw8HCLSRZ2IHdxA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 113,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "zJAea4CKCrjN694P4JOSiQU"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Dead animals found on highways are commonly reported under the Highway Condition complaint type for prompt removal."
+  }
+}

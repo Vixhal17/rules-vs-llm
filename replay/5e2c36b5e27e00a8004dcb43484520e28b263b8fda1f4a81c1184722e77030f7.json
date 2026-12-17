@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:05:17+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5e2c36b5e27e00a8004dcb43484520e28b263b8fda1f4a81c1184722e77030f7",
+  "latency_ms": 1928.57,
+  "input_tokens": 81,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Roosters are commonly kept as illegal pets or farm animals within the city limits of New York City.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uzmg70Y0dawjrYCxkIc4g/h15ipOJcZQBYzRjJIbjNCkHedFQ8QqtyKiNeSKZDBoOCTS6EjQblBOG5tr8AKcQEPhCl0KK/tAM+QvtI/plGc+sFAmUkur5sMp6TFB9VJAzSKNsea+rrfZQ+O3nTPCk8npBXvomeQU9JKHxX/tVHr8BpRhs5+Wp7muoF/veXf9x4v69fR+lyq/BqPWo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "BZEea7uAMe2z694P7vbO-AQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Roosters are commonly kept as illegal pets or farm animals within the city limits of New York City."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:37+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "bfb55e3713f8e4237c9757dd494ad20f531a910f64ff2cc67eb2f87a44ce4627",
+  "latency_ms": 1808.64,
+  "input_tokens": 79,
+  "output_tokens": 33,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Human feces is tracked under sanitation or plumbing complaints, not indoor air quality.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uW1cKdL/tMv7ept2XwcktYjHkQbkPCPSttO1D3jtgIO5q1anc7nxZdJOv7KgRlBNd7v9uIfElGs9UtWJdVC3pOXi2fTwR1PCpyWJUqo65y4UiziloIMG2dpbF7gbbN/Owqwj/wFGj5xVuwQ9e3oOAD1+CbEMRQlMFZnvmO6mV6pm7t2JIuoqUcU9UW81fzNkiQzqiA6QeamTOdzA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 33,
+      "totalTokenCount": 112,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "3ZAea-gy_6Op-Q_d1bfwBg"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Human feces is tracked under sanitation or plumbing complaints, not indoor air quality."
+  }
+}

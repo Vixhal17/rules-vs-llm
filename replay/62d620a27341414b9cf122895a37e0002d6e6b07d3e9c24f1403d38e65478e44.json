@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "62d620a27341414b9cf122895a37e0002d6e6b07d3e9c24f1403d38e65478e44",
+  "latency_ms": 2047.47,
+  "input_tokens": 77,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Restaurant' does not apply to a 'Damaged Tree' complaint, which typically uses descriptors related to structural damage or roots.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3snGW7JZbNVqgblgU7AsyAj2L40OLqCS68iYH5B9dlPtqLRtK/giGjyQQUDnglIrgIOgX563ggmxl7yXJvYOgcQMrUjf6mkLMU5jQme2cojNnPn5A+JlIZxYS+Safx6oqxsta8QFiaKt9yMY/2O8kLBH1TcppMLwHRywLPibebcmx5VFanye0MWijfn0g6NqEcw0lFVdBXjEKy5ow=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "QJIea_OBC-H5v_gPk7qEoQU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Restaurant' does not apply to a 'Damaged Tree' complaint, which typically uses descriptors related to structural damage or roots."
+  }
+}

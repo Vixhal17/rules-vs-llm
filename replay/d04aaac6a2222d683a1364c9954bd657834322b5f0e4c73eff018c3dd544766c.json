@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T17:03:35+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d04aaac6a2222d683a1364c9954bd657834322b5f0e4c73eff018c3dd544766c",
+  "latency_ms": 2474.46,
+  "input_tokens": 457,
+  "output_tokens": 207,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 100000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"unstated\",\n  \"ambiguities\": [\n    \"Salary period is unstated for the salary of 1 lakh\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vyhjyNhpguPGgPLEA1mJD2n97gwviUy3ps0S0gryQXPDZiJg24QHJ4AxIiFCxMfdlUtkO+kHujoo7L5MVBN7y+ikMLg8mSnw4O0G6CilGwMqlh78xfKSyDqyz5XbY677iVjtYMtD+5KMjCniStfYYEekYPb1yK4PkfXsYe+0XSunFRC2r/Wrq7TmTYSODy14AoAO+lxWLuUO79W+o="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 457,
+      "candidatesTokenCount": 207,
+      "totalTokenCount": 664,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 457
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "joIea6iMG8W44t4PwY-g0AY"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 100000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "unstated",
+    "ambiguities": [
+      "Salary period is unstated for the salary of 1 lakh"
+    ],
+    "contradictions": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:46+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "df0ebcb9ad74848915bb5f1ba1e0817fce1af1eff455431994a8b9d2714c185d",
+  "latency_ms": 1450.44,
+  "input_tokens": 78,
+  "output_tokens": 32,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Water supply issues are utility or infrastructure problems, not residential noise complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uMLT7Hr7GlJ18YGK10t+67aV+B48SKuSRqcqxdV6JNp6jTu/1KfjAES+okRckxHEs9rpDNZmAKIlyhVdO3lbwkjrtPUrPvN8Rqc1V1sz6maG7quFe6QGJrQnyfv+FJG7R6YAD1pO9RjiAdWv+JoiLfBgss59uBOrJb1Llh0Myc5bPIGnj4NKnIM+PvK1GoP/Jg3oC62KppgKy6ZeY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 32,
+      "totalTokenCount": 110,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ipIea--UKofs4-EPmYTV0Qc"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Water supply issues are utility or infrastructure problems, not residential noise complaints."
+  }
+}

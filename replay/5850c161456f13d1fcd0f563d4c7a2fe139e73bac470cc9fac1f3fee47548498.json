@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:34+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5850c161456f13d1fcd0f563d4c7a2fe139e73bac470cc9fac1f3fee47548498",
+  "latency_ms": 2225.51,
+  "input_tokens": 77,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor DOOR is not a plausible component of a Water System complaint in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sj+1TWQP8PfIuwLuxoOZEBufhLNgc0QRfMVCaZ6h8qG8MwCYPk3cQvz0G6Hj0ggnVK5/RlsiBrYBX+dP267K5PN4UBHhy059tLCftak1e2yeyKdDX0zlm4CJxor8D630UKHpQNczPA+4lZQ8sPmAfMPhI06YzBM9TQcjVPFF3+Q4uGH3hAcQKSt8Jjv+07JogvHXJuvnCa8qMJCQ4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "fpIea-GZM9Gj694PytTZuAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor DOOR is not a plausible component of a Water System complaint in NYC 311."
+  }
+}

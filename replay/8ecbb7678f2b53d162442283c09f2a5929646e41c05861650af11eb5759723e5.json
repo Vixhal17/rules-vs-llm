@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:07+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8ecbb7678f2b53d162442283c09f2a5929646e41c05861650af11eb5759723e5",
+  "latency_ms": 2090.73,
+  "input_tokens": 312,
+  "output_tokens": 174,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"Gross salary and income details are not provided.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3s3zNVNrlTHB/ndTAWbQvpDAaj/713olB0fgWXXYKW8WEg2wcViajSaFJFfL9fNc+zPy3Y/JGiHa7koNGzOWZ34Ih233guTtVvuoVhQzRzjdSGfiQA5qzp9MbGty7uP2Mg3pQNwlogyrn2qlP+AlUmui4biQA9h1C+3mhq8RY/HETw1OezGvJJxl8qRP2zQwvKHMFKy32lT+p6sdw=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 312,
+      "candidatesTokenCount": 174,
+      "totalTokenCount": 486,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 312
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "G4Aea9KVBcn1694P9O-_mQE"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "Gross salary and income details are not provided."
+    ],
+    "contradictions": []
+  }
+}

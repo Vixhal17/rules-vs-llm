@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:19+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "850a26f4e6f532f548a99a5ab632a07db55e4aff540bfb69bb85d4125c989fc2",
+  "latency_ms": 1672.46,
+  "input_tokens": 91,
+  "output_tokens": 50,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Noise - Commercial complaints pertain to sound disturbances from businesses, whereas Sidewalk Shed/Pipe Scafford issues relate to structural scaffolding and are tracked under different categories.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vy13pHqKyX08rbicW5fr0E56EB0QG6jhyNOvqLrqtoiR3qPHezVEWw9+QJiRFtJ4dfNezclgjrWR966hnheW5ZvuCD8TWxSXAz9iQnCCGKvF+GA+ZDnC4lU1HY7cVi9Mlw7W4ieXqAPLiQ6SB/rytl1YyjIofB34gzbJfTexzrJPv4LM2+wzHypdrzGrgzEcqgoVuH493Nv7ckDg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 91,
+      "candidatesTokenCount": 50,
+      "totalTokenCount": 141,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 91
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "95Eea9arCP-jqfkPhIHBuAg"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Noise - Commercial complaints pertain to sound disturbances from businesses, whereas Sidewalk Shed/Pipe Scafford issues relate to structural scaffolding and are tracked under different categories."
+  }
+}

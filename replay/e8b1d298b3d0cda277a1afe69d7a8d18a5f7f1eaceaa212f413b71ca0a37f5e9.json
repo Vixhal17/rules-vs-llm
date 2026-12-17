@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-13T17:54:53+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e8b1d298b3d0cda277a1afe69d7a8d18a5f7f1eaceaa212f413b71ca0a37f5e9",
+  "latency_ms": 2302.47,
+  "input_tokens": 15651,
+  "output_tokens": 57,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"problems_found\": [\"null_spike_one_agency\"], \"flagged_row_ids\": [], \"reasons\": [\"The Economic Development Corporation (EDC) exhibits an abnormally high resolution description null percentage of 66.7 percent compared to other agencies.\"]}",
+              "thoughtSignature": "EqMBCqABAVjVB3t6r5wASkKx4xOJSTIziXG+p1mWwv0QQbvrq8p9NIi4Y3Z+PCOk2ADxHWx6BNPZ0FbSHNkJl2zzlOKjMlkOtbRky6JIA4+jpeLgWycADQGRAh/EWRzxeRqW+oRf+yTXvzwmBj+ymVyOV42I+G4q8dGPyVgVnfhrB1tPXuD7krYSRdQg5CC6UqZDCDa/jRhTug7cZitx6o4psLwXLQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15651,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 15708,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15651
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "lY4ea47xDeD9jNAP8vLPIA"
+  },
+  "parsed": {
+    "problems_found": [
+      "null_spike_one_agency"
+    ],
+    "flagged_row_ids": [],
+    "reasons": [
+      "The Economic Development Corporation (EDC) exhibits an abnormally high resolution description null percentage of 66.7 percent compared to other agencies."
+    ]
+  }
+}

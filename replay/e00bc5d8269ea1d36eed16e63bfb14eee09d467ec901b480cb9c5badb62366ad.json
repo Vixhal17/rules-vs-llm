@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-13T17:03:55+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e00bc5d8269ea1d36eed16e63bfb14eee09d467ec901b480cb9c5badb62366ad",
+  "latency_ms": 2068.04,
+  "input_tokens": 476,
+  "output_tokens": 230,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": null,\n  \"parents_age\": null,\n  \"gross_salary\": 1000000.0,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"unstated\",\n  \"ambiguities\": [\n    \"Salary period is not stated as monthly or annual\"\n  ],\n  \"contradictions\": [\n    \"Contradictory ages provided: 28 years old and 62 years old\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s1ZV1+JGOdZC3On9tClTj/0POliYDJfsxfoOl2sMbAhoakQ7h6B9m4119fnloz65i/YgQ5mSiXbwmc2Q7RqNxVsKHMLRJS/cqibiumOcmatbyJlwyNhcsGcnLiV/5RmEsBR+yu962QI6vxstBlY/jAIg86Vd9Q1y9/adPG/QANMvlbvg5yPiFTxPiqk30MaS2iCS9f7QHbkgxb000="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 476,
+      "candidatesTokenCount": 230,
+      "totalTokenCount": 706,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 476
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ooIea9CZJ7yijuMPmI-vqAY"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": null,
+    "parents_age": null,
+    "gross_salary": 1000000.0,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "unstated",
+    "ambiguities": [
+      "Salary period is not stated as monthly or annual"
+    ],
+    "contradictions": [
+      "Contradictory ages provided: 28 years old and 62 years old"
+    ]
+  }
+}

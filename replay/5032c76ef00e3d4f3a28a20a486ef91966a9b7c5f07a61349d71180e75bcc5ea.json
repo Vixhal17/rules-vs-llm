@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5032c76ef00e3d4f3a28a20a486ef91966a9b7c5f07a61349d71180e75bcc5ea",
+  "latency_ms": 1827.23,
+  "input_tokens": 78,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Complaints regarding street fair vendors, such as pricing issues or aggressive sales tactics, fall appropriately under the Consumer Complaint category.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tYe/gQRUjsuSsgDYyULq/Ut06YwWe2hOxlTGCgoYjDbuiIWzh3q0EfQsJ9xICWy+W/jpbeO83d5LayzxZBYVsaIIgYKN00sV6xrO7IfggUCYqcfswOH+KwXnMPwAwzP7/6/bwv8ACzOUXnzsWy9ejZtnvescoao15V30hzS/TPnQMV4klJG5xA5T1ufc4JCOI6uIyzTiDoJ5A+MaQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "WJAea-TKNMO4694P6oCtqAI"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Complaints regarding street fair vendors, such as pricing issues or aggressive sales tactics, fall appropriately under the Consumer Complaint category."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:23+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2a22a8099f615b2764438cd699303e23c73737aa7e7a96918576e3ca209225ec",
+  "latency_ms": 1634.14,
+  "input_tokens": 82,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Loud Music/Party' pertains to noise complaints rather than heating issues.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uyFjXColPM9h7gI/YHIUPUi0IrmClCZVINQUlYNKL4vwIwI+7WbMPj/y85kKmpmAAedA6H4RXaDufmayIyCo29fkUnfX+0ylNH0Vqk/k9mQds4VsjQp1nR1blZhv33ffJ1vq3Ekmr6YzkX/0YAAUhtUo032n8SdQBKip4gRfvjiehjXXdOEw0oXyS6wDZHzp0zG64s4CevRgyffHE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "v5Eea9S9OfS54t4Ppr-jgAY"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Loud Music/Party' pertains to noise complaints rather than heating issues."
+  }
+}

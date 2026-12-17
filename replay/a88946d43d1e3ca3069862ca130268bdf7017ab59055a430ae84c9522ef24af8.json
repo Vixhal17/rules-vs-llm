@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-12-16T19:22:44+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a88946d43d1e3ca3069862ca130268bdf7017ab59055a430ae84c9522ef24af8",
+  "latency_ms": 3483.34,
+  "input_tokens": 226,
+  "output_tokens": 263,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Standing water on a sidewalk is a plausible and common complaint.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": true,\n      \"reason\": \"Traffic signal conditions often involve warning signals.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Bridge conditions can include rough pavement on the bridge roadway.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"Dumpsters and construction waste are generally handled under Street Condition or Sanitation, not as a sidewalk structural descriptor.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": true,\n      \"reason\": \"Missing street signs are frequently located over intersections.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": true,\n      \"reason\": \"Street light fixtures or luminaires going missing is a standard street light complaint.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3viDWAaPulw3glGog21861K1Ua6OxscKf0gaqrbhvasXJFTlHf45VyeZGOB1XJf5ntpIIT/5xZ7jNfyEifasNhNs2GBkODOL3twkTkEkm6uODfQGdRlkWoFyAAYhpgoNzteV4mPTZZqzKyh/TeUMOIuiuB4Z+h1S7vFNQimRc2sI7hf7w2J7MnzH7P5dgYc9SscDnGXBVJBlJWovQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 226,
+      "candidatesTokenCount": 263,
+      "totalTokenCount": 489,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 226
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "0Jcia_nFDKztz7sPhLLu2AY"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Standing water on a sidewalk is a plausible and common complaint."
+      },
+      {
+        "id": 1,
+        "valid_pair": true,
+        "reason": "Traffic signal conditions often involve warning signals."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Bridge conditions can include rough pavement on the bridge roadway."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "Dumpsters and construction waste are generally handled under Street Condition or Sanitation, not as a sidewalk structural descriptor."
+      },
+      {
+        "id": 4,
+        "valid_pair": true,
+        "reason": "Missing street signs are frequently located over intersections."
+      },
+      {
+        "id": 5,
+        "valid_pair": true,
+        "reason": "Street light fixtures or luminaires going missing is a standard street light complaint."
+      }
+    ]
+  }
+}

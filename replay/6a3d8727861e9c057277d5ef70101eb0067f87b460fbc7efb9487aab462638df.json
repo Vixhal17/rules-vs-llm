@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:45+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "6a3d8727861e9c057277d5ef70101eb0067f87b460fbc7efb9487aab462638df",
+  "latency_ms": 1828.96,
+  "input_tokens": 83,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Dirt, Litter, Debris - Lot' pertains to sanitation and property maintenance complaints rather than vehicular parking violations.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tKobAvC8MfnoFeee/f9aZzTMtRGEoqldu5ft6S5it0nGQNnqjJkq8LgHjTAYSQ+WZ4txetkMuZdTFJhDcciD/E/SMw6nLnOyZJ5703NQeCyF3acPh3LC6ClHRclqx7zHADHazeKCJeXi+mGwImVVexR6Joe8SdLxBxnFqwSyjNODRffUvQZ2WPGnwGdD6CUd9VH9KykmKrSOmDAZU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "mZEea93pFZC-694P357YyQE"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Dirt, Litter, Debris - Lot' pertains to sanitation and property maintenance complaints rather than vehicular parking violations."
+  }
+}

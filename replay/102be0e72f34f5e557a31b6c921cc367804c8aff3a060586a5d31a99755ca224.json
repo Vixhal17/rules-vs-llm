@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:37+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "102be0e72f34f5e557a31b6c921cc367804c8aff3a060586a5d31a99755ca224",
+  "latency_ms": 1938.27,
+  "input_tokens": 79,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Gas station convenience stores are regulated for consumer protection issues such as pricing and product safety, making this a plausible consumer complaint category.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ue/k/LHyl1ewt1/NhIw63+Fiaqgu8uCuAprW+OajwFY8L9G4+YaQ2m11BehSH/un3tZspRcz/FfJEvvRyYVymUcVomjopCveaihuwaChLC78cOVBRY9RT1FXEVSwWJ+xMfs80Fi9vgvbFjVXiX/CvYA+7480FsbS/IuoZzQolSTALB1qeY150ihmanLJfzrXFBHUxLQGoLnDz6X3Y="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ZZAea4qIHJPS4t4PzKCL-Ag"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Gas station convenience stores are regulated for consumer protection issues such as pricing and product safety, making this a plausible consumer complaint category."
+  }
+}

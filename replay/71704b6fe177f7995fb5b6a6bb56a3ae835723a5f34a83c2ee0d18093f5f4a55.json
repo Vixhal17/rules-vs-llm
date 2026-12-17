@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T16:59:33+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "71704b6fe177f7995fb5b6a6bb56a3ae835723a5f34a83c2ee0d18093f5f4a55",
+  "latency_ms": 2323.19,
+  "input_tokens": 371,
+  "output_tokens": 221,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": 300000,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [\n    \"Rent paid is mentioned without specifying the city\",\n    \"Rent paid is mentioned without specifying basic plus DA or HRA received for HRA exemption calculation\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sK1uYKkK4OdIYgduDloefyezQv4K5LLtRaZCHhSUBL/PWIVNvEEdSto1L3io9M+wK5J3muTKavL2bGTTv3lrBsu1ASCOX86QhjYk5BCx4EsYoF5MQ3lqEXbl2Vix8vhnVmrwMvVhMJ9L23mnVpHb0F1sVXid3F8HSrQIAogpFhlTvGxUUtbvOX0U8xUtBS2WTAcikqQF/nrILOBPg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 371,
+      "candidatesTokenCount": 221,
+      "totalTokenCount": 592,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 371
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "nIEea9ipJ6Hv4t4P-_3n8A8"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": 300000,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [
+      "Rent paid is mentioned without specifying the city",
+      "Rent paid is mentioned without specifying basic plus DA or HRA received for HRA exemption calculation"
+    ],
+    "contradictions": []
+  }
+}

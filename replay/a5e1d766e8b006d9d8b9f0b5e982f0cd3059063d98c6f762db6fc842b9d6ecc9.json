@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:16+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a5e1d766e8b006d9d8b9f0b5e982f0cd3059063d98c6f762db6fc842b9d6ecc9",
+  "latency_ms": 1604.98,
+  "input_tokens": 82,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Porch and balcony issues are commonly reported under the outside building complaint type in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sAZlW4HYh0sHkhKkUdPyliEMmISv2fz8rW3ebpaDzpv+Wm5irHmT7xYq+vVx5HR5Wzzkrqy4wwMxNgtrlIdvqdDfhoGlAFW37MZjL1QS+xQyyVSvrghFLkEFq391tHOpNGvVgvDcvg+NYqfFJG6Dw9hbepLtcJZza71VEyskHrZIygU9L44yTeaSWydnEciOZ1e79OaV1xpKM58TU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "yJAea8WFFeaymNMPiNKE4AM"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Porch and balcony issues are commonly reported under the outside building complaint type in NYC 311."
+  }
+}

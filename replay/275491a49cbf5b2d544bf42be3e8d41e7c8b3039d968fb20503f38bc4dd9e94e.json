@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:54:33+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "275491a49cbf5b2d544bf42be3e8d41e7c8b3039d968fb20503f38bc4dd9e94e",
+  "latency_ms": 2225.84,
+  "input_tokens": 15590,
+  "output_tokens": 80,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"lat_lon_swapped\"\n  ],\n  \"flagged_row_ids\": [\n    \"112\"\n  ],\n  \"reasons\": [\n    \"Row 112 has latitude and longitude coordinates swapped, as the latitude is negative and longitude is positive.\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sJQX0prEhsXqVSrwuev3yt82DVzgRiVwQMgDJjtJGuyDlh6/R+Gh5xsp2GFGyT8R0T0jb9g0XcTXmJvUs/IBa07Y+R3ibHghapslHfO9GUKGwOz+gfjxhsQh4Xx6/AT0ro5iloEOa/W3eMbY4jhJNPaEFWa4IJoBK9wi9oAI8GaHAHF4gFfNcUFR7fpjQJFIzivJGKSB1jp/7JUQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15590,
+      "candidatesTokenCount": 80,
+      "totalTokenCount": 15670,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15590
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "gY4ea5-KA5C-694P357YyQE"
+  },
+  "parsed": {
+    "problems_found": [
+      "lat_lon_swapped"
+    ],
+    "flagged_row_ids": [
+      "112"
+    ],
+    "reasons": [
+      "Row 112 has latitude and longitude coordinates swapped, as the latitude is negative and longitude is positive."
+    ]
+  }
+}

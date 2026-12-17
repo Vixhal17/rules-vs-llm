@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:00:36+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c6ad6181c55aebc4df11f906b7f328707b1635e3047f94a51dfae63817fdb075",
+  "latency_ms": 2402.68,
+  "input_tokens": 80,
+  "output_tokens": 50,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The descriptor 'Supermarket or Grocery Store' is a plausible location or business type for filing a consumer complaint regarding pricing, sanitation, or product quality in NYC.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uUNE9AwbIomES/t4fAchIkb8Ged253nDw2N8QhaDjU7284ioE3vaTyMeUWanPtpmWNJD0spOdpsYRvQhCIMLux+3eMmD6Vq/vMfJv5sePIrSJgLn+2Mwq0W1eXRvi/d+W/RJ3Ip+Xb7m+cGYHnqo6DTkVdK+9z3n/y9MOZgKKCvRfXQbUjUetpaRfI2rU33XabJYjMUFt540sch4A="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 50,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "648ea_zCIvS54t4Ppr-jgAY"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The descriptor 'Supermarket or Grocery Store' is a plausible location or business type for filing a consumer complaint regarding pricing, sanitation, or product quality in NYC."
+  }
+}

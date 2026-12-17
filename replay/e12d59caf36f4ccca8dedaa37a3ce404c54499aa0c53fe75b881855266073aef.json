@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:30+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e12d59caf36f4ccca8dedaa37a3ce404c54499aa0c53fe75b881855266073aef",
+  "latency_ms": 1527.46,
+  "input_tokens": 79,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Online or Mail Order is a plausible descriptor for a Consumer Complaint regarding e-commerce or remote purchases.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vv77ZF4NVw/lYlWtiUL6wsjr45eWabzhBJ8rrFeZZmI22PrFkhnrQKY1v7XpOPgp0b/3h3mmoJVsM8CplZCxGY8K1XlumZw29pc925CPMO2Qap/WTeRMs5B6YHb36C57uvlLiUInwyjiVALo6+urJNmtC+VIDzP40g1YUpChM14EFyfU6O+RYML0o3DnnckbH7+fftj8m3eeWGOQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "XpAea6jTBL-5694PrszSsAs"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Online or Mail Order is a plausible descriptor for a Consumer Complaint regarding e-commerce or remote purchases."
+  }
+}

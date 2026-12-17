@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:53+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "22ed24d74bd369dcfaab2d5054dbbaa17535c0fd10cd1aa68c7f36e0a75df3b8",
+  "latency_ms": 2367.54,
+  "input_tokens": 358,
+  "output_tokens": 197,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": -5,\n  \"parents_age\": null,\n  \"gross_salary\": 1000000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Age is provided as a negative value (-5), which is invalid.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vSPys2hh34s6sYEp/t4Gt5xZoBkHKtWB5cSH8mrJSukJ8n/6W6TWLegyB+pJ5XA5aQeuKMIzcrPIu/MymHPgfAZbmcLvozu3AXWOoA4JVaflxWxo7smdIzAPy0ERyjUp5M7EhSizMdYW9xEW9GiGCEnNUMdLn2l9drsFx8H+lTzxkEZ3upYvPW23Nl5TyIbMt9cVKfS72S2f/5fWE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 358,
+      "candidatesTokenCount": 197,
+      "totalTokenCount": 555,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 358
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "sYEea9KWEO7SmNMPitaV6A4"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": -5,
+    "parents_age": null,
+    "gross_salary": 1000000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [],
+    "contradictions": [
+      "Age is provided as a negative value (-5), which is invalid."
+    ]
+  }
+}

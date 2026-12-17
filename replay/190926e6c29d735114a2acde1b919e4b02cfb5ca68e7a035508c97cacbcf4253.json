@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-17T11:07:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "190926e6c29d735114a2acde1b919e4b02cfb5ca68e7a035508c97cacbcf4253",
+  "latency_ms": 4077.3,
+  "input_tokens": 595,
+  "output_tokens": 844,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"NYPD is not a valid descriptor for an unsanitary condition complaint.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Cooking gas is unrelated to water system complaints.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Illegal hotel rooms in a residential building can be a plausible source of residential noise.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"Engine idling is a vehicle or street-related noise, not a residential noise descriptor.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"Hydrant locking device requests are unrelated to street/sidewalk noise.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": true,\n      \"reason\": \"Alarm noise is a valid descriptor under residential noise.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Broken sidewalk is a street condition, not an illegal parking descriptor.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"Dead branches in trees are related to trees/parks, not lead complaints.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"Lighting is unrelated to an obstruction complaint.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"Hydrant running full relates to water systems, not street conditions.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Dirt, litter, debris in a lot relates to sanitation, not illegal parking.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": false,\n      \"reason\": \"Lighting is unrelated to street/sidewalk noise complaints.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"Working contrary to a stop work order is a Department of Buildings issue, not a residential noise descriptor.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": false,\n      \"reason\": \"Vehicle signal head is a traffic signal issue, not a residential noise descriptor.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Animal waste is a sanitation complaint, not a residential noise descriptor.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": false,\n      \"reason\": \"Broken curb is a street/sidewalk physical condition, not a noise descriptor.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"Posted parking sign violation belongs to illegal parking, not street/sidewalk noise.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Cat is an animal-related complaint, not a street/sidewalk noise descriptor.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": false,\n      \"reason\": \"Air smoke/vehicular is an air quality complaint, not a damaged tree descriptor.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s7daYb2Lz+02H29HQEaZ7xhkMv4sKwEmm0/HycwHEIpHaM6j2JJBa2sWJre691K88u8007+wfGtLOxTlg6FCSah6r50J+QCCKUnaG2fU1iyEkXpBi/D3lkfeEGuYU51aoLsg7ZCAeMjbMUVXzQxBr/i7AkpnZgDHc0A7P97LnMOLTTf51NWv1NVA35wFV/94AEywPIYL394kjDlR8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 595,
+      "candidatesTokenCount": 844,
+      "totalTokenCount": 1439,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 595
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "GXUja630OqjG694P7pGaqQw"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "NYPD is not a valid descriptor for an unsanitary condition complaint."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Cooking gas is unrelated to water system complaints."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Illegal hotel rooms in a residential building can be a plausible source of residential noise."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "Engine idling is a vehicle or street-related noise, not a residential noise descriptor."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "Hydrant locking device requests are unrelated to street/sidewalk noise."
+      },
+      {
+        "id": 5,
+        "valid_pair": true,
+        "reason": "Alarm noise is a valid descriptor under residential noise."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Broken sidewalk is a street condition, not an illegal parking descriptor."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "Dead branches in trees are related to trees/parks, not lead complaints."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Lighting is unrelated to an obstruction complaint."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "Hydrant running full relates to water systems, not street conditions."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Dirt, litter, debris in a lot relates to sanitation, not illegal parking."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "Lighting is unrelated to street/sidewalk noise complaints."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "Working contrary to a stop work order is a Department of Buildings issue, not a residential noise descriptor."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "Vehicle signal head is a traffic signal issue, not a residential noise descriptor."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Animal waste is a sanitation complaint, not a residential noise descriptor."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "Broken curb is a street/sidewalk physical condition, not a noise descriptor."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Posted parking sign violation belongs to illegal parking, not street/sidewalk noise."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Cat is an animal-related complaint, not a street/sidewalk noise descriptor."
+      },
+      {
+        "id": 18,
+        "valid_pair": false,
+        "reason": "Air smoke/vehicular is an air quality complaint, not a damaged tree descriptor."
+      }
+    ]
+  }
+}

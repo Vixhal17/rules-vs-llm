@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "0a563b45c68755fa6e4205c81c92ba6051b3f8b36136936b836db408c111f568",
+  "latency_ms": 1959.98,
+  "input_tokens": 79,
+  "output_tokens": 37,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Commercial Disposal Complaint typically involves issues with waste collection or business sanitation practices rather than staff behavioral problems.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tnrDZ0YNYrRXsLw9Ufc9HjfX9Lv/5hQZC2oizG7KjD5edNyPp8ZwXNvFzob9S7oOLd4aQvh65LQYp8+4wS2J0s2xFE0c2P7d4zetdF3DUbNhoOUzNWSHHlr8Ylqc+ghiHnNGbuFo+dfHj1+ZVr6F0+4kUosaXxk6uL11RuJZyhgNZ7j5vDhjHHQiUr92ytULsirI1bO7TJ/nm6ciI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 37,
+      "totalTokenCount": 116,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "uJIea-3LMeCx694P7pCL0A0"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Commercial Disposal Complaint typically involves issues with waste collection or business sanitation practices rather than staff behavioral problems."
+  }
+}

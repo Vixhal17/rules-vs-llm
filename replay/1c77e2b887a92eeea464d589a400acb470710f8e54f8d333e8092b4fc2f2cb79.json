@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:26+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "1c77e2b887a92eeea464d589a400acb470710f8e54f8d333e8092b4fc2f2cb79",
+  "latency_ms": 1632.11,
+  "input_tokens": 82,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"BEST/Site Safety handles complaints regarding structural safety and demolition hazards, making Demolition - Unsafe a plausible descriptor.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ueAUWies4Ib2fxdPfIkHs6/Q62+/6x2YT6c9CvNs4RZsd5IG3V+jbP2P/tMCNtncUd/d88+Dw2aGZB6Bk2Xs9+qBp29qgukEd/59XtJR0ZCQGH4oFkmY8Q9fsLOsqdtNxm/Aun8Gqcvjd5ztDV0BwO9gNQOsitlFme8PiHOH9R76hQaRV+QOdyjjzh5tDqKo9PvKR3HQIwtvJNZbg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "WpAea9LvFJi83LUPl_La0Q4"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "BEST/Site Safety handles complaints regarding structural safety and demolition hazards, making Demolition - Unsafe a plausible descriptor."
+  }
+}

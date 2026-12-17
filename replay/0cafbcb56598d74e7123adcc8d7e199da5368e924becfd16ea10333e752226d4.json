@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:28+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "0cafbcb56598d74e7123adcc8d7e199da5368e924becfd16ea10333e752226d4",
+  "latency_ms": 2231.25,
+  "input_tokens": 79,
+  "output_tokens": 51,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"In NYC 311 service requests for Rodent complaints, the descriptor '1 or 2' is commonly used to indicate the estimated number of rats observed.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vpiZbC8zh5fIKTQInSNyFdUskyrHHZZW6YJBz3Eh+UU0rhYWvF+AxnuhoC1q3N47Je5iIdPHtum9KssGPg4LhfokgMdRpo0dYddTRHqgxE79rtfVZ2HLD0etbiKZZEOD4tzsYF5E7ggg+D+Qdq7dFK5lHUUWyACJi428lxI80z62V0Rw+6E191W8QGbuJDnr+EBqxcHgDOvC3J1w=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 51,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "AJIea8yMDLmA3LUPmfayIQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "In NYC 311 service requests for Rodent complaints, the descriptor '1 or 2' is commonly used to indicate the estimated number of rats observed."
+  }
+}

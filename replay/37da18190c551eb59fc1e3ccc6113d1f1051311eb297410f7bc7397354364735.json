@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "37da18190c551eb59fc1e3ccc6113d1f1051311eb297410f7bc7397354364735",
+  "latency_ms": 1719.8,
+  "input_tokens": 77,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'CEILING' is related to building conditions rather than an 'Abandoned Vehicle' complaint type.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vaMrNxkPxy799tavjNWJUcD87TY0DlZGcnbHwjCr9mwPhAGU3oW2YY7h5hKuFNTc1xveIaIVocv362tuRTALfwVtUESfbeN1L/XNTF1V8i6mGLHK0rWRcOO+m3ZVBRyl+miU3tasbDoCT7G1iM+f/97jnCytXnD7SiKZWi1VdOakY2kJSrGyz+fS5MdgXlBSG2eXLWoqdxEyGsVYo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 116,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "7JIea87xLObh694PvIK0iAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'CEILING' is related to building conditions rather than an 'Abandoned Vehicle' complaint type."
+  }
+}

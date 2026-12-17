@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:38+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "0d03eb31e06c397219c749b10b6967ca1e947fc87599d7be176f869fccde9f61",
+  "latency_ms": 1544.0,
+  "input_tokens": 81,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A basin or sink is a common plumbing fixture where a water leak can occur and be reported to NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t5AQ06sPnFq60PkWVxmZqtiUFWPnCVUQZ24eBcG2NbG5+eH8ETIr23TpTN+G5NMx7P7I628L7uoE4gEAvWwYkomRXHukKpc54iz8by6DX1ji/2/2VMIATu44C6uzfTgi0lNocfCwdvZ0q9dIW6r/msc6X7G4eu9tgn3vnvF4mIEfHfFGHobbUdVe+Ql5EAXi8lfsJHS86ySpByacM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "CpIea9iJHqyy694P--fUmQI"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A basin or sink is a common plumbing fixture where a water leak can occur and be reported to NYC 311."
+  }
+}

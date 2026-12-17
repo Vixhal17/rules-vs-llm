@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "bd265c43da22d530d0c9608edaf7bf8b6707c315e3a73d2277d55813ee42f0db",
+  "latency_ms": 1355.38,
+  "input_tokens": 83,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Noise: Alarms is typically associated with commercial or vehicle noise complaints rather than residential noise.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tXTZmAY2W0VHSJKIH28/OHmxQIiX7O4GXPQYWJ6DzC/2TM4i1+DJLj4FaSkd+h9d2sBCgLLoP2PfdkXeKIRS6xwdOFWGcyYkJrZLzuLaDUZ1K7BSRHJnKeWmXAuXKw/1v0Sw9SM8/pehkCNmKqszcmjPwaTRxbixytF3Rryg3YyES8EcQCppxK0rg9JSVHJZ8stGKyuDsqh22V1Q=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "jJEea6jPDcWi4t4PsJfYgQg"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Noise: Alarms is typically associated with commercial or vehicle noise complaints rather than residential noise."
+  }
+}

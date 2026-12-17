@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-12-13T16:58:57+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7b49886bc3ec1340f8d24485f36562bf5c3de535d1207042d97b0cc322383caf",
+  "latency_ms": 2308.7,
+  "input_tokens": 355,
+  "output_tokens": 171,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": null,\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tyBdVYpaKv4JFy4l1aOplNwZ9mvuEcPsOvtnO+2jJUcMqL0IvyUv2ozXArH/+mNAAfgG7JWFsAheYbnb3WriHBN9g6oJGkfspdoYUtv6BIFS6LbOM9+BNK/KbPeJA55dISO/i+/wJKf9suPej9W6EG4S56yd/S1EAqsSpgeLMQ7dwGuLawrwyXpk+rCBBVHmT55VdiKJq2w6BH+g=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 355,
+      "candidatesTokenCount": 171,
+      "totalTokenCount": 526,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 355
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "eYEea_-bBMW44t4PwY-g0AY"
+  },
+  "parsed": {
+    "financial_year": null,
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [],
+    "contradictions": []
+  }
+}

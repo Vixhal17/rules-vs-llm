@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:36+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "9250362a8161dbbb9ee2e28e09adc240f0dc947ea1d41be3314a41130ef541e8",
+  "latency_ms": 1495.96,
+  "input_tokens": 79,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Engine idling is a vehicular or air quality complaint rather than a residential waste disposal issue.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3srpXkIb/5baWnhtGFwBWHOqV/46p8onotCM18SJM+MqzrI734M6kFPeIazXOHTVdwY+enpnSHZaAwTLbYEKMXhlhJYYK2A7fb1iGz5ycD89kxBAdrcGkDR2QqlMg+7SHzO1J13jfegmgLq4MB3K0DzbfPa9AjqRary7fNq+hs4aj/P4abe9dSn4v5ghWsnGGoK2snW6BIt39bRzxo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 114,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "gJIea-WcFeuL4t4PpsCE0A8"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Engine idling is a vehicular or air quality complaint rather than a residential waste disposal issue."
+  }
+}

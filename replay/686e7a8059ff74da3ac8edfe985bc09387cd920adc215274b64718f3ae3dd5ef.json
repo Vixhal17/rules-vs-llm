@@ -1,0 +1,134 @@
+{
+  "timestamp": "2026-12-16T19:29:42+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "686e7a8059ff74da3ac8edfe985bc09387cd920adc215274b64718f3ae3dd5ef",
+  "latency_ms": 3457.05,
+  "input_tokens": 546,
+  "output_tokens": 836,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"SAFETY and In Public represent a plausible general safety complaint.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Unlicensed Vendors does not typically describe an UNSANITARY CONDITION complaint in NYC 311.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": false,\n      \"reason\": \"Large Number of Mosquitoes is related to pests/health, not Illegal Parking.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"CABINET is an indoor housing issue, unrelated to Blocked Driveway.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"No Water is a plumbing/sanitation issue, unrelated to Blocked Driveway.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"Failed Street Repair is a highway/street condition, not Illegal Parking.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Food Worker Activity is a health/consumer affair issue, not Illegal Parking.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"WINDOW GUARD BROKEN/MISSING is an interior apartment issue, unrelated to Blocked Driveway.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"Hydrant Running is related to hydrants/plumbing, not Illegal Dumping of debris.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"WINDOW PANE is a building maintenance issue, not an Abandoned Vehicle.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"CEILING is an indoor building issue, unrelated to Street Sign - Damaged.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": false,\n      \"reason\": \"HEAVY FLOW is a sewer/drainage issue, unrelated to Blocked Driveway.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"GARBAGE/RECYCLING STORAGE is a sanitation issue, not a Dead/Dying Tree issue.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": false,\n      \"reason\": \"Dead Branches in Tree is a forestry issue, not a Rodent issue.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Broken Glass is not a standard descriptor for Noise - Helicopter.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": false,\n      \"reason\": \"Weeds or Grass is a park/maintenance issue, not Hazardous Materials.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"BBQ Outside Authorized Area is a park rule violation, not an Abandoned Vehicle.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Hydrant Running is a water system issue, not a Violation of Park Rules.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v1rChy5WwbVHRPI/0NjGrqOCQyaRI8loOZeSXzUujmC9vKBrJkvTkh3RkjlPc3fisXV/nFCJ6kODLDQrBez0I4UzXsNNpX3tWuaC/NA4vZ41ZmJudaw961M5/TMAK1mk7DndpjP4KUeK4luJMarBmr3rwrvxbMHVG78b+GirsLiZPiO7oqJ6lJN05yeHtrXP3vh1CHBKPORo5o8+Q="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 546,
+      "candidatesTokenCount": 836,
+      "totalTokenCount": 1382,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 546
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "cpkia9X5E8bL4t4Pn63S6AI"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "SAFETY and In Public represent a plausible general safety complaint."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Unlicensed Vendors does not typically describe an UNSANITARY CONDITION complaint in NYC 311."
+      },
+      {
+        "id": 2,
+        "valid_pair": false,
+        "reason": "Large Number of Mosquitoes is related to pests/health, not Illegal Parking."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "CABINET is an indoor housing issue, unrelated to Blocked Driveway."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "No Water is a plumbing/sanitation issue, unrelated to Blocked Driveway."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "Failed Street Repair is a highway/street condition, not Illegal Parking."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Food Worker Activity is a health/consumer affair issue, not Illegal Parking."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "WINDOW GUARD BROKEN/MISSING is an interior apartment issue, unrelated to Blocked Driveway."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Hydrant Running is related to hydrants/plumbing, not Illegal Dumping of debris."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "WINDOW PANE is a building maintenance issue, not an Abandoned Vehicle."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "CEILING is an indoor building issue, unrelated to Street Sign - Damaged."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "HEAVY FLOW is a sewer/drainage issue, unrelated to Blocked Driveway."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "GARBAGE/RECYCLING STORAGE is a sanitation issue, not a Dead/Dying Tree issue."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "Dead Branches in Tree is a forestry issue, not a Rodent issue."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Broken Glass is not a standard descriptor for Noise - Helicopter."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "Weeds or Grass is a park/maintenance issue, not Hazardous Materials."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "BBQ Outside Authorized Area is a park rule violation, not an Abandoned Vehicle."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Hydrant Running is a water system issue, not a Violation of Park Rules."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:06+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "3759375850f61cbdc643e2d33ced3ce0e8fdb307e2d69538914cc905cf8ee31b",
+  "latency_ms": 2182.69,
+  "input_tokens": 78,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A warning signal is a recognized type of traffic signal device that can experience malfunctions and be reported under traffic signal conditions.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tgPlkWseFc4ajLC9073tqzNLcCdXPaYcj/kdxuO++u9Sb5nwH+7GpUTDJIKjuW0kUnPZAoqeT/kLPxj5LQBXCG5WDB/e7UFVGESaJ9SytoiIuJPByBLvjUhL56WapRDoUHdgrsfzbyBqby4iLEg7hOrs1kr4Hy+nYykNsO1QOeqq1WAJ7SyRw+UN5xsaz1RfZMHW2UBbvWdJXcISo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "vpAea-WhKePf694P6pjAsAw"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A warning signal is a recognized type of traffic signal device that can experience malfunctions and be reported under traffic signal conditions."
+  }
+}

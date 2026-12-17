@@ -1,0 +1,132 @@
+{
+  "timestamp": "2026-12-13T16:41:45+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 107,
+  "cache_key": "e2450699abd267310df8448f95af8884d3acde959294b177bf6201c61717a1f3",
+  "latency_ms": 3833.9,
+  "input_tokens": 5736,
+  "output_tokens": 719,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 117000,\n  \"old_tax\": 117000,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Income\",\n      \"amount\": 1425000,\n      \"clause\": \"Computed after Standard Deduction\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 117000,\n      \"clause\": \"New regime slab rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"HRA Exemption\",\n      \"amount\": 240000,\n      \"clause\": \"Section 10(13A) and Rule 2A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80C Deduction\",\n      \"amount\": 150000,\n      \"clause\": \"Section 80C\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80CCD(1B) Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 80CCD(1B)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80D Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 80D\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Home Loan Interest Deduction\",\n      \"amount\": 200000,\n      \"clause\": \"Section 24(b)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Income\",\n      \"amount\": 735000,\n      \"clause\": \"Computed after deductions\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 117000,\n      \"clause\": \"Old regime slab rates\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t5XAmiE13C3+xCFhFhKUbwBsmtSxzFZQQvnJuJ+YD0KoPLAFExa3spDI9NbNwoPi0rXAMFXUngEcFx1AfafEEIm9KVTuIjBcvU0DRuF9lg4YSZ0tY0xM/WG11Gwot8Euy8pmRBqOVtEj8INmRkWi3tq0MLtKUkol65a84ZgE21eVVhiYSXrS3OYCJ7iVYx8VgEbbhA08DEXvCI7zU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5736,
+      "candidatesTokenCount": 719,
+      "totalTokenCount": 6455,
+      "cachedContentTokenCount": 2012,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5736
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2012
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "b30ea4zhFf25694PhYWHkA4"
+  },
+  "parsed": {
+    "new_tax": 117000,
+    "old_tax": 117000,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Income",
+        "amount": 1425000,
+        "clause": "Computed after Standard Deduction"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Total Income",
+        "amount": 117000,
+        "clause": "New regime slab rates"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "HRA Exemption",
+        "amount": 240000,
+        "clause": "Section 10(13A) and Rule 2A"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80C Deduction",
+        "amount": 150000,
+        "clause": "Section 80C"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80CCD(1B) Deduction",
+        "amount": 50000,
+        "clause": "Section 80CCD(1B)"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80D Deduction",
+        "amount": 75000,
+        "clause": "Section 80D"
+      },
+      {
+        "regime": "old",
+        "step": "Home Loan Interest Deduction",
+        "amount": 200000,
+        "clause": "Section 24(b)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Income",
+        "amount": 735000,
+        "clause": "Computed after deductions"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Total Income",
+        "amount": 117000,
+        "clause": "Old regime slab rates"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T17:03:43+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d99580b7cc1890894d2ad37083f5a199d1c03bba7f5bee7bc5d315a0ae461294",
+  "latency_ms": 1870.36,
+  "input_tokens": 477,
+  "output_tokens": 223,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": null,\n  \"hra_received\": 240000,\n  \"rent_paid\": 300000,\n  \"city\": \"Mumbai\",\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"annual\",\n  \"ambiguities\": [\n    \"Basic salary plus DA not stated, which is required for HRA exemption calculation.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uHb9Zmaentd4dyMpP70AotcNmJOCnlYO87IPUKvDC130MbpYr3/LdoZIB0I74b3YeA2W6G5QZrxhO14RmRdAZb4E8WCprr1xFg8Dgea+teIGsPVr3vxw4HtEOiuzTmMGBdr0Y3zjeACIrk1zIFWr55Jk092y0FGCV/0ejpH0eCnyLcO9mY2B3ZE9Zg9Txz2Q2C1BJE/fVdsp5x4zo="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 477,
+      "candidatesTokenCount": 223,
+      "totalTokenCount": 700,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 477
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "l4Iea_LDEJL5694Po-mniAU"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1500000,
+    "basic_plus_da": null,
+    "hra_received": 240000,
+    "rent_paid": 300000,
+    "city": "Mumbai",
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "annual",
+    "ambiguities": [
+      "Basic salary plus DA not stated, which is required for HRA exemption calculation."
+    ],
+    "contradictions": []
+  }
+}

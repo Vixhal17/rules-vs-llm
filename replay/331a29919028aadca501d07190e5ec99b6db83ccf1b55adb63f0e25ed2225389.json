@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "331a29919028aadca501d07190e5ec99b6db83ccf1b55adb63f0e25ed2225389",
+  "latency_ms": 1895.71,
+  "input_tokens": 79,
+  "output_tokens": 53,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Structure - Outdoors' does not correspond to standard NYC 311 complaint types for sidewalk conditions, which typically describe physical defects like broken flags or uneven pavement.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sLzSEjK4nQz8GfnJW19aviSQcrEhzarheVUamJ1PhtISrU93t7vNhfcoJu5kNYsTzv/mDaGZCvWlVJ++GnA/yNn2+DbrIUl3xrLb0vzDabD412vEdlHgJrVWfQiEgQq7VYjmv2WpQLR5HTxk6UG8neQSZ+QJyJpakQl/hG+arQUY6L81g6GIQuhv/n74XUZqrHR86DLY6HqVQiSQY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 132,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "w5Eea-WfHOKm0r4PyuuCwA8"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Structure - Outdoors' does not correspond to standard NYC 311 complaint types for sidewalk conditions, which typically describe physical defects like broken flags or uneven pavement."
+  }
+}

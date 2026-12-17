@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:34+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "fbcfcf7ef7b41ae6a22cd5983d1140536bff63cf196f56e01b92c5ec0b95d0c5",
+  "latency_ms": 1972.92,
+  "input_tokens": 78,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Injured wildlife is an animal-related issue handled by Animal Care Centers or the Parks Department, not a parking enforcement violation.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vDrHzQie80ZPOIDTBZ2TuCpyGBg5f9XkYZrHsB2desHdyCSWNHHbPisGoT3E90hurTqV4A0V2I8uUZJog3AdJln0vZxiWL5AWE8AhPKxFg1xlAsqXTB29Ye+PQ93lPClVPL1Bpzom21pmXe52d6w7BiuqrmR7rSe80tZ+colHThW92sg6rPCTX9Dd4kD4on8jkWeu6fs3eJvB0cAU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "QpIea66UEcPkjuMPotD-kAI"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Injured wildlife is an animal-related issue handled by Animal Care Centers or the Parks Department, not a parking enforcement violation."
+  }
+}

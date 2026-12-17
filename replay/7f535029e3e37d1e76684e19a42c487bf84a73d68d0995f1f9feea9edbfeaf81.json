@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:15+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7f535029e3e37d1e76684e19a42c487bf84a73d68d0995f1f9feea9edbfeaf81",
+  "latency_ms": 1614.3,
+  "input_tokens": 79,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A stoop line stand violation is a common consumer affairs and commercial licensing complaint investigated by NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uppoAQkVVtdl7xTpOzKyPNp50q3K2weKVm3ahK136YCInY9Jwh0oTYmXow5iY1nPSBVhKjfY+YAszhPN6/zqJFTs9fzYr3MxszvDbU1YzVIzG3TxHqVsEh/TEvqJwhide3FxVmqLrTcsYx4kJyJkxhmz2G5+CnS3vchs4wC1dtQcynnCsiEyHQBbG6xCadNYNG8aHWvTOfuEaPhW4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "T5Aea_ruH8ms3LUP7OKBmAY"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A stoop line stand violation is a common consumer affairs and commercial licensing complaint investigated by NYC 311."
+  }
+}

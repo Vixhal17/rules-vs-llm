@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a532c7f1774b6c5fec1940deaa3197543fee35114d678560b128994ea58c00dc",
+  "latency_ms": 1537.42,
+  "input_tokens": 82,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Illegal Hotel Rooms In Residential Building' corresponds to the 'Illegal Uses' complaint type rather than 'Noise - Residential'.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uOurEKU5Kx6RtMq+KoJuUHEVsO88yBsPnBGMyThZaWfrFp2gPN90tfCJgdVOqcrVP08WmyjAXuG2WPpum4S/NC2mkMnS9HgHtXn2NPKnZyGCzVexnSYdPRU+r+r1tqvz1/O24NJUPTk2l4LknsVPW+0rZ4T6zzcVjmsttPm4r/UoMCm73hczv/9g+pc3Dt4W4t5bNpss15glBaPA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "h5Eea-SMCfCwmNMPtpKM8QM"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Illegal Hotel Rooms In Residential Building' corresponds to the 'Illegal Uses' complaint type rather than 'Noise - Residential'."
+  }
+}

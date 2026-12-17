@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:04+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2b65d171af6d3e87e879a9199ddab5967817d1288b92eef905e37a774f26a43e",
+  "latency_ms": 1947.96,
+  "input_tokens": 80,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"APARTMENT ONLY is a standard descriptor used in NYC 311 for residential noise complaints originating from inside a neighboring apartment.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uFp53YE3xsyhe9i8isL0LIBA1CEh0z76nCaw40ZBrE3u0/m+3UkxmsIUz4xk5WQIccdro5m/aKd38Jj74RvuWL+vg81SJBT48tLQLQHGhfzL9ggMA1xWKRIgoE3W/GyVZRuh+r9pTIXhmrHqiqwnSBaKXYPZ9VbTB7jZE6z2W1GB2yVlE+i8hjSurjC43IFdB5mmDQ7Bgj89aZAnU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "nJIea7PjH-PdqfkPrLCtwAM"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "APARTMENT ONLY is a standard descriptor used in NYC 311 for residential noise complaints originating from inside a neighboring apartment."
+  }
+}

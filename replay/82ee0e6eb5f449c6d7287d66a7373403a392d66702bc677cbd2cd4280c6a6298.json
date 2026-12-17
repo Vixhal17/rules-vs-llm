@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T19:03:25+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "82ee0e6eb5f449c6d7287d66a7373403a392d66702bc677cbd2cd4280c6a6298",
+  "latency_ms": 3894.43,
+  "input_tokens": 81,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Affecting Sewer or Foundation' pertains to structural or plumbing issues, which are unrelated to residential noise complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vuw4Gux9d8SDY8wkoBBRzjnxMpm7GuvmJlid068D1OKshbfLdZkSX9IyR4Q1QrPe6KZrowgYOhYp47yPWN+X19vBAMzOxzX9pn+miO3OAZ7MZL5fxzySLfGgNzIsyLpoWzL66id+jz/0Mqe1o3i7lok5VMNyiJmlVZsL87KZF1BVxTZ+bPcgol75eYNRtKGUfI7ckVvl9V3cFhMOY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "pJ4ea7KqOuOB0_UPzuv6qA8"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Affecting Sewer or Foundation' pertains to structural or plumbing issues, which are unrelated to residential noise complaints."
+  }
+}

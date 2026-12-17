@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-12-16T19:21:50+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "784f46d99c43054a368b79e142bffa42d8e2fa984d16a414b5d13423c0c13c4b",
+  "latency_ms": 2005.92,
+  "input_tokens": 195,
+  "output_tokens": 202,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"Human Feces is not a standard descriptor for Indoor Air Quality; it typically relates to Sanitation or Public Health.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": true,\n      \"reason\": \"Safety Netting and Guard Rail issues on high-rise buildings are valid descriptors under BEST/Site Safety.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Department Store or Megastore is a valid establishment type descriptor for Consumer Complaints.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"Roosters are commonly reported as illegal animals kept as pets in urban areas.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uK/PAP9Y2YV4MUpLGKsaW6LTXRWnTnsLXhItfUxjKxFBIBycJXNooyEOSZDPMziLIS3EkwVmrmyiVaPjBW0elxzEsUNt7+7cb62lIhXEu/u2J/9GLt77T3sMVaKjr1uRT5Zakf6AnC9FCUiLYSK5yXvsyl2Q+THFEr5RzpHEtfZTbkcc2rPXHYDBtqeVdr8Lf6IP6KLOS6cL1fDiU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 195,
+      "candidatesTokenCount": 202,
+      "totalTokenCount": 397,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 195
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "m5cia6eKE9PTmNMPoIDswAk"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "Human Feces is not a standard descriptor for Indoor Air Quality; it typically relates to Sanitation or Public Health."
+      },
+      {
+        "id": 1,
+        "valid_pair": true,
+        "reason": "Safety Netting and Guard Rail issues on high-rise buildings are valid descriptors under BEST/Site Safety."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Department Store or Megastore is a valid establishment type descriptor for Consumer Complaints."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "Roosters are commonly reported as illegal animals kept as pets in urban areas."
+      }
+    ]
+  }
+}

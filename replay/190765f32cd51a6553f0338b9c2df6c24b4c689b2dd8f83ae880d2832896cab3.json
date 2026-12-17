@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-16T19:28:13+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "190765f32cd51a6553f0338b9c2df6c24b4c689b2dd8f83ae880d2832896cab3",
+  "latency_ms": 7986.44,
+  "input_tokens": 607,
+  "output_tokens": 849,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"After Hours Work belongs to Construction rather than Illegal Parking.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Condition Attracting Rodents is related to rodents/pests, not illegal parking.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": false,\n      \"reason\": \"Tree Leaning/Uprooted is related to trees/parks, not derelict vehicles.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"DOOR is related to building maintenance, not the water system.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"Engine Idling belongs to Air Quality or Traffic rather than Residential Disposal Complaint.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"LOW WATER PRESSURE is water-related, whereas Heat/Hot Water is a distinct complaint category.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Trash belongs to sanitation complaints, not illegal parking.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"Wasting Faucets is plumbing, not residential noise.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"WATER SUPPLY is plumbing/water, not residential noise.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"Culvert Blocked is a drainage/sewer issue, not street/sidewalk noise.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Cat is an animal complaint, not vehicle noise.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": true,\n      \"reason\": \"APARTMENT ONLY is a plausible descriptor for a residential noise complaint.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"Trash is a sanitation complaint, not a blocked driveway.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": false,\n      \"reason\": \"OUTLET/SWITCH is an electrical issue, not residential noise.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Food Contains Foreign Object is a food establishment issue, not a standard appliance complaint.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": false,\n      \"reason\": \"ENTIRE BUILDING is a building-wide complaint, not specific to a blocked driveway.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"No Water is a plumbing/water system issue rather than a general unsanitary condition.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Car/Truck Music is a noise complaint, not paint/plaster.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": false,\n      \"reason\": \"Plumbing Work - Illegal belongs to construction/plumbing, not sidewalk condition.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s9ymYzFci5A8rMLH9tDEYhF5BXGSPRwiZmCH2qjQKRnZX07w47BgNjsmaju/NvEOyeUHdqTiDEW9JQUqB14qZ5pmONQhzBGo4CNMtJGt5wzUPFY5ex6gZfCvfCi0QJnH2imk2TpKnOGn+2P4mMd2QkNvb9PDurDrZjm9v4y0c3TRUojb7O548i7hx3CAGmuLia8hcGsLSjAmgonKI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 607,
+      "candidatesTokenCount": 849,
+      "totalTokenCount": 1456,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 607
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "FJkia_j2KKnpjuMP-f3Q8A8"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "After Hours Work belongs to Construction rather than Illegal Parking."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Condition Attracting Rodents is related to rodents/pests, not illegal parking."
+      },
+      {
+        "id": 2,
+        "valid_pair": false,
+        "reason": "Tree Leaning/Uprooted is related to trees/parks, not derelict vehicles."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "DOOR is related to building maintenance, not the water system."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "Engine Idling belongs to Air Quality or Traffic rather than Residential Disposal Complaint."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "LOW WATER PRESSURE is water-related, whereas Heat/Hot Water is a distinct complaint category."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Trash belongs to sanitation complaints, not illegal parking."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "Wasting Faucets is plumbing, not residential noise."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "WATER SUPPLY is plumbing/water, not residential noise."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "Culvert Blocked is a drainage/sewer issue, not street/sidewalk noise."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Cat is an animal complaint, not vehicle noise."
+      },
+      {
+        "id": 11,
+        "valid_pair": true,
+        "reason": "APARTMENT ONLY is a plausible descriptor for a residential noise complaint."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "Trash is a sanitation complaint, not a blocked driveway."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "OUTLET/SWITCH is an electrical issue, not residential noise."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Food Contains Foreign Object is a food establishment issue, not a standard appliance complaint."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "ENTIRE BUILDING is a building-wide complaint, not specific to a blocked driveway."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "No Water is a plumbing/water system issue rather than a general unsanitary condition."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Car/Truck Music is a noise complaint, not paint/plaster."
+      },
+      {
+        "id": 18,
+        "valid_pair": false,
+        "reason": "Plumbing Work - Illegal belongs to construction/plumbing, not sidewalk condition."
+      }
+    ]
+  }
+}

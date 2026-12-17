@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:54:28+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "82f14bc8763f166d333186c4c935d3a28fadfb1dcc60e22594ffcaade7f2dc8c",
+  "latency_ms": 2307.81,
+  "input_tokens": 15719,
+  "output_tokens": 87,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"lat_lon_swapped\"\n  ],\n  \"flagged_row_ids\": [\n    \"654\"\n  ],\n  \"reasons\": [\n    \"Row 654 has latitude and longitude values that are swapped, placing a Bronx location in the negative latitudes typically found in the southern hemisphere.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v0V2ACNLsAmoXFwByas+SXUh1TmbzKeawyuZGnGMdFoEWaOn3J8/d/OwCReQbNyxdp3Giv0+bVycwBLc7MLKJEaxbEIT0bHXSmzsSgY49mrIrsxOl7SxEu4S9PF3gjqDNDhr4pdM6oV80aRh1p9z5ylERlOuDwpZqbKHJ06g9L5akuGne3FrF/dxJHVQ+NB8ThqRoRb11qRQ/5YKY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15719,
+      "candidatesTokenCount": 87,
+      "totalTokenCount": 15806,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15719
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "e44ea5aXNbui694PhJGpoAE"
+  },
+  "parsed": {
+    "problems_found": [
+      "lat_lon_swapped"
+    ],
+    "flagged_row_ids": [
+      "654"
+    ],
+    "reasons": [
+      "Row 654 has latitude and longitude values that are swapped, placing a Bronx location in the negative latitudes typically found in the southern hemisphere."
+    ]
+  }
+}

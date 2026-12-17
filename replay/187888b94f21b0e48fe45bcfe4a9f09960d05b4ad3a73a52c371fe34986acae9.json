@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:43+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "187888b94f21b0e48fe45bcfe4a9f09960d05b4ad3a73a52c371fe34986acae9",
+  "latency_ms": 1680.08,
+  "input_tokens": 82,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Hydrant Running Full is a hydrant-related issue that belongs under the Hydrant Condition complaint type rather than Street Condition.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vKcu9SahUlWmrz+jYrgt+CpjCmrY66cmYO659Tfu0yUDXxw37DMGQwUl63NcyZvaF+B8GvNlfDfS8SHFlHXyUdZk3MS30Obo0VqQE6EEXFpUTIqEC3SLBsXWXyOjQvYw7dIC2Q+oaWwRPZLcRLUQL+8dI6QopzxZTpiei8fKpd+38lEPXNHNsyhpq+IZOSpcBw3lFy2bwBlrDGUSE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "l5Eea8yIE67jjuMPi_X-wAk"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Hydrant Running Full is a hydrant-related issue that belongs under the Hydrant Condition complaint type rather than Street Condition."
+  }
+}

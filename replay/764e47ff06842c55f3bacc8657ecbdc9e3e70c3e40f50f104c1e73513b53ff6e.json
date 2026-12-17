@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:55:36+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "764e47ff06842c55f3bacc8657ecbdc9e3e70c3e40f50f104c1e73513b53ff6e",
+  "latency_ms": 2240.8,
+  "input_tokens": 15616,
+  "output_tokens": 70,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"closed_before_created\"\n  ],\n  \"flagged_row_ids\": [\n    \"9\"\n  ],\n  \"reasons\": [\n    \"Row 9 has a closed_date earlier than its created_date.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3snAXPpzOmE1ioCLY+lg0EpUDwF1dcL6ECD2NrWt+svrnQ2TOPGgg1NZ+ZxLkz49+fhDLjkFmFoUP1+ZMXAt0mYYM9D8HMHXPb9xtI1eqQ6LTOd4isdDuAUcfTr1rXrJoJp294NrWEzf6bQh3iquptTrbeh8W1CUDwtK7/oNHHLN+n+z/6xOCScJPPh0SMd58fqpFUroTQBDHvFn5Q="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15616,
+      "candidatesTokenCount": 70,
+      "totalTokenCount": 15686,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15616
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "wI4ea73zJcyz694P4OuU6QU"
+  },
+  "parsed": {
+    "problems_found": [
+      "closed_before_created"
+    ],
+    "flagged_row_ids": [
+      "9"
+    ],
+    "reasons": [
+      "Row 9 has a closed_date earlier than its created_date."
+    ]
+  }
+}

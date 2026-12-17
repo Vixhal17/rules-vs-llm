@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:36+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f67c6b9f1cf0b9f1247aed75003fdb69a53c16f7a99bdda1b0da078ad1d949a8",
+  "latency_ms": 1747.96,
+  "input_tokens": 380,
+  "output_tokens": 222,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": 600000,\n  \"hra_received\": 240000,\n  \"rent_paid\": 300000,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [\n    \"City is not mentioned, which is required for HRA exemption calculation (metro vs non-metro).\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v5+JShLK37z0P/iG7x5LU6rVNb+UXoZ1bcJCScg29gL7lOtftlBeVGKSWzM03EVieQlj9H3l+jgpvnufeJxIWA6E1BFhs3PHz2BA9HU6qia2IliQJEbVnEhyGDfcmiRvbH1fgMVZQHYM+mxdruiozkNJymVQJaKHjij0uiOb4fRNL99+l3fzHW6Dta0iqk5/+ym7bPFzpKZB/c1kk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 380,
+      "candidatesTokenCount": 222,
+      "totalTokenCount": 602,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 380
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "n4Eea4GlPNXC694P_6PPyQw"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1500000,
+    "basic_plus_da": 600000,
+    "hra_received": 240000,
+    "rent_paid": 300000,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [
+      "City is not mentioned, which is required for HRA exemption calculation (metro vs non-metro)."
+    ],
+    "contradictions": []
+  }
+}

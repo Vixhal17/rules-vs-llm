@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:35+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "55272ee17280dcbc5479801daecd49d5c93f36b08107f46f12a45c69869d4d08",
+  "latency_ms": 1308.49,
+  "input_tokens": 77,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Standing water accumulating around or near a building foundation is a plausible and commonly reported 311 drainage issue.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tg9GE0pjXINSYMr/bdVyQyeY9Uz2kUXHAdUUP+rE8hYhW0AEe3BheFwfyJV3nE3oBZxJD4eVBl3rpgo6FGpH4a7asyOZE4tB7C5BinSCrNbghc351q0c/R3xCq3KjpXlgvC21ZGxu09fYFQvVPKHVP2UN/1kx/lblJQAW2YbEzKv6PWxPaKXkCnvGvYYnxbOPQGQ+dH+14DHVDTMU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "n5Aea4SoGuj7694P7v6SsQ8"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Standing water accumulating around or near a building foundation is a plausible and commonly reported 311 drainage issue."
+  }
+}

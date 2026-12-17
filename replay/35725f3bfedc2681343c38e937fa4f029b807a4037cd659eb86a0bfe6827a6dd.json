@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:15+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "35725f3bfedc2681343c38e937fa4f029b807a4037cd659eb86a0bfe6827a6dd",
+  "latency_ms": 1489.61,
+  "input_tokens": 81,
+  "output_tokens": 55,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The complaint type 'PAINT/PLASTER' is used for housing maintenance issues like peeling paint, whereas 'Car/Truck Music' refers to noise disturbances from vehicles, making them unrelated.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s1P4pkbnbkNmcZm/UmWdFmfkppLWLVlmJ0Dwlcfjzt3TilYgd/8sJoVy/rzdHrnTXrdGd9fj2o/2eRfwFDmGooltBxj431jlJ779bm1UEgo1Ob/p/46OJ1apEIim+hcZF5g3Iot/BG8KdtQDpzL6CiSMLnFSEE7oWy3Kfr5KmTrF5Vm5dm6iQM20BOchJUWWOc0rA3AJzZSGJ/m70="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 55,
+      "totalTokenCount": 136,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "p5Iea6PlH43bg8UP8Orx0QI"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The complaint type 'PAINT/PLASTER' is used for housing maintenance issues like peeling paint, whereas 'Car/Truck Music' refers to noise disturbances from vehicles, making them unrelated."
+  }
+}

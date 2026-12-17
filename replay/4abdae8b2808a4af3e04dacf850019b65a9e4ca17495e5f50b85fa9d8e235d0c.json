@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:10+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "4abdae8b2808a4af3e04dacf850019b65a9e4ca17495e5f50b85fa9d8e235d0c",
+  "latency_ms": 1733.89,
+  "input_tokens": 81,
+  "output_tokens": 54,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The APPLIANCE complaint type typically handles broken home appliances like refrigerators or stoves, whereas complaints about food containing a foreign object are handled under a different category such as Food Establishment.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t7YDrc44YhTHFs1gy/jot3mcoXYEqlXmlFV/C5zlh2vTGm24o7YCZLpIYzOxEgh7ESF5f9tcXf9iJClmnxvYuv4Jw4UKiCrPJHMVaVL6daf24k+tm6X+Alk92dGudqpNp0HvO110KkWXL9/+liqGbD/rFSXXQteDT/41P8Y/bbW2lgU7O5xGDYCpCi2pXIs3PU6enlAjhekZMD0JU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 54,
+      "totalTokenCount": 135,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "oZIea_O2NsWi4t4PsJfYgQg"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The APPLIANCE complaint type typically handles broken home appliances like refrigerators or stoves, whereas complaints about food containing a foreign object are handled under a different category such as Food Establishment."
+  }
+}

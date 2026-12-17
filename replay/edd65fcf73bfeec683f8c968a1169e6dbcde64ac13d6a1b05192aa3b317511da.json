@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-12-13T17:57:56+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "edd65fcf73bfeec683f8c968a1169e6dbcde64ac13d6a1b05192aa3b317511da",
+  "latency_ms": 2971.28,
+  "input_tokens": 2679,
+  "output_tokens": 438,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"flagged_row_ids\": [\n    \"42\",\n    \"390\",\n    \"169\",\n    \"18\",\n    \"208\",\n    \"54\",\n    \"351\",\n    \"231\",\n    \"400\",\n    \"143\",\n    \"344\",\n    \"421\",\n    \"202\",\n    \"327\",\n    \"244\",\n    \"321\"\n  ],\n  \"reasons\": [\n    \"FLOORING/STAIRS complaint type is mismatched with Illegal Use Of A Hydrant descriptor.\",\n    \"PAINT/PLASTER complaint type is mismatched with Food Vendor descriptor.\",\n    \"Noise - Park complaint type is mismatched with Grass/Weeds descriptor.\",\n    \"Street Sign - Damaged complaint type is mismatched with WIRING descriptor.\",\n    \"UNSANITARY CONDITION complaint type is mismatched with Noise, Ice Cream Truck descriptor.\",\n    \"Noise - Street/Sidewalk complaint type is mismatched with Sign/Awning/Marquee - Illegal/No Permit descriptor.\",\n    \"Illegal Parking complaint type is mismatched with Recycling - Paper descriptor.\",\n    \"Noise - Residential complaint type is mismatched with Fixture/Luminaire Hanging descriptor.\",\n    \"Overgrown Tree/Branches complaint type is mismatched with Fixture/Luminaire Hanging descriptor.\",\n    \"Noise - Residential complaint type is mismatched with Hydrant Defective descriptor.\",\n    \"Dead Animal complaint type is mismatched with ENTIRE BUILDING descriptor.\",\n    \"Special Projects Inspection Team (SPIT) complaint type is mismatched with Noise, Ice Cream Truck descriptor.\",\n    \"Traffic Signal Condition complaint type is mismatched with Cave-in descriptor.\",\n    \"PLUMBING complaint type is mismatched with Waste Left in Front of Other Residence descriptor.\",\n    \"Noise complaint type is mismatched with Catch Basin Clogged/Flooding descriptor.\",\n    \"Illegal Parking complaint type is mismatched with Non-Food Vendor descriptor.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sAZnqrfuRK2zIJpIT99cveYE1cKgO0B8gWayqkEKDd3DZ1XUhDaZCh24UUQ8m32YYGm5dpjPSb9+PUy7SZvaSubZnAwhUZpJoMcGUkoSZ26HyvFqMvCVs9+yoRmV4pghaha9gfRFBF7vfxTPZijc/iyq0SAzRsBA5InjKl2Ck5vsT+ytqpDiHV/L0M/xWoXn9DKF0+TM0yd+ZUMic="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2679,
+      "candidatesTokenCount": 438,
+      "totalTokenCount": 3117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2679
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "S48ea-PaG4im694P3-SYoQk"
+  },
+  "parsed": {
+    "flagged_row_ids": [
+      "42",
+      "390",
+      "169",
+      "18",
+      "208",
+      "54",
+      "351",
+      "231",
+      "400",
+      "143",
+      "344",
+      "421",
+      "202",
+      "327",
+      "244",
+      "321"
+    ],
+    "reasons": [
+      "FLOORING/STAIRS complaint type is mismatched with Illegal Use Of A Hydrant descriptor.",
+      "PAINT/PLASTER complaint type is mismatched with Food Vendor descriptor.",
+      "Noise - Park complaint type is mismatched with Grass/Weeds descriptor.",
+      "Street Sign - Damaged complaint type is mismatched with WIRING descriptor.",
+      "UNSANITARY CONDITION complaint type is mismatched with Noise, Ice Cream Truck descriptor.",
+      "Noise - Street/Sidewalk complaint type is mismatched with Sign/Awning/Marquee - Illegal/No Permit descriptor.",
+      "Illegal Parking complaint type is mismatched with Recycling - Paper descriptor.",
+      "Noise - Residential complaint type is mismatched with Fixture/Luminaire Hanging descriptor.",
+      "Overgrown Tree/Branches complaint type is mismatched with Fixture/Luminaire Hanging descriptor.",
+      "Noise - Residential complaint type is mismatched with Hydrant Defective descriptor.",
+      "Dead Animal complaint type is mismatched with ENTIRE BUILDING descriptor.",
+      "Special Projects Inspection Team (SPIT) complaint type is mismatched with Noise, Ice Cream Truck descriptor.",
+      "Traffic Signal Condition complaint type is mismatched with Cave-in descriptor.",
+      "PLUMBING complaint type is mismatched with Waste Left in Front of Other Residence descriptor.",
+      "Noise complaint type is mismatched with Catch Basin Clogged/Flooding descriptor.",
+      "Illegal Parking complaint type is mismatched with Non-Food Vendor descriptor."
+    ]
+  }
+}

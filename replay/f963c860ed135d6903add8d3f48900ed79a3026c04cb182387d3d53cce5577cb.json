@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T19:02:06+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f963c860ed135d6903add8d3f48900ed79a3026c04cb182387d3d53cce5577cb",
+  "latency_ms": 2644.1,
+  "input_tokens": 77,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Controller' is not a standard or plausible descriptor for a residential noise complaint in NYC 311 data.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s3ndE+HcI+EF7zw03R4xu7oDXkCKPT/M8X6FQlGxuBUQG8UGRArfrulwq6oLaeCrSdUyWzkXeIoNYzkX+7Jd+ISY0Fy+Qbq/DAecsZT9JShxGHdxtVVeFAyr2IIckmcOBgKhP6kZk3Qja0wpD2B6oMhL7k6alKcwHFPo+3Yu9tZwsoeAs4ChpVLzUmEaIiE45qDprtpxES2EKl/NM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Vp4ea5CAIeD9jNAP8vLPIA"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Controller' is not a standard or plausible descriptor for a residential noise complaint in NYC 311 data."
+  }
+}

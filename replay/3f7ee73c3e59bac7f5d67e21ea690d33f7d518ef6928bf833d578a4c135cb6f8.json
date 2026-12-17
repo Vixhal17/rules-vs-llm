@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-12-13T16:58:44+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "3f7ee73c3e59bac7f5d67e21ea690d33f7d518ef6928bf833d578a4c135cb6f8",
+  "latency_ms": 2536.57,
+  "input_tokens": 390,
+  "output_tokens": 197,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": 600000,\n  \"hra_received\": 240000,\n  \"rent_paid\": 300000,\n  \"city\": \"Delhi\",\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3siSkr3XhVXFieKPD6KE8giosQ59e8r+SpOlB0ZlnKd7K3DGcG/ABnVOTrtOoN6sU13k9qYbUninXWYfrPDlYvrnZL3kH2Vp9qV1zYe+tOSaGkFtRO/qZ5V9GEDPQuNfNFpFtycw2UIuHOt+v6LZqI4DFlmTMfFSQBp5xJFX/Hm5McMW+IYepJFPY0HtqtBY9v5sa0jkrhUHw02Btg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 390,
+      "candidatesTokenCount": 197,
+      "totalTokenCount": 587,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 390
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "a4Eea5KCOO_Y4t4P-4DqyAM"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1500000,
+    "basic_plus_da": 600000,
+    "hra_received": 240000,
+    "rent_paid": 300000,
+    "city": "Delhi",
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [],
+    "contradictions": []
+  }
+}

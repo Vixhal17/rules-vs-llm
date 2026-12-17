@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "888282af3e7e2fb0c1bc7fdccd90057bafec07a7978c907aebaef868dacdd8b8",
+  "latency_ms": 1816.56,
+  "input_tokens": 80,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a plausible combination as complaints regarding mobile food vendors often involve food safety, source, and protection issues handled by health authorities.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3v1PLKaD8We1u2SPc+2RHR37+Le83W+LXw93bEKXSluBnzTsMXSaINzOJXJg02Uh40ZKbwJx4vkqNcErkeuJOhPFr/vEgvnUYXVH5ULUXsHj9vDJvkK3bVZeGqsOFP9F9dtXp4szfS632Sw9sy4P0pTaCJ+iyN4iRYPte/jRGjP5IQsD5BoP8hLPLKpTHmeNHnhASYKPDMwwjCN1A=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "1ZAea5fbBaHv4t4P-_3n8A8"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a plausible combination as complaints regarding mobile food vendors often involve food safety, source, and protection issues handled by health authorities."
+  }
+}

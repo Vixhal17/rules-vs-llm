@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:38+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a1c4d898e19d334139aa2935fc718bb5a6019bab3ad269ea1c5bf28c9b1c1d31",
+  "latency_ms": 1736.35,
+  "input_tokens": 78,
+  "output_tokens": 31,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Broken sidewalks are a structural maintenance issue unrelated to illegal parking complaints.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vjuXX8Mk+KLyCSgQmXAXiFGwz/4hG+cSVfC8bBB0G8S4tikY29UuGRhBxbX8KYYcNI36GYZbVx8Sqf3Ftgcg9RjHOBg8NVd+vQIUCFeadoZiuC4mFNcr9kGfq64sSkWZpw1dvGiiJzDZlJa1Mip4jpK3LhkeGzRsGi6nGoguys5vRf/+K1x+zPAzGyUPkoSmdz33mBpVACCVI38g=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 31,
+      "totalTokenCount": 109,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "kpEea9SJB5bx4-EPi8afmAI"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Broken sidewalks are a structural maintenance issue unrelated to illegal parking complaints."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:26+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "98349f5e46da9c3bde5c1993fa3e9fc09709379249261cb96f2ebd06888e7a1d",
+  "latency_ms": 1382.42,
+  "input_tokens": 77,
+  "output_tokens": 53,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Consumer Complaint is a standard complaint type in NYC 311, and Tour Guide is a plausible descriptor related to disputes or issues with licensed tour guide services in the city.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tF6FkcSI2j7ChOqhC3FIgmKXdbx/6zn1liKDU5hineGtrSErZuJu2mBi8KjCIlWL65C7y+JpXh91doYJHEQaydTlHfT1s+GH0GKd/S4XxcZ9/f+DXKVjIyOevqHOuVhE3zaarsAbHUEvI/s8Bh/KLej0g2VGLZI3Fv7+0NrUrjt1/HPu30bY9BQ0W+dXODXp9ujXUreB/rH1ihVg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "HpAea5XpApn5694Pmf3NgQw"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Consumer Complaint is a standard complaint type in NYC 311, and Tour Guide is a plausible descriptor related to disputes or issues with licensed tour guide services in the city."
+  }
+}

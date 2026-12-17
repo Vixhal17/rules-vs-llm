@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T19:02:08+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e214997cd4c5879cf5bd3e03ad5951644cd5d2b477e181fd36c967dfd2fa247f",
+  "latency_ms": 2164.04,
+  "input_tokens": 81,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Hitting Building' is typically associated with property damage or structural complaints rather than street or sidewalk noise.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vC1IVk7UbJ6NwHLNGuJcQl0K16FF/MZI6N0iKK3d1hVdCa+n8J2ATr65cVX4iIA6PxiHY1fk1QuUmHIJuFIpK4e/SlHlmr/tCGpE0lSrpTYdcqtaW45u+/KBGLp86nlRgM7yNdQ8YQ9Mo7n5YbmPGoVvDt63Tniqmvgo59krwqK1pSKKBunvJh+Hqn0+pvxWml5IGKjEwkOkvpHWU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "WJ4ea6SgObeR694Pk4jJ8QQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Hitting Building' is typically associated with property damage or structural complaints rather than street or sidewalk noise."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:30+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7414be5f67ad44451e548a4f24c90590af45f04e588fc523933082f6992aafe3",
+  "latency_ms": 1824.55,
+  "input_tokens": 76,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Illegal Dumping typically involves bulk waste or debris, whereas a bird is an animal and would be handled under a different complaint type like Animal Abuse or Injury.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tV8tJTzjpqrpT5Z8l/qRlLozIuxBXUeDabqmCywo0JqTWgA9LVpKBeuGwyytizNerZxkyZGwDxeeaFyO5fWpE3iwY7Gay7q7zIOZsS2YicKWYxZfSM+uFKVlDg+wWuYeSqfowSlAlcoHPJzRQY7RcDum+3VDnjyJ/f+0AzxQ+0MKJQSEwjg9uBRHTzJnrQdEDpCpvl1aYdG1keWA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 76,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 76
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "PpIea6icAvOz4t4Ps46IqAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Illegal Dumping typically involves bulk waste or debris, whereas a bird is an animal and would be handled under a different complaint type like Animal Abuse or Injury."
+  }
+}

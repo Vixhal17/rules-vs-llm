@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:13+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "eec6b014ab024eb0db0114439424166af171b7b35bd9e099bd644e7d2fa4aad1",
+  "latency_ms": 2173.16,
+  "input_tokens": 79,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Litter is related to sanitation issues and does not belong to the PAINT/PLASTER complaint category.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sSEx2QGMjAHjOze9Q3jQgJi3rik3qD3EQzK6BhN5i8crExtK2H84UMoQeetGc7enCj6r5EXAMmrFWuf/E90u2fZ9IiYvIIyu9EB8Lcsfk72pmWBtn/rXlAVNv3BOIJUwhfEMcJ9FQ6SgGJ33+Sx14RBMgVM2WjqAaZQNyHrDb70yCXeVh5tf8rSx91aCPEHqZ586FUK91l0W3Mnas="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "aJIea52QOa-N694Po4yM0Q8"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Litter is related to sanitation issues and does not belong to the PAINT/PLASTER complaint category."
+  }
+}

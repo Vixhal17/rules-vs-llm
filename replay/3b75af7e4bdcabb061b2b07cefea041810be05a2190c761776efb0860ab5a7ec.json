@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-13T16:47:28+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "3b75af7e4bdcabb061b2b07cefea041810be05a2190c761776efb0860ab5a7ec",
+  "latency_ms": 3253.9,
+  "input_tokens": 5616,
+  "output_tokens": 648,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 1404000,\n  \"old_tax\": 1502800,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 5100000,\n      \"clause\": \"Taxpayer Input\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Income\",\n      \"amount\": 5025000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 1277500,\n      \"clause\": \"New regime tax slabs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Surcharge\",\n      \"amount\": 127750,\n      \"clause\": \"New regime surcharge (10%)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 56210,\n      \"clause\": \"Health and Education Cess (4%)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 5100000,\n      \"clause\": \"Taxpayer Input\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Income\",\n      \"amount\": 5050000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 1339500,\n      \"clause\": \"Old regime tax slabs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Surcharge\",\n      \"amount\": 105000,\n      \"clause\": \"Old regime marginal relief on surcharge\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 57780,\n      \"clause\": \"Health and Education Cess (4%)\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uKolyVZDtWYW8rjNv71VvH/z1nMLf3wmFm5c5nfjAcahbZ2ugGpiS3Hq5tvF5D+tI0qz4gbo7/BSqMyvv/S+S9XOm1LceQDm3CrrTFCs2jjGBC6QeAxRaieaBIGpemUQHMy6S3XKjP/5k0L5q8ov8VCkWSNLaaB9eWeCtTWgs45/AA4qVibqR+P7DQFrJ553ZiIXDLTDx+PinKJnQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5616,
+      "candidatesTokenCount": 648,
+      "totalTokenCount": 6264,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5616
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "x34ea7W-FKqDjuMPudunmAY"
+  },
+  "parsed": {
+    "new_tax": 1404000,
+    "old_tax": 1502800,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 5100000,
+        "clause": "Taxpayer Input"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Income",
+        "amount": 5025000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Net Income",
+        "amount": 1277500,
+        "clause": "New regime tax slabs"
+      },
+      {
+        "regime": "new",
+        "step": "Surcharge",
+        "amount": 127750,
+        "clause": "New regime surcharge (10%)"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 56210,
+        "clause": "Health and Education Cess (4%)"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 5100000,
+        "clause": "Taxpayer Input"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Income",
+        "amount": 5050000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Net Income",
+        "amount": 1339500,
+        "clause": "Old regime tax slabs"
+      },
+      {
+        "regime": "old",
+        "step": "Surcharge",
+        "amount": 105000,
+        "clause": "Old regime marginal relief on surcharge"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 57780,
+        "clause": "Health and Education Cess (4%)"
+      }
+    ]
+  }
+}

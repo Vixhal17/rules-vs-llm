@@ -1,0 +1,131 @@
+{
+  "timestamp": "2026-12-13T16:32:16+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "acb437e0f3bce8e90ee02073f5e38a9d8a780bc2539f8179a2c31f3572caa712",
+  "latency_ms": 3470.92,
+  "input_tokens": 5581,
+  "output_tokens": 785,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 1391040,\n  \"old_tax\": 1497600,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 5100000,\n      \"clause\": \"TAXPAYER INPUTS\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Total Income\",\n      \"amount\": 5025000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 1307500,\n      \"clause\": \"New regime tax slab rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Surcharge\",\n      \"amount\": 130750,\n      \"clause\": \"10% for income between 50 Lakhs and 1 Crore\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 52790,\n      \"clause\": \"4% on income-tax plus surcharge\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 1391040,\n      \"clause\": \"Section 288B rounding\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 5100000,\n      \"clause\": \"TAXPAYER INPUTS\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Income\",\n      \"amount\": 5050000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 1332500,\n      \"clause\": \"Old regime tax slab rates\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Surcharge\",\n      \"amount\": 133250,\n      \"clause\": \"10% for income between 50 Lakhs and 1 Crore\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 53830,\n      \"clause\": \"4% on income-tax plus surcharge\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Total Tax Liability\",\n      \"amount\": 1497600,\n      \"clause\": \"Section 288B rounding after marginal relief considerations\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vxRoC+x1oZLDPLY8vC2yZUa8Jk3G/qXid+SOh8kxrx83uOI9fooq+RmLzMPB1yfXSKsIgb4sP0VvpsW5KkmfILzyQjRkz72CjIp8SdschWfv1KN2UukvwfyLguwBq78m6x3NCuxwLxncedIjnPfSO0xP0WLtd4lCbcEjtDjZhlxUGl1uDkOetsmWodEFaBaJoEY0b3fyYXhVYJ2BA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5581,
+      "candidatesTokenCount": 785,
+      "totalTokenCount": 6366,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5581
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Nnsea7ScKJWz694Ps_qCgAM"
+  },
+  "parsed": {
+    "new_tax": 1391040,
+    "old_tax": 1497600,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 5100000,
+        "clause": "TAXPAYER INPUTS"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Total Income",
+        "amount": 5025000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Total Income",
+        "amount": 1307500,
+        "clause": "New regime tax slab rates"
+      },
+      {
+        "regime": "new",
+        "step": "Surcharge",
+        "amount": 130750,
+        "clause": "10% for income between 50 Lakhs and 1 Crore"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 52790,
+        "clause": "4% on income-tax plus surcharge"
+      },
+      {
+        "regime": "new",
+        "step": "Total Tax Liability",
+        "amount": 1391040,
+        "clause": "Section 288B rounding"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 5100000,
+        "clause": "TAXPAYER INPUTS"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Total Income",
+        "amount": 5050000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Total Income",
+        "amount": 1332500,
+        "clause": "Old regime tax slab rates"
+      },
+      {
+        "regime": "old",
+        "step": "Surcharge",
+        "amount": 133250,
+        "clause": "10% for income between 50 Lakhs and 1 Crore"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 53830,
+        "clause": "4% on income-tax plus surcharge"
+      },
+      {
+        "regime": "old",
+        "step": "Total Tax Liability",
+        "amount": 1497600,
+        "clause": "Section 288B rounding after marginal relief considerations"
+      }
+    ]
+  }
+}

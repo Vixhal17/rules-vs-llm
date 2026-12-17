@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:13+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "76d4f4d45554319437da79466e23575498b108471fbba805e611315c00a4afe4",
+  "latency_ms": 1691.93,
+  "input_tokens": 78,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Use Outside' is not associated with the 'Blocked Driveway' complaint type in NYC 311 data.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tmMN/HGhUygCaImEwT9tsga5JZHZ/mZKg/xR5/5UBc8JCdlvqxtVvqucSQCbdLfcpMM8/qE/TqyJ/1KzxU1Gmeou3oV5rnZ5TwA/65XJ0xeFmwV5DkIvdKwJgmxpam3DWQwyGHJK/w1QE6Tp8cChAAufOK2NoWznKMROD4z9VCc/aMDO35Sk+9oYDCeCc6sk2ygi3NFo8+jyzW9XU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 122,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "LZIea575Idui694PrPiD8Aw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Use Outside' is not associated with the 'Blocked Driveway' complaint type in NYC 311 data."
+  }
+}

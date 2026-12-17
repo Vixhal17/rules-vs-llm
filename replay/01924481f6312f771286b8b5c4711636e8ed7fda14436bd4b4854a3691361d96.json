@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "01924481f6312f771286b8b5c4711636e8ed7fda14436bd4b4854a3691361d96",
+  "latency_ms": 2343.84,
+  "input_tokens": 311,
+  "output_tokens": 189,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 29,\n  \"parents_age\": null,\n  \"gross_salary\": 85000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"Salary of 85000 is ambiguous as to whether it is monthly or annual.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3ubD99ZD+29ZJ85eX4jW7phClrseRvCryrOSr6KoOb3awFss4vGIoyS8WecgfesqklxzxZKmK/LGpuXSwzZG4VWReJdau6inJi/ixxdC0rxS10U8LKiYlXRnQczfcrT9kDOwZjQHXZuykhVkjs2zj35gJrNU9nnNclGT5qnqbZ/2C7atJ4piFw5WFocF2I+AbeVLv25io5dO2daoA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 311,
+      "candidatesTokenCount": 189,
+      "totalTokenCount": 500,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 311
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "MYAea66HB6D70PoPm_uymQ4"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 29,
+    "parents_age": null,
+    "gross_salary": 85000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "Salary of 85000 is ambiguous as to whether it is monthly or annual."
+    ],
+    "contradictions": []
+  }
+}

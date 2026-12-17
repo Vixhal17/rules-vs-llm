@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:13+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "714b838251476787cd6acb879d2bb15e2c3e7a95418751fe373366de815c165e",
+  "latency_ms": 1884.72,
+  "input_tokens": 85,
+  "output_tokens": 53,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Emergency Response Team (ERT) handles severe emergency conditions, whereas complaints about lights from parking lots shining on a building typically fall under street lighting or building code/nuisance categories.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tWqDf5IY2HDwaZxH0idYjh5LrVURGyLJ/vRAMuQMom9qH0W9fFteiEtWXgqRHroWKMNgK6kQ0UqA3+BV521YVT9NYX7KXFKwVGwqKKAlof/UpiNjDYe0MF+MpDMzrXLF532LaeXFfcxCyvD29tWoB6vbRYSyVWeRhFIUv+Zog75k3xKIKmqMuj2Q1fEFanDxKvv6itAYss+RT3XKs="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 85,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 138,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 85
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "TZAea96RJcO4694P6oCtqAI"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Emergency Response Team (ERT) handles severe emergency conditions, whereas complaints about lights from parking lots shining on a building typically fall under street lighting or building code/nuisance categories."
+  }
+}

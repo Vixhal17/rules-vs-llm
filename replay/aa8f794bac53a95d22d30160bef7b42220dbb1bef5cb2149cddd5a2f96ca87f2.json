@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-12-16T19:17:58+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "aa8f794bac53a95d22d30160bef7b42220dbb1bef5cb2149cddd5a2f96ca87f2",
+  "latency_ms": 3601.9,
+  "input_tokens": 393,
+  "output_tokens": 524,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Emergency Response Team handles various localized nuisance issues like parking lot lights shining on residential buildings.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer Complaint handles business practice issues such as illegal stoop line stands.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Bus Stop Shelter Complaint directly covers physical damage to shelter benches.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"Industrial Waste handles environmental concerns including sewage or waterway discharges.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer Complaint handles licensing, pricing, and operational complaints regarding hotels and motels.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": true,\n      \"reason\": \"AHV Inspection Unit specifically monitors After Hours Work permits.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer Complaint covers unlicensed or improper street fair vending.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": true,\n      \"reason\": \"BEST/Site Safety handles major construction and demolition safety issues.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": true,\n      \"reason\": \"Animal in a Park covers reports regarding wildlife management within park grounds.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer Complaint encompasses fraud or delivery issues with online or mail order shopping.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": true,\n      \"reason\": \"Illegal Animal Kept as Pet includes the unauthorized keeping of farm animals in urban areas.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": true,\n      \"reason\": \"Traffic Signal Condition covers structural and electrical components of traffic signals, including conduits.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v4Tg8amsg893VAPSOSf1tUDUEIS++B7+TPFOTz8lZtVJX6Uv5IQ0wSj9oQ/eE7uVimwedXs834x7lTJeZYG3iVo6wBcJRuY8NjUFqal6pD9ArNXvqtkuQ5m+YpzpqZtE8wC72+glmM9oQGnBeqqCS+0ZVDMIRdNJqfNrlRO5YjAVdR+k3OHe8dpmeev6QdIV4m9Q8srfskx4nYyM4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 393,
+      "candidatesTokenCount": 524,
+      "totalTokenCount": 917,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 393
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "spYia6TLJMXpjuMPuNPB8QI"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Emergency Response Team handles various localized nuisance issues like parking lot lights shining on residential buildings."
+      },
+      {
+        "id": 1,
+        "valid_pair": true,
+        "reason": "Consumer Complaint handles business practice issues such as illegal stoop line stands."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Bus Stop Shelter Complaint directly covers physical damage to shelter benches."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "Industrial Waste handles environmental concerns including sewage or waterway discharges."
+      },
+      {
+        "id": 4,
+        "valid_pair": true,
+        "reason": "Consumer Complaint handles licensing, pricing, and operational complaints regarding hotels and motels."
+      },
+      {
+        "id": 5,
+        "valid_pair": true,
+        "reason": "AHV Inspection Unit specifically monitors After Hours Work permits."
+      },
+      {
+        "id": 6,
+        "valid_pair": true,
+        "reason": "Consumer Complaint covers unlicensed or improper street fair vending."
+      },
+      {
+        "id": 7,
+        "valid_pair": true,
+        "reason": "BEST/Site Safety handles major construction and demolition safety issues."
+      },
+      {
+        "id": 8,
+        "valid_pair": true,
+        "reason": "Animal in a Park covers reports regarding wildlife management within park grounds."
+      },
+      {
+        "id": 9,
+        "valid_pair": true,
+        "reason": "Consumer Complaint encompasses fraud or delivery issues with online or mail order shopping."
+      },
+      {
+        "id": 10,
+        "valid_pair": true,
+        "reason": "Illegal Animal Kept as Pet includes the unauthorized keeping of farm animals in urban areas."
+      },
+      {
+        "id": 11,
+        "valid_pair": true,
+        "reason": "Traffic Signal Condition covers structural and electrical components of traffic signals, including conduits."
+      }
+    ]
+  }
+}

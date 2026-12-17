@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:33+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "761e4e01bfc711cfd02988ea998b6a4ca5df50f1196ba7ee284ebdb78cb37916",
+  "latency_ms": 1706.43,
+  "input_tokens": 77,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Summer camps fall under the broad regulatory and complaint purview of day care and childcare services in municipal reporting systems.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sGQY+8Qt6b0fuaNEMr2QXHa4uYP/zBWYTfByIXA6ZO0TyBeFRRMU5DhOmexM8XaaWN/X08ydUkuZ3LRpaaqXk9tSXWEXwkj81tVII3cg95NOGq43UIUaD7COX6Mf5oRvY5h73TUa703rH6MghZSTq2nUOEDn9sNUyy0QuvfMM0PmRSh14AGH535AlCu14rrDO1VxP+LOXyDnG9YQ4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 116,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "JZAea7WRMYaz694P2-6wgQk"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Summer camps fall under the broad regulatory and complaint purview of day care and childcare services in municipal reporting systems."
+  }
+}

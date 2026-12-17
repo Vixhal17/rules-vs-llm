@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-12-13T16:52:00+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a7732b0e101b241811458f2bafde81f39bbab674c7ccf9540571306e6ea12242",
+  "latency_ms": 1873.48,
+  "input_tokens": 415,
+  "output_tokens": 214,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": 65,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": 600000,\n  \"hra_received\": 240000,\n  \"rent_paid\": 300000,\n  \"city\": \"Delhi\",\n  \"section_80c\": 200000,\n  \"section_80ccd_1b\": 50000,\n  \"section_80d_self\": 30000,\n  \"section_80d_parents\": 60000,\n  \"home_loan_interest\": 250000,\n  \"ambiguities\": [],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tVHTV1kHNlIH9OEBN4Q7lMwlbCQtgkd3oSFgEee758rFPJtgbiirSqmh+BHL3M8Xae2SHxf6gTTCFM+0lEiiPhES0iwd8XIKjgSKOZogATVZ3k0jznet65qx/Cc54ZDL/rq4DQ4CoUmSVm0RIQFI+jXkKFr5rihhMP22zHkFGII2g+/G2C1XKhOt39f6FNzTo9X8XldW3NcfgwWzI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 415,
+      "candidatesTokenCount": 214,
+      "totalTokenCount": 629,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 415
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "138ea-T0IqD70PoPm_uymQ4"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": 65,
+    "gross_salary": 1500000,
+    "basic_plus_da": 600000,
+    "hra_received": 240000,
+    "rent_paid": 300000,
+    "city": "Delhi",
+    "section_80c": 200000,
+    "section_80ccd_1b": 50000,
+    "section_80d_self": 30000,
+    "section_80d_parents": 60000,
+    "home_loan_interest": 250000,
+    "ambiguities": [],
+    "contradictions": []
+  }
+}

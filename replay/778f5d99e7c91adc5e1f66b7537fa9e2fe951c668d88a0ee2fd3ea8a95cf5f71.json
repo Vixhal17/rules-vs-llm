@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:14+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "778f5d99e7c91adc5e1f66b7537fa9e2fe951c668d88a0ee2fd3ea8a95cf5f71",
+  "latency_ms": 1880.55,
+  "input_tokens": 83,
+  "output_tokens": 40,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Waste Set Out Too Early or Too Late is a descriptor associated with sanitation complaints, not physical Street Condition complaints.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vTgGWADqLfLmzbe4Hk9e2dNzWTIil52AEjVQNINaDwy3JgMP+Av4dPT0sPGOK4nPaNYUECaEwQOx/jqlHqcywFMo7TaMUl5SGVrta8LdSjP6dge83hSWsIPxvIWCQc1cPqxE4wxCMqx4wmFRMk7iJbf0xbx1gaUVPxkNpYvcy3jdmPw/eW8ku+BPzKUMAFZ1UydICklZPVqkqbhQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "4pIea7DXDuzD694PzNW30AY"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Waste Set Out Too Early or Too Late is a descriptor associated with sanitation complaints, not physical Street Condition complaints."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:04+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "19dace7a5c030b56b38c5774c14f83bc5afb7615bb527123d1f99487a6d91814",
+  "latency_ms": 1894.36,
+  "input_tokens": 79,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Dumpster complaints typically pertain to overflowing or mismanaged waste receptacles rather than specific wildlife sightings like opossums.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vZkxaWjNAfqG+cRBqjpsPSxSr7e4ervlA9Y1KEACx5hkY1Ia+cBI4B++5luVJRpu+/jKWmh1zm6ZpIQkOI0z6lgFSBJIViC/2BdlVW8sCDFpOxlYRIzwvmSSZaicWw5b6KFOkRJ9iGcxSMzf8PKWJGPFJolv4rS+suaQqjryaCGXhGYoGIdA1q9gNEd03vpU2u/f6G3VOJPxREYQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "JJIea9KLAqD70PoPm_uymQ4"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Dumpster complaints typically pertain to overflowing or mismanaged waste receptacles rather than specific wildlife sightings like opossums."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:46+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d4f2affb10607bfd07cccdf95bd97650a500f8da3c168e631d092375025c3260",
+  "latency_ms": 1935.18,
+  "input_tokens": 82,
+  "output_tokens": 44,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A gutter or leader on the exterior of a structure is categorized under outside building maintenance issues in NYC 311 service requests.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s4S7eg4MkIkj4NjP7jZFlMLKpGxSeMLb3OYMs45bdaFxIICl8e1QxXWRIVQumkrWs38nxUOpPVdOBKDqSV3epvALYEA+d+QAzvGtMa18aj5h9Da9q/u9FtJgmcJwN9S+167XQdEjuMJpAbr5W4uoCUOsghs/a+EgnPB8rHAbKtlCLVQIq8YKFBjXnYx6sIA/vn5EMHnorGox9BhWQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "bpAea9rFMu7SmNMPqbGP-Ag"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A gutter or leader on the exterior of a structure is categorized under outside building maintenance issues in NYC 311 service requests."
+  }
+}

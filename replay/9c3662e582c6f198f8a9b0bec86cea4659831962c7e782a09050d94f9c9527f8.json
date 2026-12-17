@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T17:03:46+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "9c3662e582c6f198f8a9b0bec86cea4659831962c7e782a09050d94f9c9527f8",
+  "latency_ms": 2271.34,
+  "input_tokens": 480,
+  "output_tokens": 221,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": 600000,\n  \"hra_received\": 240000,\n  \"rent_paid\": 300000,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"annual\",\n  \"ambiguities\": [\n    \"City is missing for HRA exemption calculation.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sj+SIbKWn/kfH9HZhngj6u4uoqllRR1yIBS4Lvo6LlJWHov8KuXaLgMzwqdr6w9BToOKEuItTsD9PIEI9QVwljpsS2kTNGrRyERBXfej0/Axm4qPS1fQHXyTiWoGbmkDr4glX+EpECsiGlMrGeW7DzNssSu88Ilop33okpyorkeyWH9bQYzgJM3EhGwrUhzTqmuMzhck+JeuvSbqk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 480,
+      "candidatesTokenCount": 221,
+      "totalTokenCount": 701,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 480
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "mYIea7-3MvOfjuMPpPzU0Ak"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1500000,
+    "basic_plus_da": 600000,
+    "hra_received": 240000,
+    "rent_paid": 300000,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "annual",
+    "ambiguities": [
+      "City is missing for HRA exemption calculation."
+    ],
+    "contradictions": []
+  }
+}

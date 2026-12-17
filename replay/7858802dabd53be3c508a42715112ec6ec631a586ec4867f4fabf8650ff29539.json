@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:50+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7858802dabd53be3c508a42715112ec6ec631a586ec4867f4fabf8650ff29539",
+  "latency_ms": 1666.64,
+  "input_tokens": 79,
+  "output_tokens": 38,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Veh Signal Head' pertains to traffic infrastructure, which is unrelated to residential noise complaints.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3u2Q+dzP17ccHI9QIJDx9CfURar4qRZjYa28rzqv7WvcpGY+Rzbd8hDmSiVCPYOHGD2Ydg9rPqDwx4NCODujDJQCR1k0uZVsGJuFgBGJFnulfHWsjbE+01XFdqtPLrjn0oKjG0l654nN/gJA7/fDUsWpM8vAWVNite7CaCdZBD2wEgCm7J5tIBfyJSts8w92UcC6VFwxuH6tw1veg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "npEea6WWCbyez7sP6NSCmAk"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Veh Signal Head' pertains to traffic infrastructure, which is unrelated to residential noise complaints."
+  }
+}

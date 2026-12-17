@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-13T17:56:34+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8f5ec9b3945ae9d6316219baf9df8858a51a5e56035c10a59585559797295161",
+  "latency_ms": 2183.8,
+  "input_tokens": 15688,
+  "output_tokens": 69,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"null_spike_one_agency\"\n  ],\n  \"flagged_row_ids\": [],\n  \"reasons\": [\n    \"Agency EDC exhibits an unusually high null percentage for its resolution description at 66.7 percent.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vV30o+03Tp+BkW6Xu9Awx/L+ni6Orz61P38nat74tGWxDZ1+8rCici9lzq7XbNdHP2cHt78WlnzHzpTHLfSjd04HxzW/JwpOJNKdpv0C6aiUHEo0a7YILYlW0sBtJ6j8N9/sx2TkjRgFZYi/BgUei6bo6LNvHVL9Nwe1pUHQfWb8OZRKjj0pdgWUb5UYl7ox9oJQgQNALjmuG9570="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15688,
+      "candidatesTokenCount": 69,
+      "totalTokenCount": 15757,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15688
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "-Y4ea_6AMf-jqfkP3dW38AY"
+  },
+  "parsed": {
+    "problems_found": [
+      "null_spike_one_agency"
+    ],
+    "flagged_row_ids": [],
+    "reasons": [
+      "Agency EDC exhibits an unusually high null percentage for its resolution description at 66.7 percent."
+    ]
+  }
+}

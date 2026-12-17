@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:02:39+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5a4bea6cfb27e65a1c77d3fe202f05ef34e3cfec7d8e260aadc0ee1e021efed7",
+  "latency_ms": 1917.65,
+  "input_tokens": 82,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Fire hydrant emergencies are a major component of NYC water system operations and are routinely reported under this complaint type.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vSlauasFTbPa49ShUarrFZrXBhntRgqzY4W7MbFyyMLbw3MNKWY84cWdyDA3IMo1xb5+YtiJTp+s9woB94IoUKU1JFWqxLOP31bxq5G+LHRDA7/eT/Eho4o44jGRzHntr2DhDtUPL/33oEuI1DIU0c2NC/C5A+PTaFXGDz5XqYk8gFdYurbg+QjbtcgO3i55GMIYeTvPxOHoT4EHA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Z5Aea8neIrjtz7sP8Nia-Qc"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Fire hydrant emergencies are a major component of NYC water system operations and are routinely reported under this complaint type."
+  }
+}

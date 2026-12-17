@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "65976bbbb9d4b3744de8e7e0278209c74eb770dec2114e6ac7c2e0b921d656b7",
+  "latency_ms": 1186.29,
+  "input_tokens": 78,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Hitting power lines is related to utility wires or overhead tree branches rather than the physical road surface of a street condition.\"\n}",
+              "thoughtSignature": "EqIBCp8BAVjVB3uNeojsj3lBtQs0InFtQVMd1TNwerKIthDhHq7CYHzCxvTvCFWhYC2J5FGv2bHcpeIUyK3lT1zsUtkgDOK2fYGdjOB/VpDIkjmnfdcdD4RdbPEn5OXlGSisn9jqYckJtdAVftg3R+Y+xEiWgIgLQ87tY4L8G3c+vQTUODlBrR8CMinosIrS/Q1yxinwM3WcCu6xHSUAOrj+Ea+V"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "K5Iea9ixPOe-4t4P1a2VyA8"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Hitting power lines is related to utility wires or overhead tree branches rather than the physical road surface of a street condition."
+  }
+}

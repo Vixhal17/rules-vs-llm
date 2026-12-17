@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:40+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "b87d501385460b0716fd70da1fd611860f2fc84c2a58258b575b0e051baf5d64",
+  "latency_ms": 1891.93,
+  "input_tokens": 76,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Trash is not a valid descriptor for Illegal Parking service requests in NYC 311.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uCe08KeiDxncxJlfyNHPQGwRlRnSmkb+k3eaLqt7kYiqfaDXtEyMuWVq5MYFP008qZzXt5rlOPIFW/EdWYliWXisg2bJhCkSLophnHOywruJ9wVnJElsrCOPKiaKB8sS37k74tfZFFh/EXrq94XG929xkSfXkYHlYVKwGS2pHjn1wHwdA1eLUwNmexaf6bt3N/qnEWn2XZ7XFYCXM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 76,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 112,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 76
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "g5Iea4PDOYmz694PhO28mQE"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Trash is not a valid descriptor for Illegal Parking service requests in NYC 311."
+  }
+}

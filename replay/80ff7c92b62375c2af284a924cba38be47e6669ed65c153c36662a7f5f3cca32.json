@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-17T11:08:06+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "80ff7c92b62375c2af284a924cba38be47e6669ed65c153c36662a7f5f3cca32",
+  "latency_ms": 3331.16,
+  "input_tokens": 581,
+  "output_tokens": 879,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"Trees and Sidewalks Program is related to parks or transportation, not a typical non-emergency police matter.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Plumbing complaints pertain to pipes and water, not a drug store or pharmacy.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Illegal dumping can occur near commercial premises such as a non-food store.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"Noise - Residential applies to homes, while In Public is typically a street or park issue.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"Pothole is a street infrastructure issue, completely unrelated to residential noise.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"Smoking violation is a specific complaint type, not a descriptor for general noise.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Refrigerator is an appliance issue, not a general dirty condition.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"No Access is generally related to heating or inspections, not illegal parking.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"Out of Order is an elevator or appliance term, unrelated to residential noise.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"Cave-in is a street or earthwork issue, not an electrical problem.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Street Light Lamp Missing is a street lighting issue, not a door or window complaint.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": false,\n      \"reason\": \"Bulky trash is a sanitation/trash issue, not a typical unsanitary condition indoor descriptor.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"Lead paint is an indoor environmental hazard, unrelated to barking dog noise.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": false,\n      \"reason\": \"LED Lense is street lighting related, not an appliance.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Ventilation system is a building plumbing/HVAC issue, not a vehicle parking violation.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": false,\n      \"reason\": \"Graffiti or Vandalism is property damage, not a residential noise descriptor.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"Bicycle chained to tree is a street obstruction issue, not a street/sidewalk noise descriptor.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Dirt or gravel is a street or highway condition, not a noise descriptor.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": false,\n      \"reason\": \"Hydrant running full is a water supply issue, not a street noise descriptor.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uHc5XwVlnC1AM1ifPkRM3qm0AeCMSxg8JLBy5O1C8hPBU7gO/K1aCeCc5xWdWi/OmraCzXMCFI5lw+GP5e+BC9rD6wBhNv9sPXuQU1eFYdHtpSWDCwH5aaiJS5bYzA0eo9YEnNJRZCxjO9h7gbCiYykwnHtJieGeLPfv0uxCOwAApye0mirRNcKw2dodtqO/okuqDjG2CRj9/X/GE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 581,
+      "candidatesTokenCount": 879,
+      "totalTokenCount": 1460,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 581
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "PHUja8qXHIbB4t4PkNHCmA4"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "Trees and Sidewalks Program is related to parks or transportation, not a typical non-emergency police matter."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Plumbing complaints pertain to pipes and water, not a drug store or pharmacy."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Illegal dumping can occur near commercial premises such as a non-food store."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "Noise - Residential applies to homes, while In Public is typically a street or park issue."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "Pothole is a street infrastructure issue, completely unrelated to residential noise."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "Smoking violation is a specific complaint type, not a descriptor for general noise."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Refrigerator is an appliance issue, not a general dirty condition."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "No Access is generally related to heating or inspections, not illegal parking."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Out of Order is an elevator or appliance term, unrelated to residential noise."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "Cave-in is a street or earthwork issue, not an electrical problem."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Street Light Lamp Missing is a street lighting issue, not a door or window complaint."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "Bulky trash is a sanitation/trash issue, not a typical unsanitary condition indoor descriptor."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "Lead paint is an indoor environmental hazard, unrelated to barking dog noise."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "LED Lense is street lighting related, not an appliance."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Ventilation system is a building plumbing/HVAC issue, not a vehicle parking violation."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "Graffiti or Vandalism is property damage, not a residential noise descriptor."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Bicycle chained to tree is a street obstruction issue, not a street/sidewalk noise descriptor."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Dirt or gravel is a street or highway condition, not a noise descriptor."
+      },
+      {
+        "id": 18,
+        "valid_pair": false,
+        "reason": "Hydrant running full is a water supply issue, not a street noise descriptor."
+      }
+    ]
+  }
+}

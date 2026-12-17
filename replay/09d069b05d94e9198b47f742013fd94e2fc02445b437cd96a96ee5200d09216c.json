@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "09d069b05d94e9198b47f742013fd94e2fc02445b437cd96a96ee5200d09216c",
+  "latency_ms": 1620.62,
+  "input_tokens": 77,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Consumer Complaint is a valid complaint type for reporting issues related to Tobacco Sales, such as illegal sales or pricing violations.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uLRmYiUNJpWHJFZkQy+6FQoBLGeSNpRKc2FjdM23wLCTcmczLTvtyAWNow5bzqT680VCo0b/HN3GPNJVvRQm3ozkbbhAeONvXs8PzzW1mvl6UvCkqJy35ob24ZV8Li4JDIg1lLKxU4uJ9aOMoT9MjlPbIRyDljbmLgosBW5qbNK08c56ZD4qtUvu6yf12ZJvD/Dm4uqROsD/x/L4w="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 118,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "HJAea4KuKMzQg8UPzJfL0Ac"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Consumer Complaint is a valid complaint type for reporting issues related to Tobacco Sales, such as illegal sales or pricing violations."
+  }
+}

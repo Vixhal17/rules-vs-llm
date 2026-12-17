@@ -15,7 +15,7 @@ load_dotenv()
 MODEL_NAME = "gemini-3.5-flash-lite"
 
 _BASE_DIR = Path(__file__).resolve().parent
-_CACHE_DIR = _BASE_DIR / "cache"
+_CACHE_DIR = _BASE_DIR.parent.parent / "replay"
 _LOG_FILE = _BASE_DIR / "logs" / "calls.jsonl"
 _API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
@@ -40,6 +40,18 @@ def call_gemini(
     if cache_path.exists():
         cached = json.loads(cache_path.read_text(encoding="utf-8"))
         return cached["parsed"]
+
+    if os.getenv("REPLAY_ONLY", "").strip().lower() in ("1", "true", "yes"):
+        raise RuntimeError(
+            f"Replay cache miss for {cache_key[:12]} ({model}, run={run_number}). "
+            "Run with --live and GEMINI_API_KEY set to fetch new responses."
+        )
+
+    live_log = os.getenv("LIVE_CALLS_LOG", "").strip()
+    if live_log:
+        Path(live_log).parent.mkdir(parents=True, exist_ok=True)
+        with Path(live_log).open("a", encoding="utf-8") as lf:
+            lf.write(f"{cache_key}\n")
 
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key or api_key == "your_gemini_api_key_here":

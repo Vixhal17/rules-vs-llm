@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:25+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f5e6d565ba81ed13067219dfc9a095ea1e65c9b3af08bc08e9c23547495282ea",
+  "latency_ms": 1370.85,
+  "input_tokens": 79,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A bracket arm is a structural component of a street light fixture, making this a plausible complaint descriptor for street light conditions.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vuXf2DwDzbfW/DbocJvm7tFhZS3EXQ2zGCye2NGjPmUdFTeWy4ahPQkNZchKbJrgld2oYwMLNmjrCzFVmynJC0PS+JIcPlCm9ZK44r8z0+m2L0REJi2MO/WGBNtVAnobOfXKPcRQ169bkZIY85f5PdNRKwir0B46M8be/OfQGDs/gycLbozfZWkRYz+Atknkv+5Qu7fzko5JK7Pa4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "lZAea97gIuj7694P7v6SsQ8"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A bracket arm is a structural component of a street light fixture, making this a plausible complaint descriptor for street light conditions."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:55+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "321e787043e547c6801b3dd5dec4045f0e4d288e76b10d1f7f8f6e62b5177030",
+  "latency_ms": 2185.65,
+  "input_tokens": 308,
+  "output_tokens": 186,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": -5,\n  \"parents_age\": null,\n  \"gross_salary\": 1000000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Age is provided as a negative value (-5), which is invalid.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tPcbIkfrjonW7EfWlKZVlij2UZXSvn9x4HjJI5SCgJ6RAnv0q/bbwblVQYjSJ65eBPwiw5JdYnn5gNbJ2A2kTYbfKC25hC7qDm12vIkyi6YCQ4cqZfujSX2L97iQUKrJ/gn8ftPiidcBAUhsWTO2Oc1KlU9oTyfnzrdiXsmlmATneEChUJBOpoAKFf38yDQBMG3cloP7P1msHXEck="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 308,
+      "candidatesTokenCount": 186,
+      "totalTokenCount": 494,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 308
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "SoAea5aTFYbf4-EPm5GtoQE"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": -5,
+    "parents_age": null,
+    "gross_salary": 1000000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [],
+    "contradictions": [
+      "Age is provided as a negative value (-5), which is invalid."
+    ]
+  }
+}

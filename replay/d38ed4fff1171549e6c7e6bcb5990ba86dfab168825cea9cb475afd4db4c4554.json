@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:38+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d38ed4fff1171549e6c7e6bcb5990ba86dfab168825cea9cb475afd4db4c4554",
+  "latency_ms": 1732.39,
+  "input_tokens": 83,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'LOW WATER PRESSURE - WLWP' is associated with plumbing or water supply complaints, not heating system issues.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sN02wxLtL/8DsfCjCAdGDoBtfq0JUANN4J6nfQpPHr9kV1gBwKY/8S5ZXImjumVHV9fKfLbiLMoYd1j/XQDSCZSBO2AK60iC08hfSSdv1XdEaEDEZd/VpMbnoXSa6gLpMXpQ8OKibmWn2kKqTelw2X8gz1MBEVBoTKbpY1xKYhlw9f3w5FeqwMnEpQWK87eAP9nPMEIJ2ngApu3g=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 83,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 83
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "gpIea731BbavmNMPkISO4Aw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'LOW WATER PRESSURE - WLWP' is associated with plumbing or water supply complaints, not heating system issues."
+  }
+}

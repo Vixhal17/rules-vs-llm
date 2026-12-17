@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:50+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "220c9d1d184595528d2f593ca1ac766c9f39d7d1044af1b65270f42a37331bc0",
+  "latency_ms": 1837.05,
+  "input_tokens": 80,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Unlicensed vendors fall under street conditions or consumer affairs rather than unsanitary conditions, which typically apply to pests, mold, or plumbing issues.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3staaBGz18sUN4nCIH5LfUXYFzHcwt3l2xN+PQvwaHpKUiXwdAoLydlcvE2qsVTz6WoGeQC/8aUjQw1xK6RF+T4QdmWrQlC8Pdcp50c92d6vLlL0Pi07Hrl11WLUgfRB54uqG4m9y6Ww4i78YSIID1vvPT1seVpF8vP7JMX2F5LNzE3PUEb3hkdm0Mn6buUYzFMwMmnhT8Xyfuj7Bg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "BZMea9KaO9qrz7sP5pCdwAQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Unlicensed vendors fall under street conditions or consumer affairs rather than unsanitary conditions, which typically apply to pests, mold, or plumbing issues."
+  }
+}

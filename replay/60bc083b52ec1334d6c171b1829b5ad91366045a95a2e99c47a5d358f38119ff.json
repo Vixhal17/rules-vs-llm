@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:14+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "60bc083b52ec1334d6c171b1829b5ad91366045a95a2e99c47a5d358f38119ff",
+  "latency_ms": 2223.13,
+  "input_tokens": 82,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid pair because non-passengers, such as pedestrians or other drivers, frequently report issues regarding For-Hire Vehicle drivers.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tOB2C3lEVzjrTAokpYV5FY2wCZ+v6Fz+RVMNeFcXIiqJcJarb3uKiDevoxXdtnctnwN60+b+FtDE6rXE33/BBM895pf+SngHgNWyO1lBrpyW6Ut9pozW3lfuT3gNPuQfm9ZgnHaFk8VT1bXQitWSDIOfq8M26VoTfVZpYuuyyRdyPe+mOrqVQ0Eij8PZaMRMKom+5chi7c6erBiOc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "iZAea8itO-3g694Pp-WZsAo"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid pair because non-passengers, such as pedestrians or other drivers, frequently report issues regarding For-Hire Vehicle drivers."
+  }
+}

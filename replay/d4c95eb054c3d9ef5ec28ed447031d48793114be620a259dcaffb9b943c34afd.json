@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:55:05+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d4c95eb054c3d9ef5ec28ed447031d48793114be620a259dcaffb9b943c34afd",
+  "latency_ms": 2722.51,
+  "input_tokens": 15654,
+  "output_tokens": 81,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"status_resolution_contradiction\"\n  ],\n  \"flagged_row_ids\": [\n    \"1007\"\n  ],\n  \"reasons\": [\n    \"Row 1007 has an Open status while simultaneously having a closed-related resolution description and date.\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3urKnzFxf7hUeIvRIuvdFFV1xg7heM7I/HeZV3/c4x5kduOUR1wiclK8am5SZz14/6JUypnXs0T+WSu7l7zDPzsKb2rPTIEYb7JMQNFuC1rUgfY0Np1QHQwwnNS4L8SXvpLt06zYlTQH9jgGfIQjoO9LUeDtUVhaGhz9UbNtHfA423PJ2JKbztjDGGJNoG9TlOQA+RiQS/RbwR6ow=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15654,
+      "candidatesTokenCount": 81,
+      "totalTokenCount": 15735,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15654
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "oY4ea7X-B7jtz7sP8Nia-Qc"
+  },
+  "parsed": {
+    "problems_found": [
+      "status_resolution_contradiction"
+    ],
+    "flagged_row_ids": [
+      "1007"
+    ],
+    "reasons": [
+      "Row 1007 has an Open status while simultaneously having a closed-related resolution description and date."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:16+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "19aed2199a0169f854a550a6f90a67efeb75665c06d807becf3b43a84b8161af",
+  "latency_ms": 1567.51,
+  "input_tokens": 79,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid pair because mold complaints in commercial or public locations are tracked under this specific descriptor in the NYC 311 system.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3smv2tkwSNRhf/Nhzi43fEjAf9LDqiVtCN78/Vsafthia57kKG9zNQfNYLtOVJofckpAWck5SodLl6OrYuHaBqZYlP15AFne2qw0EkTkMpn1v0USVngr8ILJORvVcGnvmktiLRyqI5F6Om+SqG8DYgkeFVNQL1bFcVax48+rgfkEq8zkEA3WVpGti75QxTcEeS9u94LicUuYi8K0Xs="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "i5Aea57UOpOx694P_KmGiQU"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid pair because mold complaints in commercial or public locations are tracked under this specific descriptor in the NYC 311 system."
+  }
+}

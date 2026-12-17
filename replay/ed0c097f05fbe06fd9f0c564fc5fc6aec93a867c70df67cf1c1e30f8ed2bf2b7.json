@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-12-13T16:40:18+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 105,
+  "cache_key": "ed0c097f05fbe06fd9f0c564fc5fc6aec93a867c70df67cf1c1e30f8ed2bf2b7",
+  "latency_ms": 3749.85,
+  "input_tokens": 5580,
+  "output_tokens": 638,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 0,\n  \"old_tax\": 0,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 775000,\n      \"clause\": \"TAXPAYER INPUTS\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Income\",\n      \"amount\": 700000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 25000,\n      \"clause\": \"New regime tax rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 25000,\n      \"clause\": \"New regime Section 87A Note (a)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax payable after rebate\",\n      \"amount\": 0,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 775000,\n      \"clause\": \"TAXPAYER INPUTS\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Income\",\n      \"amount\": 725000,\n      \"clause\": \"Computation\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Net Income\",\n      \"amount\": 58750,\n      \"clause\": \"Old regime Individuals Tax slab\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 0,\n      \"clause\": \"Section 87A Note (Income exceeds 5,00,000)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax payable\",\n      \"amount\": 58750,\n      \"clause\": \"Computation\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3s2/OQk2QDilSdxtw2xs01zpHIo12/Bi62u5ljZZpP9upWtmwbxLGMNL2I6RvGqod8y66uknY9bRuDgvqglzIT12ge6jXUIAAm1e9TBLwpUD6LTTvwDajGnEMetFhokFvx8HNfHDo+C9dJJ+bwHqxX8G8GQR3jdBU1urqafKFti0DsvQA0CqO2rocOW+BaeFaS7zEM2rscMFmr6Wg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5580,
+      "candidatesTokenCount": 638,
+      "totalTokenCount": 6218,
+      "cachedContentTokenCount": 2011,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5580
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2011
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "GH0ea9_qPLXn694Put7zoAw"
+  },
+  "parsed": {
+    "new_tax": 0,
+    "old_tax": 0,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 775000,
+        "clause": "TAXPAYER INPUTS"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Income",
+        "amount": 700000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Net Income",
+        "amount": 25000,
+        "clause": "New regime tax rates"
+      },
+      {
+        "regime": "new",
+        "step": "Rebate under section 87A",
+        "amount": 25000,
+        "clause": "New regime Section 87A Note (a)"
+      },
+      {
+        "regime": "new",
+        "step": "Tax payable after rebate",
+        "amount": 0,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 775000,
+        "clause": "TAXPAYER INPUTS"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Income",
+        "amount": 725000,
+        "clause": "Computation"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Net Income",
+        "amount": 58750,
+        "clause": "Old regime Individuals Tax slab"
+      },
+      {
+        "regime": "old",
+        "step": "Rebate under section 87A",
+        "amount": 0,
+        "clause": "Section 87A Note (Income exceeds 5,00,000)"
+      },
+      {
+        "regime": "old",
+        "step": "Tax payable",
+        "amount": 58750,
+        "clause": "Computation"
+      }
+    ]
+  }
+}

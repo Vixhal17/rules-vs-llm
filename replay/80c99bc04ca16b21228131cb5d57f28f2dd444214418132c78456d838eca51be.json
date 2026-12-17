@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T17:02:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "80c99bc04ca16b21228131cb5d57f28f2dd444214418132c78456d838eca51be",
+  "latency_ms": 1916.76,
+  "input_tokens": 488,
+  "output_tokens": 207,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 34,\n  \"parents_age\": null,\n  \"gross_salary\": 1800000,\n  \"basic_plus_da\": 800000,\n  \"hra_received\": 300000,\n  \"rent_paid\": 360000,\n  \"city\": \"Mumbai\",\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"annual\",\n  \"ambiguities\": [],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3unGFVmXbMgNn2v7laP5ZH3NZ6qHUvK1Rh7tR73yX1U/dDxKhAfCv05cpdENpShD/JeePukoEhlF+G+ypqXe17sdQ2yA84yCa6j54QDQTKynvAvp50hQfIW42GrC2DrpKz9zGNAITvWQxpLiTqepOMGUUVLgds6KRRCi8XRGxbEvB30WqwE5SR+EIcPzxG3NKHcU68byWnyr/t8dg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 488,
+      "candidatesTokenCount": 207,
+      "totalTokenCount": 695,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 488
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "PIIea9PqDLq14t4PoqXa-AI"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 34,
+    "parents_age": null,
+    "gross_salary": 1800000,
+    "basic_plus_da": 800000,
+    "hra_received": 300000,
+    "rent_paid": 360000,
+    "city": "Mumbai",
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "annual",
+    "ambiguities": [],
+    "contradictions": []
+  }
+}

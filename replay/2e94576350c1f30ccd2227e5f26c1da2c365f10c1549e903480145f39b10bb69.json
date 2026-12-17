@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:00+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2e94576350c1f30ccd2227e5f26c1da2c365f10c1549e903480145f39b10bb69",
+  "latency_ms": 1498.28,
+  "input_tokens": 96,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The descriptor accurately describes illegal, unlicensed, or unsafe conditions related to cranes and suspension scaffolds covered under the Cranes and Derricks complaint type.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uJRah9KBZXR4l1GyjS684Rspo0Mh5WC6UwbUpWXEUj9d11+dGI0u8GfIvROyTc96gj7QUFmT+scsZzIwCx2XPO3GsbWZtG9R4H7cTXGlGfxA+YRoEBUP+u5//t+8QltFN0i35zf2pThf2IZQ8NmPy1xLzgjF+RpKxqjYoGSfDrfeyQHFOwwMN8DWaf1qEkOCNkNvzoEBi8n2LBHQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 96,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 142,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 96
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "BJAea5zWCuSj694P_t7gCQ"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The descriptor accurately describes illegal, unlicensed, or unsafe conditions related to cranes and suspension scaffolds covered under the Cranes and Derricks complaint type."
+  }
+}

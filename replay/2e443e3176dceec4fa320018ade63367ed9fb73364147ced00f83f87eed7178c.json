@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:40+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2e443e3176dceec4fa320018ade63367ed9fb73364147ced00f83f87eed7178c",
+  "latency_ms": 2036.23,
+  "input_tokens": 78,
+  "output_tokens": 46,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Dead branches in a tree pertain to forestry issues, whereas a Lead complaint type is strictly related to lead paint or lead poisoning hazards in buildings.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tQwHb70939w+BrGVt71yk55+0PcuC4+WG401Y9T7eWso16WuwJDTAi+hd8Ave//YIrXJM2gB5mJSdkDe2HujFMW+gmyBP2z7yM7g85iZkFfX3EY1UrHZk1DSQMTk9eBLmsv/iAJGdQOcicEFm/Pz8vPWsSnk0Yem/bH5UhEfVQ3u/6DvH/n00ZiYTmyUf1ub6QlH3rc7Hn/PxPKg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "lJEea6C9AeH5v_gPk7qEoQU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Dead branches in a tree pertain to forestry issues, whereas a Lead complaint type is strictly related to lead paint or lead poisoning hazards in buildings."
+  }
+}

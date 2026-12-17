@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:50+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ae5622422f54f202c897827e6592995da710150e282b32266fb72528eac0ffe8",
+  "latency_ms": 1930.34,
+  "input_tokens": 314,
+  "output_tokens": 186,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": null,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"Salary is given as a range (12 to 15 lakh) instead of an exact value.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uDCqB9fREqW25HikLiuv5oFRkA6fl3N9NBukO49Em3SnvDF85zcKWmmdj3eGl5r78Eq/7q22s6DhsaTlc0JVCrLms49SuHczPgEKRIHGXQaYfnPlgOP9XQ0FIsRNBUrwT9JnWJZSGJ/ryKL2b+lSlizFvyrnlMNA8FIJ4q9Wt6zHST0YPCCSIBCue7BNeS9DIAh49WilEqC/AKyQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 314,
+      "candidatesTokenCount": 186,
+      "totalTokenCount": 500,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 314
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "RoAea9ekD_q2g8UP6bnKmQE"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": null,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "Salary is given as a range (12 to 15 lakh) instead of an exact value."
+    ],
+    "contradictions": []
+  }
+}

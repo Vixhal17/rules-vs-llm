@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:05+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ea90ab42e224bd90f20be977a6f24b8deba15ea49fdd6ba69214d1cef912b327",
+  "latency_ms": 1992.99,
+  "input_tokens": 85,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor regarding vehicular air smoke belongs to air quality complaints rather than damaged tree service requests.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tscNVdjoFPLFe+qfUCqp8KNNbeexG6lHUZxK7O25ISt981/wBt4/72h/Djq6bXvLko3lgjWCyCTujHWl+3PQDHeCvgUr66GPnEZ10to3KeITgeQxMsyPJA8zi9QTnv00hiInwnPU4X/o9f6NFAi0Cm9P8uVOElCprFDMtLeP1ETp5gc24rKiLZpW89p+85B1o0xzxXn+XTqQslCdw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 85,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 85
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "rZEea9e1Mcjzz7sPpuGI6Qo"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor regarding vehicular air smoke belongs to air quality complaints rather than damaged tree service requests."
+  }
+}

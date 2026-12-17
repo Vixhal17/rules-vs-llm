@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:41+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "61ae1734a92b5cc0d9f5f72671c92db263bcbe57c3869c71c96f3266ccd6b7f5",
+  "latency_ms": 1659.24,
+  "input_tokens": 77,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The Obstruction complaint type generally relates to physical blockages like scaffolding or vehicles, whereas lighting issues are typically categorized separately under street lighting or electrical complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vxSFV+TWfq4SPQKC4qP65vSAwSHpsUGLaJXCoi+ba29D7ZQ1mLMjHShPeYzPvepiESsA2lK3Opco5P5lGr+QhQpz6GHu9x7wBhnElYcqYuNe+f28b/mbHMgYHNKqgpaEp/eIqUgi0+qdRjWLh0CC/O0ldz6X6Dv92OsiiZ3GanY2KKI2aOcD7/d0FwMp8AX5Hg9GV2Xsj++NKAV/s="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 125,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "lZEea-iwLfimz7sPnuOBiAk"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The Obstruction complaint type generally relates to physical blockages like scaffolding or vehicles, whereas lighting issues are typically categorized separately under street lighting or electrical complaints."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:04:08+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "be4ecfc6935b3a0e77a62857c8e42e3acc1a6c1e6e6b7137e4adbcceaf287d50",
+  "latency_ms": 2006.76,
+  "input_tokens": 78,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Rough pavement is a plausible condition reported on bridges managed by the NYC Department of Transportation.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uq6bmjMAaZ/wi24P3Lhu/xQ6DsL5VDKD0JRZPR5CtS8cVDgvQ4zpJwXHKPpu2ym4ktZKKqXKb/im0MCDocVgGmCe3YAIFS9U5XN+Hahq5pc/C4FX2cIdyf9vD1eofDISYKdEoFOXiiXx6XCoEYr8ZTlE0of0vKD+nip6p5RgC8lRc0deh11uWB6I3welA2B/KHq0ohBdbtK2Jmh9k="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 113,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "wJAea7qrLu6m0r4PobHvkAE"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Rough pavement is a plausible condition reported on bridges managed by the NYC Department of Transportation."
+  }
+}

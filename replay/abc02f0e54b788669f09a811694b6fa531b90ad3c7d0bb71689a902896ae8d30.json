@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "abc02f0e54b788669f09a811694b6fa531b90ad3c7d0bb71689a902896ae8d30",
+  "latency_ms": 1658.2,
+  "input_tokens": 80,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Driver Report - Non Passenger' is typically associated with taxi or livery complaints, whereas 'Rodent' pertains to pest control issues.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uaeIw6a6IVICeGsm0y4CXapakdvIWwo1ePSDrd9miiEv6PcWJktdlEj/N7cVDzmR5/+NcOXr9W7XgJBJvEFUTia4hkUnt0nUQYBSjZjh5bgkCh20GvjC/4JJc08pQmnZuVV5bcGMgLuBdxKH0gIPFOVrqqTzLDtzPLMS5HFqy/5hfcJXr/QHPdtjt0gB+22lD9oWgfBX8678tVww=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "_JEea8HxBvOj694Pq6DnwQw"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Driver Report - Non Passenger' is typically associated with taxi or livery complaints, whereas 'Rodent' pertains to pest control issues."
+  }
+}

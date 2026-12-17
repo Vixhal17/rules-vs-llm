@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-17T11:08:13+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "628aeaf83ca0dbcc501bb59331d5117a36934b31f8e5e8316f5358fbc5e0da74",
+  "latency_ms": 3618.01,
+  "input_tokens": 576,
+  "output_tokens": 837,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Car or truck horn issues can be handled as a non-emergency police matter.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Bag or wallet is unrelated to illegal parking.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": false,\n      \"reason\": \"Street light out is an electrical/street light issue, not a dirty condition.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"Damp spot is unrelated to outdoor dining complaints.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"A fallen tree pertains to park or forestry issues, not an unsanitary indoor/building condition.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"Drug stores or pharmacies are commercial establishments, not residential noise sources.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Graffiti is a vandalism issue, not illegal parking.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"Street Cleaning ASP is related to alternate side parking regulations and illegal parking enforcement.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"Replacement basket relates to sanitation bins, not a blocked driveway.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"Smoke detector is a housing/building safety issue, not an electronics waste appointment.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Inappropriate behavior is a behavioral or police matter, not a dirty condition.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": false,\n      \"reason\": \"Trees and sidewalks program is related to forestry, not traffic signal conditions.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"A bird complaint is unrelated to a blocked driveway.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": true,\n      \"reason\": \"Catch basin clogging and flooding is a standard water system complaint.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Noise alarms are typically categorized under noise complaints rather than blocked driveways.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": true,\n      \"reason\": \"Replacement basket can be requested related to missed collection or sanitation services.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"Street not swept is a sanitation complaint, not illegal parking.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Zoning or illegal vehicle storage is a zoning/department of buildings issue, not commercial noise.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": true,\n      \"reason\": \"A water leak appearing on a wall is a standard water system or plumbing complaint descriptor.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3sJd22d93bwo9LbrBlhVTJNKH44twTBvKdwwoVxRVvinWzCBQh1Uq9c7GFadmFVumL9c2CxdlmqGC/5C3LAxO5Zk1j4WVSZobYDo93nfQwESicP5entQWblUNEf6KIzKa79YpO61KGdcFS2BV00CyWGd/DOjNEmAU5Thd2tVUCug+Or8ivDbt8F4slWzx7nPX28WjDWnlz097GsxA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 576,
+      "candidatesTokenCount": 837,
+      "totalTokenCount": 1413,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 576
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Q3Uja4OtC5DTmNMPsNv08Q0"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Car or truck horn issues can be handled as a non-emergency police matter."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Bag or wallet is unrelated to illegal parking."
+      },
+      {
+        "id": 2,
+        "valid_pair": false,
+        "reason": "Street light out is an electrical/street light issue, not a dirty condition."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "Damp spot is unrelated to outdoor dining complaints."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "A fallen tree pertains to park or forestry issues, not an unsanitary indoor/building condition."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "Drug stores or pharmacies are commercial establishments, not residential noise sources."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Graffiti is a vandalism issue, not illegal parking."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "Street Cleaning ASP is related to alternate side parking regulations and illegal parking enforcement."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Replacement basket relates to sanitation bins, not a blocked driveway."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "Smoke detector is a housing/building safety issue, not an electronics waste appointment."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Inappropriate behavior is a behavioral or police matter, not a dirty condition."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "Trees and sidewalks program is related to forestry, not traffic signal conditions."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "A bird complaint is unrelated to a blocked driveway."
+      },
+      {
+        "id": 13,
+        "valid_pair": true,
+        "reason": "Catch basin clogging and flooding is a standard water system complaint."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Noise alarms are typically categorized under noise complaints rather than blocked driveways."
+      },
+      {
+        "id": 15,
+        "valid_pair": true,
+        "reason": "Replacement basket can be requested related to missed collection or sanitation services."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Street not swept is a sanitation complaint, not illegal parking."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Zoning or illegal vehicle storage is a zoning/department of buildings issue, not commercial noise."
+      },
+      {
+        "id": 18,
+        "valid_pair": true,
+        "reason": "A water leak appearing on a wall is a standard water system or plumbing complaint descriptor."
+      }
+    ]
+  }
+}

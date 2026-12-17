@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:08+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "73add9a18ac91376d899f6b8e6c400ae7a7eb8eb11a2ed3530ec8a9be8b8cfd9",
+  "latency_ms": 2048.83,
+  "input_tokens": 80,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"An electrical outlet or switch issue belongs under a maintenance category rather than Noise - Residential.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vwqGDooz/o4MopJiDQI0xluLuP0trUtdXkJi3+ODjtvs20ZagZ3tUR6BrdV8KXk94+6vpu9JPzqkibjym7y+m5xE/OoxVpw3D6ujoVLJEmkoo7Qv7cNyLegNgCU8bu9FgwFvgtW+9FSLnun9M4g6AYFd0tIlWz/6ItOGDnySVrYV8t7uAIF5q2sWEt1CzWUH2FkpZoh21nzxpTsQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "oJIea4mhCoX9juMPrfDTsAQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "An electrical outlet or switch issue belongs under a maintenance category rather than Noise - Residential."
+  }
+}

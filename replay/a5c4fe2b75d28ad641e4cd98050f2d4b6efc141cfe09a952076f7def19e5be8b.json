@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-13T17:53:09+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "a5c4fe2b75d28ad641e4cd98050f2d4b6efc141cfe09a952076f7def19e5be8b",
+  "latency_ms": 2334.58,
+  "input_tokens": 15737,
+  "output_tokens": 74,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"closed_before_created\"\n  ],\n  \"flagged_row_ids\": [\n    \"935\"\n  ],\n  \"reasons\": [\n    \"Row 935 has a resolution action updated date earlier than its created date.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vZd2PvBE4fXlg0JBt7Kagrplqaer4TILzkhvH57XJ0Pjy78yAQsjbVQaf38CTVPDM1YTFqCO7KzoOS2FAokE+K7F8Rf5S4sCUl3jwykHMlx31L0Zx4d599Nba3QKSmYUUczGtBjnv+WJd7yuMN8MZBmBndq8sdda+VrojekHAAyphusaBueVObxeUWjrnb6afkzYPzZpMTW1Zv5GI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15737,
+      "candidatesTokenCount": 74,
+      "totalTokenCount": 15811,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15737
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "LI4ea8P9LtGJ3LUPj5CeyQw"
+  },
+  "parsed": {
+    "problems_found": [
+      "closed_before_created"
+    ],
+    "flagged_row_ids": [
+      "935"
+    ],
+    "reasons": [
+      "Row 935 has a resolution action updated date earlier than its created date."
+    ]
+  }
+}

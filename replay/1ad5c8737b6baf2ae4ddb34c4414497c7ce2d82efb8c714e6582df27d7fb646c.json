@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:41+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "1ad5c8737b6baf2ae4ddb34c4414497c7ce2d82efb8c714e6582df27d7fb646c",
+  "latency_ms": 1575.24,
+  "input_tokens": 99,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The complaint type Noise - Residential is for sound-related disturbances, whereas the descriptor refers to plumbing issues.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3viZsAbOZep4vie5DsbwR3zNzt6Pfh7WpG+qoME4f5QFYFu6eLkr6kdcKU91EIOmDtYguLXe+V9XYueKDtQH2P4wgocHRO7mdl47n9nqw8ISFO/zWOtsrH/jl3zDRJnYQpavAz7MxiM6coOKad5yHnTuEZVRiSXsEpLP+Ve+n99yIYOEzHBP4wcPpG1efceV3sdBAZ0Dx3gJXXxqiw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 99,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 138,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 99
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "hZIea96YJaCF4t4P8vyfgAU"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The complaint type Noise - Residential is for sound-related disturbances, whereas the descriptor refers to plumbing issues."
+  }
+}

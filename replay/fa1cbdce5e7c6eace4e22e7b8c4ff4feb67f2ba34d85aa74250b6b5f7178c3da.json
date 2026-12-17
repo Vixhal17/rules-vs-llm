@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:00:04+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "fa1cbdce5e7c6eace4e22e7b8c4ff4feb67f2ba34d85aa74250b6b5f7178c3da",
+  "latency_ms": 4895.73,
+  "input_tokens": 81,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"A street con game is considered a non-emergency police matter that can be reported to authorities in NYC.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s+YmLGpXMGLXrIlh6EBC2DdiSxBDDNewhwbk0SZJkc4xvFnmJL/GeVJffIDnRAcJI07Wn8DVtS2iojeuaQ6yRlE3YfwLnGd2Rgcp7tkJ+rfVB7wJmxPsaBCbvGZfEX01vAk4T/EMiJYLZs+XuCWkcrGdoOxGvBw0XxUDHA7KuJxjJpWD3k4U9oToiRbw9OBG/Jn+mhmUuXeAYFuaw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "yY8ea6-PGr6l694Pgdn_2AM"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "A street con game is considered a non-emergency police matter that can be reported to authorities in NYC."
+  }
+}

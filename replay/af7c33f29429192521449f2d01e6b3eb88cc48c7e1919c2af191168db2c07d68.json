@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:03:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "af7c33f29429192521449f2d01e6b3eb88cc48c7e1919c2af191168db2c07d68",
+  "latency_ms": 1826.37,
+  "input_tokens": 78,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"NYC 311 handles complaints regarding illegal sales or usage of flavored tobacco products under the Smoking category.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3t+FVAjozEaOVCRSpEys8Rt8s3WcjNifCTKdIvjrTvKcoTpsFTOfdsGfPSf51J/w2wBq1A/ksMbgIL0Oh3cJ8GJA8IsVIZpULshBQpuVIQEDa1jYSO+rJC6sJ/7YKdv5+pVbggtNeocnRBq7/PjePTyKiqK11Ixlkeo5+JYnkgotZWdOcQfgFsWEUS2imQvOoArkXaZEEJ2DA9FVg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "lJAea9yPDNLcqfkP9aCO4A4"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "NYC 311 handles complaints regarding illegal sales or usage of flavored tobacco products under the Smoking category."
+  }
+}

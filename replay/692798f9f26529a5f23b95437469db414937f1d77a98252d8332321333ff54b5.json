@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:13:39+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "692798f9f26529a5f23b95437469db414937f1d77a98252d8332321333ff54b5",
+  "latency_ms": 1733.91,
+  "input_tokens": 76,
+  "output_tokens": 51,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"SAFETY is not a standard complaint type in the NYC 311 system for general public safety issues, which are typically handled by police or other specific agency categories.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sG5duo4svgdXpJ3z9wlYlSRUf+wflcssH6oEmXiSu4ykax+ioV+a9atIPY1G/rRVNaC/jbA0AvQ5M4S6bc24qFf6JnZq5rakgBz6y+cnMYJKfWBXGh5vRg2qfm5R6n6TSfbgU6UZc6k3S1W5Sw9zVKMM5rWO5hUjTiwU+C7fosmUvwA5gAJskmRIRdNEulWNHdU+gpRSsu2uWrOog="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 76,
+      "candidatesTokenCount": 51,
+      "totalTokenCount": 127,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 76
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "-5Iea6PGLuq_694P5YaZkAQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "SAFETY is not a standard complaint type in the NYC 311 system for general public safety issues, which are typically handled by police or other specific agency categories."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:36+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f4083354dd8f80ae7301f30aabb82ace2f26859b920bb367d4be92ef6141c629",
+  "latency_ms": 1635.54,
+  "input_tokens": 81,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Trees and Sidewalks Program' is unrelated to the 'Illegal Parking' complaint type and belongs to a different category of municipal issues.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sBBwEMoaMzb58N5GCewVQbgk7bt7rD3ZDs8OJ486Nw4ZiYzR9Pk9vHUSVDrSSK5T2ymiVQLw+xWGAdvJF8q0OrPaz2/JDUwwcYLD71OFXXX/BbgX0JT748tRtNB/kl7T8gIPq7/swMERolguzWSAbJFKu+IqZe3htcDw1BPSw8GSYsU29Ay0W5K/wwjVWdiKjnTbQFvXCEuWP0WOU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 81,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 129,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 81
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "CJIea9eQNbnF4t4PkuD_6Ak"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Trees and Sidewalks Program' is unrelated to the 'Illegal Parking' complaint type and belongs to a different category of municipal issues."
+  }
+}

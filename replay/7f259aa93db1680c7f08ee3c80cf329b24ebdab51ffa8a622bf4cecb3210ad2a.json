@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:14:04+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7f259aa93db1680c7f08ee3c80cf329b24ebdab51ffa8a622bf4cecb3210ad2a",
+  "latency_ms": 1982.57,
+  "input_tokens": 78,
+  "output_tokens": 36,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Failed Street Repair is typically associated with Highway maintenance or street condition complaints rather than Illegal Parking.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sf7SN4cxf1b7YzDr86m+/d9V7/78d7l6S0GELtPwl7XLdfFaEmLQ8cIHm1cTrUa95jhF9JYY68wjVASDGqEyglTijfLYyNR9tTCpctTr4iJvY+I7Xs68MF+uLF7Dcy/qcLsdJ7M7HNrcYogBL86HWM2vHlPHLhbsVU2KnW0ZFp+3AUDRasLX1o4FqMPBHP18WWAUN8HRu9FOvmGV0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 114,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "FJMea-CBLpvZ4t4P7euJ0AQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Failed Street Repair is typically associated with Highway maintenance or street condition complaints rather than Illegal Parking."
+  }
+}

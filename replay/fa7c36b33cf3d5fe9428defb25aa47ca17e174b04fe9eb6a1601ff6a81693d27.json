@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-12-13T16:40:44+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 102,
+  "cache_key": "fa7c36b33cf3d5fe9428defb25aa47ca17e174b04fe9eb6a1601ff6a81693d27",
+  "latency_ms": 2993.73,
+  "input_tokens": 5580,
+  "output_tokens": 665,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 0,\n  \"old_tax\": 10920,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 785000,\n      \"clause\": \"Assumptions / Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction under section 16(ia)\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Income\",\n      \"amount\": 710000,\n      \"clause\": \"Computed Total Income\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Income\",\n      \"amount\": 28000,\n      \"clause\": \"New regime tax slabs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 28000,\n      \"clause\": \"New regime Note (a)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 0,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 785000,\n      \"clause\": \"Assumptions / Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction under section 16(ia)\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Income\",\n      \"amount\": 735000,\n      \"clause\": \"Computed Total Income\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Income\",\n      \"amount\": 61000,\n      \"clause\": \"Old regime tax slabs (Individuals below 60)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Rebate under section 87A\",\n      \"amount\": 0,\n      \"clause\": \"Old regime Note (Income exceeds 5,00,000)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess (4%)\",\n      \"amount\": 2440,\n      \"clause\": \"Health and Education Cess\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sY9nIsl7Ttc+86jzJs4E4AfufxF0pMgbx7rdfh7xseQhlaXxyyvexs72WJ6SDKwk9nJhRE4rZ6Y/GDp+ZkBDARhXKI5iVZrMpuxiQ7c8dsYkBKybfNgKr8GDtZlgdXAP4jb0QoWsgzhe3DNSETXtyF8LLw11jTKIq/fGNIOFMnHPYGVUKIjVKEyS+JpeTypehPO7dpI/Dy4waitLs="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5580,
+      "candidatesTokenCount": 665,
+      "totalTokenCount": 6245,
+      "cachedContentTokenCount": 2011,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5580
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2011
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "M30ea7zDEMO4694P6oCtqAI"
+  },
+  "parsed": {
+    "new_tax": 0,
+    "old_tax": 10920,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 785000,
+        "clause": "Assumptions / Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction under section 16(ia)",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Income",
+        "amount": 710000,
+        "clause": "Computed Total Income"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Income",
+        "amount": 28000,
+        "clause": "New regime tax slabs"
+      },
+      {
+        "regime": "new",
+        "step": "Rebate under section 87A",
+        "amount": 28000,
+        "clause": "New regime Note (a)"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 0,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 785000,
+        "clause": "Assumptions / Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction under section 16(ia)",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Income",
+        "amount": 735000,
+        "clause": "Computed Total Income"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Income",
+        "amount": 61000,
+        "clause": "Old regime tax slabs (Individuals below 60)"
+      },
+      {
+        "regime": "old",
+        "step": "Rebate under section 87A",
+        "amount": 0,
+        "clause": "Old regime Note (Income exceeds 5,00,000)"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess (4%)",
+        "amount": 2440,
+        "clause": "Health and Education Cess"
+      }
+    ]
+  }
+}

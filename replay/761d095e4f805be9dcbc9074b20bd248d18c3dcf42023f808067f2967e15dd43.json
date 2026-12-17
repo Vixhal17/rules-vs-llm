@@ -1,0 +1,94 @@
+{
+  "timestamp": "2026-12-16T19:24:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "761d095e4f805be9dcbc9074b20bd248d18c3dcf42023f808067f2967e15dd43",
+  "latency_ms": 7751.56,
+  "input_tokens": 339,
+  "output_tokens": 439,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Porch and balcony issues are commonly reported under outside building complaints.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer complaints often involve personal care businesses like salons.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": false,\n      \"reason\": \"Dead animals on highways are typically handled under sanitation or specific animal carcass removal categories rather than highway physical conditions.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"Harboring bees and wasps directly relates to beekeeping and honeybees.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"Damaged street signs are not typically associated with construction descriptors.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": true,\n      \"reason\": \"Skylights are part of the exterior structure of a building.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": true,\n      \"reason\": \"Roofing is a standard component of outside building maintenance and complaints.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": true,\n      \"reason\": \"Mobile food vendors are subject to food source and protection regulations.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": true,\n      \"reason\": \"Pigeon odors are a plausible descriptor for unsanitary pigeon conditions.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": true,\n      \"reason\": \"Concrete in catch basins is a known industrial waste and environmental issue.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uzUEmxNqKZOe3RQauoJ7UzgQ/wWT/Ps0ZhnJ8+rZr/WH+ZYECwVkqejo38HAHDj458zpxtmJGlSr1fn48dWQyfti6DqjSP+WaUI7vUpmtmHwDbs2tcSXgbFV/u7lGvNG3A74Gn4fshezE3o9IXcLPXsEEbP+BTNEzqU82+FkVyO2uA1O5xWsqiNN6661rjGZYDGR4jiI8eCW1xlRg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 339,
+      "candidatesTokenCount": 439,
+      "totalTokenCount": 778,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 339
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "N5gia6uqM5Ok694P09nX6Ag"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Porch and balcony issues are commonly reported under outside building complaints."
+      },
+      {
+        "id": 1,
+        "valid_pair": true,
+        "reason": "Consumer complaints often involve personal care businesses like salons."
+      },
+      {
+        "id": 2,
+        "valid_pair": false,
+        "reason": "Dead animals on highways are typically handled under sanitation or specific animal carcass removal categories rather than highway physical conditions."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "Harboring bees and wasps directly relates to beekeeping and honeybees."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "Damaged street signs are not typically associated with construction descriptors."
+      },
+      {
+        "id": 5,
+        "valid_pair": true,
+        "reason": "Skylights are part of the exterior structure of a building."
+      },
+      {
+        "id": 6,
+        "valid_pair": true,
+        "reason": "Roofing is a standard component of outside building maintenance and complaints."
+      },
+      {
+        "id": 7,
+        "valid_pair": true,
+        "reason": "Mobile food vendors are subject to food source and protection regulations."
+      },
+      {
+        "id": 8,
+        "valid_pair": true,
+        "reason": "Pigeon odors are a plausible descriptor for unsanitary pigeon conditions."
+      },
+      {
+        "id": 9,
+        "valid_pair": true,
+        "reason": "Concrete in catch basins is a known industrial waste and environmental issue."
+      }
+    ]
+  }
+}

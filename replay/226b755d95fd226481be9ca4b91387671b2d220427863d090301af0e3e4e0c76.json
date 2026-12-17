@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:11:51+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "226b755d95fd226481be9ca4b91387671b2d220427863d090301af0e3e4e0c76",
+  "latency_ms": 1450.25,
+  "input_tokens": 88,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Culvert Blocked/Needs Cleaning (SE)' relates to drainage or street infrastructure issues, not noise complaints.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ssCJKAiafq6OXKd2kLEThmrYigyh0c9AKvwFxTbiZh/yalmho3bmF2scz77s0xMTVNALttWIDfRT95y0uJMf1WWUP4LPFFV1RCOaWYqCmm8q9QsQ+1CkeavckPGL4LhVDNxIIfHuZ4fObpum1Xp+xosonssikLceTAyvCg8Ho9aNvqTKqZ4HRNC0DLW6pnizAQzO2B9hla8OiTOq8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 88,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 131,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 88
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "j5Iea6epG_2y694PophX"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Culvert Blocked/Needs Cleaning (SE)' relates to drainage or street infrastructure issues, not noise complaints."
+  }
+}

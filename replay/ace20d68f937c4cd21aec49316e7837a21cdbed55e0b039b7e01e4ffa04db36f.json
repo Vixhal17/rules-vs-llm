@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:09+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ace20d68f937c4cd21aec49316e7837a21cdbed55e0b039b7e01e4ffa04db36f",
+  "latency_ms": 1705.7,
+  "input_tokens": 80,
+  "output_tokens": 57,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"This is a valid NYC 311 complaint pair used when someone other than a passenger, such as a pedestrian or another driver, needs to report an issue or incident involving a taxi driver.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sGiHDK6ZKjvTao6LaFBcL8NTYXy71u+v6FB8t4YHwJiOtT4CHtiOnbJ6LVzfzbOk1bzdtUfD2Gu0xD5hM2HeLNQdFi+08M9qQs+n/mZiKw/NIN/FfgGqFuwfvy5URlyagoWgZy18sVvZdOWnJ5izaYH3vSKCxejzp6aleNR6pm3lrQCy2hwU7IeI7Rla/OtSc9sVChsIiXkf5GERY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 137,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "DJAea6KXM9LcqfkP9aCO4A4"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "This is a valid NYC 311 complaint pair used when someone other than a passenger, such as a pedestrian or another driver, needs to report an issue or incident involving a taxi driver."
+  }
+}

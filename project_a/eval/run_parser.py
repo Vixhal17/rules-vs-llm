@@ -13,7 +13,7 @@ from project_a.parser.parse import build_parse_prompt, parse_and_calculate
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DESC_CSV = ROOT_DIR / "tests" / "descriptions.csv"
-CACHE_DIR = ROOT_DIR / "llm" / "cache"
+CACHE_DIR = ROOT_DIR.parent / "replay"
 RESULTS_CSV = Path(__file__).resolve().parent / "results_parser.csv"
 
 INT_FIELDS = ("age", "parents_age")

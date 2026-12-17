@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-17T11:07:38+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "2c05388cf4fdbe77d89802729148a8fe31066f136abb822581d5f2dc81bc4b3a",
+  "latency_ms": 3679.78,
+  "input_tokens": 621,
+  "output_tokens": 888,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"Bell, buzzer, and intercom issues are typically housing maintenance or electrical problems, not non-emergency police matters.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Playing in an unsuitable place is a behavioral or child welfare concern, not a dirty condition physical complaint.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Electric complaints can involve outdoor structures or wiring issues.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": false,\n      \"reason\": \"Plumbing issues are completely unrelated to illegal parking violations.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"A clothing, shoe, or accessories store has nothing to do with the municipal water system.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"Lead kit requests are related to paint and structural health, not door or window complaints.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"A cracked branch about to fall is a tree condition, not an illegal parking violation.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": true,\n      \"reason\": \"Graffiti on a highway or public property can be reported as a non-emergency police or public works matter.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"Loud music and parties are noise complaints, not heat and hot water housing issues.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"A food vendor is a business license or health inspection issue, not unsanitary animal private property.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Outdoor structure complaints belong to building or electrical categories rather than sidewalk conditions.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": false,\n      \"reason\": \"Injured wildlife is an animal care issue, not a food establishment complaint.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"Sewer odors are plumbing or environmental issues, not street or sidewalk noise.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": false,\n      \"reason\": \"Bulky trash is a sanitation complaint, not a residential noise issue.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": true,\n      \"reason\": \"Damaged trees and the associated sidewalk repair program are validly paired.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": false,\n      \"reason\": \"A scale dealer or repairer is a consumer affairs or weights/measures issue, not a vehicle noise complaint.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"Loud music or parties are noise complaints, whereas blocked driveways involve parked vehicles.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Tree planting timelines are unrelated to for-hire vehicle complaints.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": false,\n      \"reason\": \"Sidewalk sheds and pipe scaffolds are construction or building safety issues, not commercial noise complaints.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uvRMFnFn7cVBtQ3pYOJ2wxNuY5WBh1aE59EcxrG9e/VuMjDIh58zuNJeusBZwoCIXoiQVvbdRkdy4AWnp+ZB1Xkl8IHU1ISJzbAX0IcEwl3oixpS2MCIW+QYuD6bWzD/e80SCSA/CNk0MjWIyWAHQPVOjuhLuDbMbAt/TsQXrhgY50Zb4aSHcAwHnMKd/NTF2Rc63M4KMJkdDNuQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 621,
+      "candidatesTokenCount": 888,
+      "totalTokenCount": 1509,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 621
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "IHUja6TRC5b5694PybTEyQQ"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "Bell, buzzer, and intercom issues are typically housing maintenance or electrical problems, not non-emergency police matters."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Playing in an unsuitable place is a behavioral or child welfare concern, not a dirty condition physical complaint."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Electric complaints can involve outdoor structures or wiring issues."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "Plumbing issues are completely unrelated to illegal parking violations."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "A clothing, shoe, or accessories store has nothing to do with the municipal water system."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "Lead kit requests are related to paint and structural health, not door or window complaints."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "A cracked branch about to fall is a tree condition, not an illegal parking violation."
+      },
+      {
+        "id": 7,
+        "valid_pair": true,
+        "reason": "Graffiti on a highway or public property can be reported as a non-emergency police or public works matter."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Loud music and parties are noise complaints, not heat and hot water housing issues."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "A food vendor is a business license or health inspection issue, not unsanitary animal private property."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Outdoor structure complaints belong to building or electrical categories rather than sidewalk conditions."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "Injured wildlife is an animal care issue, not a food establishment complaint."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "Sewer odors are plumbing or environmental issues, not street or sidewalk noise."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "Bulky trash is a sanitation complaint, not a residential noise issue."
+      },
+      {
+        "id": 14,
+        "valid_pair": true,
+        "reason": "Damaged trees and the associated sidewalk repair program are validly paired."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "A scale dealer or repairer is a consumer affairs or weights/measures issue, not a vehicle noise complaint."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Loud music or parties are noise complaints, whereas blocked driveways involve parked vehicles."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Tree planting timelines are unrelated to for-hire vehicle complaints."
+      },
+      {
+        "id": 18,
+        "valid_pair": false,
+        "reason": "Sidewalk sheds and pipe scaffolds are construction or building safety issues, not commercial noise complaints."
+      }
+    ]
+  }
+}

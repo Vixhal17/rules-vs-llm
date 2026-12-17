@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:07+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "b4f9a6f1918d419720a6982afdec6f2e91e6b24f176bbf5470bd743a57a51921",
+  "latency_ms": 2102.53,
+  "input_tokens": 78,
+  "output_tokens": 39,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"Trash accumulation is a common and plausible UNSANITARY CONDITION complaint in NYC 311 service requests.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tF5R1zWwYajVCPiS4cROYKt9sB54pqNPYV1QFVqVqjPGuHnEldl+i7wIctt6LlgU0uPGV2BSG5l3c00MGA0dC/BWE0G9b0vUA/1nVeC1ZtaN5hakqt2POvb/C4YPBOe1MGL4NYZrDRM9jICPKx44l6maadz5neMLyNZXGO+RdQL0R+NTJesgbtJARmQ66h5QHO5kQvoYbtKeA/JH0="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 117,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "J5Iea7azFoO54t4P4aOE4A0"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "Trash accumulation is a common and plausible UNSANITARY CONDITION complaint in NYC 311 service requests."
+  }
+}

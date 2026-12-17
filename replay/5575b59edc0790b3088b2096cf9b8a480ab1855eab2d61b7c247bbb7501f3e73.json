@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-12-13T16:58:09+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5575b59edc0790b3088b2096cf9b8a480ab1855eab2d61b7c247bbb7501f3e73",
+  "latency_ms": 3349.35,
+  "input_tokens": 373,
+  "output_tokens": 187,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1000000.0,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": 20000.0,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t/Pe4bebZzPM0zD9NNC4otublmVXUMw9k7s9Cmq3sWr1Or10k2P1G5B/96tqY7JdCcYZuey7vVnFB34kcH+QcREkXcZeVyd+XM2VQ0kmgPznU8WUchjgAyHx2X9m+07D+6uJ+SCF9IO0WO2qo2Rh95+UmRrlRjKStRO3KqpBa3anQsSNfV/Agc+Aw0BSahjq1PWLey2Nu0aLl1GYY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 373,
+      "candidatesTokenCount": 187,
+      "totalTokenCount": 560,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 373
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "R4Eea9PZNOK4juMPwOT5-A8"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1000000.0,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": 20000.0,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [],
+    "contradictions": []
+  }
+}

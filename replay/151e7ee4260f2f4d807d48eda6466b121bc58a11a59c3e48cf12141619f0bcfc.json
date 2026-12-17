@@ -1,0 +1,144 @@
+{
+  "timestamp": "2026-12-13T16:41:34+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 104,
+  "cache_key": "151e7ee4260f2f4d807d48eda6466b121bc58a11a59c3e48cf12141619f0bcfc",
+  "latency_ms": 3650.47,
+  "input_tokens": 5736,
+  "output_tokens": 836,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 117000,\n  \"old_tax\": 124800,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 1425000,\n      \"clause\": \"Gross Salary minus deductions\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Income Tax on Slab\",\n      \"amount\": 112500,\n      \"clause\": \"New regime tax rates\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4500,\n      \"clause\": \"Health and Education Cess @ 4%\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1500000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"HRA Exemption\",\n      \"amount\": 180000,\n      \"clause\": \"Section 10(13A) and Rule 2A\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80C Deduction\",\n      \"amount\": 150000,\n      \"clause\": \"Section 80C\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80CCD(1B) Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 80CCD(1B)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Section 80D Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 80D\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Home Loan Interest Deduction\",\n      \"amount\": 200000,\n      \"clause\": \"Section 24(b)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 795000,\n      \"clause\": \"Gross Salary minus all allowed deductions\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Income Tax on Slab\",\n      \"amount\": 120000,\n      \"clause\": \"Old regime tax rates for resident individual below 60 years\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4800,\n      \"clause\": \"Health and Education Cess @ 4%\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vDLYSZOlOZHb9XdwAlLfHJJJjXY8pGdpcQRD+pMeP1QISqwW+cspZHzRLNKY/GKcWrnyQX66iUqmEOaUxkXMRZ3JQHamuxn9MQKYZ0Yf47bVKst4K4tqyMcR1SCFZu0kFFRVnkYVXpA67Togqnqt4QIAZ/vXzk7R6o4/Aq0beI0g1v1hIOFBNCWWdVrGEDcdJkRHZ5QRDMdgq56o4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5736,
+      "candidatesTokenCount": 836,
+      "totalTokenCount": 6572,
+      "cachedContentTokenCount": 2012,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5736
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2012
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ZH0ea4zzHp-4694PjI2MsAY"
+  },
+  "parsed": {
+    "new_tax": 117000,
+    "old_tax": 124800,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Taxable Income",
+        "amount": 1425000,
+        "clause": "Gross Salary minus deductions"
+      },
+      {
+        "regime": "new",
+        "step": "Income Tax on Slab",
+        "amount": 112500,
+        "clause": "New regime tax rates"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 4500,
+        "clause": "Health and Education Cess @ 4%"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 1500000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "HRA Exemption",
+        "amount": 180000,
+        "clause": "Section 10(13A) and Rule 2A"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80C Deduction",
+        "amount": 150000,
+        "clause": "Section 80C"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80CCD(1B) Deduction",
+        "amount": 50000,
+        "clause": "Section 80CCD(1B)"
+      },
+      {
+        "regime": "old",
+        "step": "Section 80D Deduction",
+        "amount": 75000,
+        "clause": "Section 80D"
+      },
+      {
+        "regime": "old",
+        "step": "Home Loan Interest Deduction",
+        "amount": 200000,
+        "clause": "Section 24(b)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Taxable Income",
+        "amount": 795000,
+        "clause": "Gross Salary minus all allowed deductions"
+      },
+      {
+        "regime": "old",
+        "step": "Income Tax on Slab",
+        "amount": 120000,
+        "clause": "Old regime tax rates for resident individual below 60 years"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 4800,
+        "clause": "Health and Education Cess @ 4%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:24+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "94dfe77b2c4fa26d2306117026dac26e7e46ec6de7289a759cbf3665cf5cbe88",
+  "latency_ms": 1513.87,
+  "input_tokens": 77,
+  "output_tokens": 61,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'DOOR' is not a standard subcategory for 'Dirty Condition' complaints in NYC 311, which typically relate to garbage, sewage, or pest issues rather than a specific door component.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3s/dgKyPloSkwMVP/4mXTEx+xtzTA1VCUnmdmjaYX8OuZ2HVbHXkpzg0F4udS9fmxZccD1daHKPsmrd0oIIrhnsDpdPdlSDcmF7VeRLRGaHGi5zDmsUHqzesHpanT+lyrGmZqnlSduzyO94OYJaIuBeJrXPvP4qRiFlTffCjLSKdU4HdT5pzhpsv7Yn9zlNSVL1ro0UjYsDblxM854="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 77,
+      "candidatesTokenCount": 61,
+      "totalTokenCount": 138,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 77
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "OJIea7OBLJWz694Ps_qCgAM"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'DOOR' is not a standard subcategory for 'Dirty Condition' complaints in NYC 311, which typically relate to garbage, sewage, or pest issues rather than a specific door component."
+  }
+}

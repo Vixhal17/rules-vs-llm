@@ -20,7 +20,7 @@ DEV_DIR = DATA_DIR / "batches_dev"
 TEST_DIR = DATA_DIR / "batches_test"
 RESULTS_CSV = Path(__file__).resolve().parent / "results" / "pipeline.csv"
 DEV_STATS_JSON = Path(__file__).resolve().parent / "results" / "pipeline_dev_stats.json"
-CACHE_DIR = Path(__file__).resolve().parent.parent / "project_a" / "llm" / "cache"
+CACHE_DIR = Path(__file__).resolve().parent.parent / "replay"
 
 INPUT_USD_PER_M = 0.30
 OUTPUT_USD_PER_M = 2.50

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:01:29+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "9b2e2b08bd8d994419ae1a948e21abdc7d9b48e1bf52183bbb7d0a97a2e4f69a",
+  "latency_ms": 2047.14,
+  "input_tokens": 80,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": true,\n  \"reason\": \"The descriptor 'Integrity Complaint Referral' is a plausible sub-category for complaints handled by the Department of Investigations.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vF5IDK2jHfYcA8YfGxR9GHUfPvKAQMVuD9uD5KAywFrTCVpgzFfyeGJTmqpx3BxgYc2ASFEAZr8PvcDLZZ7aImWNQIk1mzjQXoFAHvTh3FvIMnDuHSuOVeC1xGj+C1+wj0s+C/hvdNDp7sKDkGkVDb+i8yuM+0q30LYjiUG3x1SHoy8jLJtMuFDxOd565wB695LTI17jHmUdqbzQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "IZAea7fbCsO4694P4brDqAE"
+  },
+  "parsed": {
+    "valid_pair": true,
+    "reason": "The descriptor 'Integrity Complaint Referral' is a plausible sub-category for complaints handled by the Department of Investigations."
+  }
+}

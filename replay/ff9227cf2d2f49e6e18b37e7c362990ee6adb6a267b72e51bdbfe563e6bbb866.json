@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:09:40+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "ff9227cf2d2f49e6e18b37e7c362990ee6adb6a267b72e51bdbfe563e6bbb866",
+  "latency_ms": 1813.17,
+  "input_tokens": 82,
+  "output_tokens": 41,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Private Carter Decal Not Posted is a sanitation violation related to commercial waste haulers, not a residential noise complaint.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uL48Nuqt+L8lJA4l8Khh8G93NMij9LGT/ZCOEtIdr1NDa7aW6sXRBiIHPkp8xquHqQfnY8wjRlv8nWu4xTdLz6WaYDGdGxBdKn36fn1HvKR2x1VBydRatm6AA9iOq+/nZopV6g01QHtWOcLbl63qFQsaE1GC6st9E51qWy7jQB+geBxGyB+zT4snb/NW7vWwffvF4K9kvVNUGtDpg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 82,
+      "candidatesTokenCount": 41,
+      "totalTokenCount": 123,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 82
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "DJIea4SVFcO4694Pi7LDgAE"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Private Carter Decal Not Posted is a sanitation violation related to commercial waste haulers, not a residential noise complaint."
+  }
+}

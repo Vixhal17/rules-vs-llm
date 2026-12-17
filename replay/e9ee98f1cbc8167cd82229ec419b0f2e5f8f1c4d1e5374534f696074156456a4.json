@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:25+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e9ee98f1cbc8167cd82229ec419b0f2e5f8f1c4d1e5374534f696074156456a4",
+  "latency_ms": 1916.12,
+  "input_tokens": 78,
+  "output_tokens": 35,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Cooking gas issues are unrelated to the municipal water system and fall under different utility services.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vlq+zj5lAKMCMiGkiLLpd9Yk90n05wCX7+SQZYD51NyML8cgflcYTipGJbcvcgk9ko68A/FtepouAI9qDVCYYzIXVaprVuvlx5qvnKH/iIqvbN3rLXhR2CmWHctwzmXAunY1cCQnZKoRHqmueXRcZKGPIti3BcAM5rIeBsrHKs95i/Am5VMg8Huo57p290Xp2+96w5I/FxwHMWotM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 113,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "hZEea6aMIfzXjuMPnMu_iAQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Cooking gas issues are unrelated to the municipal water system and fall under different utility services."
+  }
+}

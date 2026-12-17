@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-16T19:29:32+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "e821dc9d4f3a0c2d90f7612edb5479560c236811151354816026df499a338fa0",
+  "latency_ms": 9049.56,
+  "input_tokens": 601,
+  "output_tokens": 549,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"verdicts\": [{\"id\": 0, \"valid_pair\": false, \"reason\": \"Pedestrian signal is not related to illegal parking.\"}, {\"id\": 1, \"valid_pair\": true, \"reason\": \"Sidewalk violations are a subset of street condition reports.\"}, {\"id\": 2, \"valid_pair\": false, \"reason\": \"License plate obscured is not related to missed trash collection.\"}, {\"id\": 3, \"valid_pair\": false, \"reason\": \"Pedestrian signal is unrelated to missed collection.\"}, {\"id\": 4, \"valid_pair\": false, \"reason\": \"Sidewalk shed or scaffold issues do not match noise from vehicles.\"}, {\"id\": 5, \"valid_pair\": false, \"reason\": \"Mouse sighting is pest control, not illegal parking.\"}, {\"id\": 6, \"valid_pair\": false, \"reason\": \"Door or window issues are not related to a blocked hydrant.\"}, {\"id\": 7, \"valid_pair\": false, \"reason\": \"Inappropriate behavior is not standard for a commercial disposal complaint.\"}, {\"id\": 8, \"valid_pair\": false, \"reason\": \"Oil spills are not descriptors for residential noise complaints.\"}, {\"id\": 9, \"valid_pair\": false, \"reason\": \"Curb cuts are not related to helicopter noise.\"}, {\"id\": 10, \"valid_pair\": false, \"reason\": \"Waste set out timing is sanitation, not street conditions.\"}, {\"id\": 11, \"valid_pair\": false, \"reason\": \"Lead kit request is health-related, not a curb condition.\"}, {\"id\": 12, \"valid_pair\": true, \"reason\": \"Bulky recycling is a valid descriptor for residential disposal complaints.\"}, {\"id\": 13, \"valid_pair\": false, \"reason\": \"Containers left out is sanitation, not an elevator complaint.\"}, {\"id\": 14, \"valid_pair\": false, \"reason\": \"Cat is not a standard descriptor for general obstruction.\"}, {\"id\": 15, \"valid_pair\": false, \"reason\": \"Catch basin clogging is drainage, not animal in a park.\"}, {\"id\": 16, \"valid_pair\": false, \"reason\": \"Ceiling issues are housing, not abandoned vehicles.\"}, {\"id\": 17, \"valid_pair\": false, \"reason\": \"Unauthorized bus layover is traffic or parking, not abandoned vehicle.\"}, {\"id\": 18, \"valid_pair\": false, \"reason\": \"Non-food vendor is street vending, not illegal parking.\"}]}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vMgc5JPOCq5W9BEvabq5tLrfDqTxAl+RGGNd6roiJqtrCc+B+kpHnFPKV5uoNkkO8bVZia9lDh4/9XvYSk43UJ01h8NohErlZceGZ+D1xnmUAg4QoiADVYnLs4AvRlH5aZET5tVm4mh1YZVSzvW7lGC50nFNaa7krgpNX0XuZMpnVWW9oliaTu1OZ6BJnYG4wzxwsiGWv0EKZZirQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 601,
+      "candidatesTokenCount": 549,
+      "totalTokenCount": 1150,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 601
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Ypkia6yGIfnu694P4o3CgAo"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "Pedestrian signal is not related to illegal parking."
+      },
+      {
+        "id": 1,
+        "valid_pair": true,
+        "reason": "Sidewalk violations are a subset of street condition reports."
+      },
+      {
+        "id": 2,
+        "valid_pair": false,
+        "reason": "License plate obscured is not related to missed trash collection."
+      },
+      {
+        "id": 3,
+        "valid_pair": false,
+        "reason": "Pedestrian signal is unrelated to missed collection."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "Sidewalk shed or scaffold issues do not match noise from vehicles."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "Mouse sighting is pest control, not illegal parking."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Door or window issues are not related to a blocked hydrant."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "Inappropriate behavior is not standard for a commercial disposal complaint."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "Oil spills are not descriptors for residential noise complaints."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "Curb cuts are not related to helicopter noise."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Waste set out timing is sanitation, not street conditions."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "Lead kit request is health-related, not a curb condition."
+      },
+      {
+        "id": 12,
+        "valid_pair": true,
+        "reason": "Bulky recycling is a valid descriptor for residential disposal complaints."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "Containers left out is sanitation, not an elevator complaint."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Cat is not a standard descriptor for general obstruction."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "Catch basin clogging is drainage, not animal in a park."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Ceiling issues are housing, not abandoned vehicles."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Unauthorized bus layover is traffic or parking, not abandoned vehicle."
+      },
+      {
+        "id": 18,
+        "valid_pair": false,
+        "reason": "Non-food vendor is street vending, not illegal parking."
+      }
+    ]
+  }
+}

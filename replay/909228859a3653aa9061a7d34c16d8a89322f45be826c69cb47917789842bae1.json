@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-13T17:03:42+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "909228859a3653aa9061a7d34c16d8a89322f45be826c69cb47917789842bae1",
+  "latency_ms": 2363.79,
+  "input_tokens": 471,
+  "output_tokens": 236,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": 25000,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"salary_period\": \"unstated\",\n  \"ambiguities\": [\n    \"Rent is stated as per month, but rent_paid field typically requires annual or monthly depending on calculation logic. City and basic_plus_da are missing for HRA calculation.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sacs7vKSvrlSyIQ3xhfmWfoicET4HF1Ad4R1r2KUg5eaPcntoxExwcor+rMk04Lm9vGjc3pXqRVwb7s3fQ0MaEjWG/eULshdPnuCpj1Yjdllu8QFlxxo20zF0Ih94WczgRfpHxh6tP3RN0fal6snjDCW+6j1D0/GaBcrEy58ZLuqPuFYl7qJ1tqYzInqwUsK3c6DryVhAlaTu5yrE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 471,
+      "candidatesTokenCount": 236,
+      "totalTokenCount": 707,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 471
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "lYIea4HGGuKm0r4PnvankAU"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": 25000,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "salary_period": "unstated",
+    "ambiguities": [
+      "Rent is stated as per month, but rent_paid field typically requires annual or monthly depending on calculation logic. City and basic_plus_da are missing for HRA calculation."
+    ],
+    "contradictions": []
+  }
+}

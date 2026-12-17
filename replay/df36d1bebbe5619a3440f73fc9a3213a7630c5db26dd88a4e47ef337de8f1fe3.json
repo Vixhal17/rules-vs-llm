@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-13T16:53:35+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "df36d1bebbe5619a3440f73fc9a3213a7630c5db26dd88a4e47ef337de8f1fe3",
+  "latency_ms": 1754.95,
+  "input_tokens": 327,
+  "output_tokens": 200,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1500000,\n  \"basic_plus_da\": null,\n  \"hra_received\": 240000,\n  \"rent_paid\": 300000,\n  \"city\": \"Mumbai\",\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"ambiguities\": [\n    \"Basic plus DA is missing, which is required for HRA exemption calculation.\"\n  ],\n  \"contradictions\": []\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sbF4nCC9ot+lrE0xMQzZVMbhFDTMCrLXc3D8ISfCNE1uLnSHAfzEeErGG/TwWg127V5n80jn7VgjSHmUMaf906QQy0/xzz2BGvSTb8JesjrdlcJRdIXDmsHWKKiNaRsWoaHXDIjKtqAO+kQWHqvRrf0YaiTqmMk3X0NNPjETjr2cPSDKMQXZ7kmo0r44pWqbDuiuaY//qeJfH9vLM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 327,
+      "candidatesTokenCount": 200,
+      "totalTokenCount": 527,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 327
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "N4Aea_ajGfTs4t4P0ZGECA"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1500000,
+    "basic_plus_da": null,
+    "hra_received": 240000,
+    "rent_paid": 300000,
+    "city": "Mumbai",
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "ambiguities": [
+      "Basic plus DA is missing, which is required for HRA exemption calculation."
+    ],
+    "contradictions": []
+  }
+}

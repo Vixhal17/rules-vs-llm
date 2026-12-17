@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:23+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "68253ae71c5f647f331e7b72f3cd529d6c57e8fe3ac80032804caaa055542430",
+  "latency_ms": 1887.73,
+  "input_tokens": 78,
+  "output_tokens": 42,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Sidewalk issues are categorized under 'Sidewalk Condition' rather than 'Street Condition' in NYC 311.\"\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3slLStCEeXBSP5aYp+Tbim9xZBBRltqu+AfpTh1H++H0xx0y8r4uyZjOECMnIdr4derxJUhqW05XkLaq5ViHZBboIUYKG2Aro4dymaDlpDuc9sj8Ta4/99Gr+ok77I0I6YY1OL8i5z3oXmo61Q5e9Qbgvyj3AcWQEBAD32szjq0t7yhuRjL20Qs76jFA8gu30p0sPIHqy+YbCoKqg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 78,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 78
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "r5Iea80Otq-Y0w-08pTwDQ"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Sidewalk issues are categorized under 'Sidewalk Condition' rather than 'Street Condition' in NYC 311."
+  }
+}

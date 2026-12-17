@@ -1,0 +1,99 @@
+{
+  "timestamp": "2026-12-16T19:18:20+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "7b18bdd183bacdef1f511b42ba3cb65aa01b8cd4bb79ca908b30dbea2b5a0b52",
+  "latency_ms": 2729.24,
+  "input_tokens": 376,
+  "output_tokens": 474,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer Complaint frequently handles issues related to gas station convenience stores under NYC consumer affairs jurisdiction.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": true,\n      \"reason\": \"Water System deals with fire hydrant emergencies in the NYC 311 catalog.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": true,\n      \"reason\": \"Water Conservation covers reporting on wasting faucets, sinks, and other indoor plumbing fixtures.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"OUTSIDE BUILDING appropriately matches exterior drainage issues like gutters and leaders.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": true,\n      \"reason\": \"For Hire Vehicle Report correctly pairs with car service company reports.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer Complaint covers complaints regarding tour bus operations and licensing.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": true,\n      \"reason\": \"OUTSIDE BUILDING covers exterior pavement conditions.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": true,\n      \"reason\": \"Consumer Complaint includes licensing and business practices for locksmiths.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": true,\n      \"reason\": \"For Hire Vehicle Complaint encompasses driver reports from non-passengers.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": true,\n      \"reason\": \"Mold complaints include public complaints in commercial locations.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": true,\n      \"reason\": \"OUTSIDE BUILDING correctly associates with exterior building elements like roof doors and hatches.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u1q+RFBFbPz9ZDGZmIrLrZi9uUIcG8OBewjEAl7csSfR7dUHBKdXjiiR4XEcag887eE05mXccFA4/f3cCtPL/pVj4vsxg94UsYgLPvDuzMLrOpCs48h6RNik2idq1AjrVU67ATeb9uWkEbnRcY/3+UM3eh17/KaKWSXcsg4kqSdYy4HgLIR6cMvpDrua5x89MVGYSn0yDPG+2oS8Q="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 376,
+      "candidatesTokenCount": 474,
+      "totalTokenCount": 850,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 376
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "yJYia5OsN-37juMPwI7ugQ8"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": true,
+        "reason": "Consumer Complaint frequently handles issues related to gas station convenience stores under NYC consumer affairs jurisdiction."
+      },
+      {
+        "id": 1,
+        "valid_pair": true,
+        "reason": "Water System deals with fire hydrant emergencies in the NYC 311 catalog."
+      },
+      {
+        "id": 2,
+        "valid_pair": true,
+        "reason": "Water Conservation covers reporting on wasting faucets, sinks, and other indoor plumbing fixtures."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "OUTSIDE BUILDING appropriately matches exterior drainage issues like gutters and leaders."
+      },
+      {
+        "id": 4,
+        "valid_pair": true,
+        "reason": "For Hire Vehicle Report correctly pairs with car service company reports."
+      },
+      {
+        "id": 5,
+        "valid_pair": true,
+        "reason": "Consumer Complaint covers complaints regarding tour bus operations and licensing."
+      },
+      {
+        "id": 6,
+        "valid_pair": true,
+        "reason": "OUTSIDE BUILDING covers exterior pavement conditions."
+      },
+      {
+        "id": 7,
+        "valid_pair": true,
+        "reason": "Consumer Complaint includes licensing and business practices for locksmiths."
+      },
+      {
+        "id": 8,
+        "valid_pair": true,
+        "reason": "For Hire Vehicle Complaint encompasses driver reports from non-passengers."
+      },
+      {
+        "id": 9,
+        "valid_pair": true,
+        "reason": "Mold complaints include public complaints in commercial locations."
+      },
+      {
+        "id": 10,
+        "valid_pair": true,
+        "reason": "OUTSIDE BUILDING correctly associates with exterior building elements like roof doors and hatches."
+      }
+    ]
+  }
+}

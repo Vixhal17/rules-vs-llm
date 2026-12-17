@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-13T17:55:27+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "c30c0b674bcda04d3abdadee31317ca58d49bd3c07f268c6d9df103932d74b52",
+  "latency_ms": 2021.31,
+  "input_tokens": 15556,
+  "output_tokens": 72,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"problems_found\": [\n    \"null_spike_one_agency\"\n  ],\n  \"flagged_row_ids\": [],\n  \"reasons\": [\n    \"EDC has an exceptionally high null percentage of 66.7% for resolution descriptions compared to other agencies.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uMNNaV0eebJKEE6wPMpe/HoQJkyGUeej57dmXxO7RvdSgyJW2yI0HSEO9JI32TKDQ/Pa2uX2Yewf9Z95+icfyJkv1rvZBf4GpdWuKSkGtJGQ8GfgTCmLHWKJT90DkfPrVQ7dWTCFoGriqwF2XWCSk995hZKuiF7yIeC02TO1mrHGSq+yDrBeoS+lcKBG2vl5GDsUmotbwDWfSOji4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15556,
+      "candidatesTokenCount": 72,
+      "totalTokenCount": 15628,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15556
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "to4ea8jeLPm_694P3uys8AM"
+  },
+  "parsed": {
+    "problems_found": [
+      "null_spike_one_agency"
+    ],
+    "flagged_row_ids": [],
+    "reasons": [
+      "EDC has an exceptionally high null percentage of 66.7% for resolution descriptions compared to other agencies."
+    ]
+  }
+}

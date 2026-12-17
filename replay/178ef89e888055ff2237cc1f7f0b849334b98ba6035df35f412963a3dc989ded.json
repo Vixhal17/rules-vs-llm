@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:07:23+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "178ef89e888055ff2237cc1f7f0b849334b98ba6035df35f412963a3dc989ded",
+  "latency_ms": 1694.03,
+  "input_tokens": 79,
+  "output_tokens": 57,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'NYPD' is not a plausible sub-category for an 'UNSANITARY CONDITION' complaint, which typically relates to building maintenance issues like pests or mold rather than police involvement.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sPrv8uQBw8NGtzkeSTwjca2hz/fss9AAy3dCl/z32qz+w4a2m4VP+3HUce7ABZXMY1kr0veVcG6R9Uwn62xLFx0tSAK6LK9qH8UA7W04G9h996+i/SbbWChsuQWWEmBkfjBdGUqS1kCAoEiGJ/1/Kyn7gbT2MwnWeS0w97sAR0g8/5lqYua6KvMt6+pOxmA9AoXIimMdNUOu4B2+E="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 136,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "g5Eea6SMIc64z7sP2rTAiAo"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'NYPD' is not a plausible sub-category for an 'UNSANITARY CONDITION' complaint, which typically relates to building maintenance issues like pests or mold rather than police involvement."
+  }
+}

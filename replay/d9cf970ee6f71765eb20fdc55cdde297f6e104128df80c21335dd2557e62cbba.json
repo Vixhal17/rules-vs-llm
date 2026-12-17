@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-16T19:32:03+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "d9cf970ee6f71765eb20fdc55cdde297f6e104128df80c21335dd2557e62cbba",
+  "latency_ms": 5510.53,
+  "input_tokens": 583,
+  "output_tokens": 798,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdicts\": [\n    {\n      \"id\": 0,\n      \"valid_pair\": false,\n      \"reason\": \"Chained to public property does not describe a blocked driveway complaint.\"\n    },\n    {\n      \"id\": 1,\n      \"valid_pair\": false,\n      \"reason\": \"Hitting building is not a standard descriptor for illegal parking.\"\n    },\n    {\n      \"id\": 2,\n      \"valid_pair\": false,\n      \"reason\": \"Damp spot is unrelated to a dead animal complaint.\"\n    },\n    {\n      \"id\": 3,\n      \"valid_pair\": true,\n      \"reason\": \"Ventilation system issues are relevant to door and window complaints.\"\n    },\n    {\n      \"id\": 4,\n      \"valid_pair\": false,\n      \"reason\": \"Construction noise equipment is not a standard descriptor for water system complaints.\"\n    },\n    {\n      \"id\": 5,\n      \"valid_pair\": false,\n      \"reason\": \"Partial access is associated with parking or driveway issues, not street noise.\"\n    },\n    {\n      \"id\": 6,\n      \"valid_pair\": false,\n      \"reason\": \"Traffic signal light is unrelated to street or sidewalk noise.\"\n    },\n    {\n      \"id\": 7,\n      \"valid_pair\": false,\n      \"reason\": \"Unsecured facility is not a typical street condition descriptor.\"\n    },\n    {\n      \"id\": 8,\n      \"valid_pair\": false,\n      \"reason\": \"AC or ventilation noise is typically categorized under noise complaints, not illegal parking.\"\n    },\n    {\n      \"id\": 9,\n      \"valid_pair\": false,\n      \"reason\": \"Controller is not a valid descriptor for residential noise.\"\n    },\n    {\n      \"id\": 10,\n      \"valid_pair\": false,\n      \"reason\": \"Hitting building is unrelated to street and sidewalk noise.\"\n    },\n    {\n      \"id\": 11,\n      \"valid_pair\": false,\n      \"reason\": \"Affecting sewer or foundation is a structural or plumbing issue, not residential noise.\"\n    },\n    {\n      \"id\": 12,\n      \"valid_pair\": false,\n      \"reason\": \"Beekeeping is unrelated to smoking complaints.\"\n    },\n    {\n      \"id\": 13,\n      \"valid_pair\": false,\n      \"reason\": \"Window frame is typically a housing maintenance issue rather than a dirty condition complaint.\"\n    },\n    {\n      \"id\": 14,\n      \"valid_pair\": false,\n      \"reason\": \"Beekeeping is unrelated to residential noise complaints.\"\n    },\n    {\n      \"id\": 15,\n      \"valid_pair\": false,\n      \"reason\": \"Street lights out is a street light complaint, not residential noise.\"\n    },\n    {\n      \"id\": 16,\n      \"valid_pair\": false,\n      \"reason\": \"Curb defects are street conditions, not residential noise.\"\n    },\n    {\n      \"id\": 17,\n      \"valid_pair\": false,\n      \"reason\": \"Compost is unrelated to vehicle noise.\"\n    },\n    {\n      \"id\": 18,\n      \"valid_pair\": true,\n      \"reason\": \"Car or truck horn is a valid descriptor for street or sidewalk noise.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3turHKgVVM+OiLtiyL4yABu8YwTbj/rnJS2SEzu/29uNOu5Li1CroSALXEZT0wlI/hYlCWvrLPNCxsvbVOpoH+qCe0nu4BW0VCgijDyoXOacsEni3JfcSYVuasOuwiPvKf4oiv6JoIfm3e+xkj7u4MAcmuVN5hJpbM1aznWVvVBf9U7+42b7893gSEr6SelUnDtkJI5fK9F/OigAyI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 583,
+      "candidatesTokenCount": 798,
+      "totalTokenCount": 1381,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 583
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "_Jkia6nxJJ-B0_UP_omG2AQ"
+  },
+  "parsed": {
+    "verdicts": [
+      {
+        "id": 0,
+        "valid_pair": false,
+        "reason": "Chained to public property does not describe a blocked driveway complaint."
+      },
+      {
+        "id": 1,
+        "valid_pair": false,
+        "reason": "Hitting building is not a standard descriptor for illegal parking."
+      },
+      {
+        "id": 2,
+        "valid_pair": false,
+        "reason": "Damp spot is unrelated to a dead animal complaint."
+      },
+      {
+        "id": 3,
+        "valid_pair": true,
+        "reason": "Ventilation system issues are relevant to door and window complaints."
+      },
+      {
+        "id": 4,
+        "valid_pair": false,
+        "reason": "Construction noise equipment is not a standard descriptor for water system complaints."
+      },
+      {
+        "id": 5,
+        "valid_pair": false,
+        "reason": "Partial access is associated with parking or driveway issues, not street noise."
+      },
+      {
+        "id": 6,
+        "valid_pair": false,
+        "reason": "Traffic signal light is unrelated to street or sidewalk noise."
+      },
+      {
+        "id": 7,
+        "valid_pair": false,
+        "reason": "Unsecured facility is not a typical street condition descriptor."
+      },
+      {
+        "id": 8,
+        "valid_pair": false,
+        "reason": "AC or ventilation noise is typically categorized under noise complaints, not illegal parking."
+      },
+      {
+        "id": 9,
+        "valid_pair": false,
+        "reason": "Controller is not a valid descriptor for residential noise."
+      },
+      {
+        "id": 10,
+        "valid_pair": false,
+        "reason": "Hitting building is unrelated to street and sidewalk noise."
+      },
+      {
+        "id": 11,
+        "valid_pair": false,
+        "reason": "Affecting sewer or foundation is a structural or plumbing issue, not residential noise."
+      },
+      {
+        "id": 12,
+        "valid_pair": false,
+        "reason": "Beekeeping is unrelated to smoking complaints."
+      },
+      {
+        "id": 13,
+        "valid_pair": false,
+        "reason": "Window frame is typically a housing maintenance issue rather than a dirty condition complaint."
+      },
+      {
+        "id": 14,
+        "valid_pair": false,
+        "reason": "Beekeeping is unrelated to residential noise complaints."
+      },
+      {
+        "id": 15,
+        "valid_pair": false,
+        "reason": "Street lights out is a street light complaint, not residential noise."
+      },
+      {
+        "id": 16,
+        "valid_pair": false,
+        "reason": "Curb defects are street conditions, not residential noise."
+      },
+      {
+        "id": 17,
+        "valid_pair": false,
+        "reason": "Compost is unrelated to vehicle noise."
+      },
+      {
+        "id": 18,
+        "valid_pair": true,
+        "reason": "Car or truck horn is a valid descriptor for street or sidewalk noise."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-12-13T16:29:39+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "956a1cfbac73edd218d0720b576269bf6c52b8056ceefd504fc3dbf405bf640b",
+  "latency_ms": 3090.52,
+  "input_tokens": 5581,
+  "output_tokens": 540,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"new_tax\": 117000,\n  \"old_tax\": 273000,\n  \"recommended_regime\": \"new\",\n  \"steps\": [\n    {\n      \"regime\": \"new\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1575000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 75000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 1500000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 112500,\n      \"clause\": \"New regime tax slabs\"\n    },\n    {\n      \"regime\": \"new\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 4500,\n      \"clause\": \"Health and Education Cess\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Gross Salary\",\n      \"amount\": 1575000,\n      \"clause\": \"Taxpayer Inputs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Standard Deduction\",\n      \"amount\": 50000,\n      \"clause\": \"Section 16(ia)\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Net Taxable Income\",\n      \"amount\": 1525000,\n      \"clause\": \"Computed\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Tax on Total Income\",\n      \"amount\": 262500,\n      \"clause\": \"Old regime tax slabs\"\n    },\n    {\n      \"regime\": \"old\",\n      \"step\": \"Health and Education Cess\",\n      \"amount\": 10500,\n      \"clause\": \"Health and Education Cess\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3stKUkfmDpSfDeSbIhQSTBOKkg6EryPT5keIosSH/TRJBy03Rkt2OogcGHNb9NiLtyzNETRe89dLenSH3jn2/urZHwqnZso3Eiwi9+MhGoid2Yl0VFcK1nfhf/lGdfD243Li/Xdh03qzR5W1HQb8T/FUUUv+lDCkW2Won43Xd1bzfvJfIDoaGhidDd0QPEt2wYKCJlF2pC2FY7pmcw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5581,
+      "candidatesTokenCount": 540,
+      "totalTokenCount": 6121,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5581
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "mXoea-LzK9LcqfkPyoKKsAY"
+  },
+  "parsed": {
+    "new_tax": 117000,
+    "old_tax": 273000,
+    "recommended_regime": "new",
+    "steps": [
+      {
+        "regime": "new",
+        "step": "Gross Salary",
+        "amount": 1575000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "new",
+        "step": "Standard Deduction",
+        "amount": 75000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "new",
+        "step": "Net Taxable Income",
+        "amount": 1500000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "new",
+        "step": "Tax on Total Income",
+        "amount": 112500,
+        "clause": "New regime tax slabs"
+      },
+      {
+        "regime": "new",
+        "step": "Health and Education Cess",
+        "amount": 4500,
+        "clause": "Health and Education Cess"
+      },
+      {
+        "regime": "old",
+        "step": "Gross Salary",
+        "amount": 1575000,
+        "clause": "Taxpayer Inputs"
+      },
+      {
+        "regime": "old",
+        "step": "Standard Deduction",
+        "amount": 50000,
+        "clause": "Section 16(ia)"
+      },
+      {
+        "regime": "old",
+        "step": "Net Taxable Income",
+        "amount": 1525000,
+        "clause": "Computed"
+      },
+      {
+        "regime": "old",
+        "step": "Tax on Total Income",
+        "amount": 262500,
+        "clause": "Old regime tax slabs"
+      },
+      {
+        "regime": "old",
+        "step": "Health and Education Cess",
+        "amount": 10500,
+        "clause": "Health and Education Cess"
+      }
+    ]
+  }
+}

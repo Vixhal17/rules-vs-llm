@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:10:05+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "8d0f9cfcba702fd519be1936bbbb7350b614e58fd88ce2bd08a606e0836530a8",
+  "latency_ms": 1318.04,
+  "input_tokens": 87,
+  "output_tokens": 43,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'Air: Odor/Fumes, Restaurant' pertains to air quality and odor issues rather than rodent infestations.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vqqchh8bZISZJ8I+UjnB9LqW6lDv+Yh5KuXnz9TwpFAObfhXdIebtZTY74/Httj5f3FPbaJyeF6Q/GLhz4gih26f1GABwCbgdBdN4xElDCmpv4XFuVV+PoCOWA6P16Bm5e1CR7L2bh8N8/tFC6fPdFtPoq+MXG2eN7L0BH3OBau6RhrDuMxjfxv8Z5cBu8IlWQur5nVXcgugwNmr8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 87,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 87
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "JZIea8KNHb-5694PrszSsAs"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'Air: Odor/Fumes, Restaurant' pertains to air quality and odor issues rather than rodent infestations."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:46+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "f953fb93652904e5f589d04403b31e8e8d0f56febc00c5c485e3424f42333ae2",
+  "latency_ms": 1652.35,
+  "input_tokens": 369,
+  "output_tokens": 202,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": null,\n  \"age\": 30,\n  \"parents_age\": null,\n  \"gross_salary\": 1200000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Multiple financial years provided: FY 2024-25 and FY 2025-26\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v7p+gqm3sWk1CpOQcZ2b6go2w3LFfGh2TjJ5Vphh8t9DphHsYJxa1JnsHcLgsHtz3QPEAXXEpw8UalUav/e/CyeTI5i61RMWqBz+Ll0P3XFW/of/RU0vaING6paRyJJdrrUti/2RrASQmxRUR6bm+gb7nSWittV6G/tpDZuhd12yEoUKPKX0eXPBd/OLQK13PSyml4NiygzFUPhO8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 369,
+      "candidatesTokenCount": 202,
+      "totalTokenCount": 571,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 369
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "qoEea7HSHaun694Pqp3vyQw"
+  },
+  "parsed": {
+    "financial_year": null,
+    "age": 30,
+    "parents_age": null,
+    "gross_salary": 1200000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [],
+    "contradictions": [
+      "Multiple financial years provided: FY 2024-25 and FY 2025-26"
+    ]
+  }
+}

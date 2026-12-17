@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:08:03+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "4504aa1f2caabf20f83fbe0d6070ad7e52028e55b2f81175855281784c4b90ed",
+  "latency_ms": 2158.66,
+  "input_tokens": 80,
+  "output_tokens": 48,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"Cats are not a typical source of street or sidewalk noise tracked by this complaint type, which is generally reserved for loud music, parties, or people.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3v9pzr+fTBTuHw5ZLB1dhSXzK3C9T+wp4ym+QZQoGt/nDQ301wZQGCmrDXJhEAZgFEJs9xz+G4OtFuXuuVASa9hRcdpp7ESjTpLBxneOmgqEvUfzJhFRESArubH5b+X45OEExSB3rdFV9KgF168AQCBQCuYQvVxpwCse2VY2eiVbIbQ7evzEIwdnXrDhy3uZQyaKQAIcAy0/yZGURk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 128,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 80
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "q5Eea_jnLJGp4t4PgIz6uAk"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "Cats are not a typical source of street or sidewalk noise tracked by this complaint type, which is generally reserved for loud music, parties, or people."
+  }
+}

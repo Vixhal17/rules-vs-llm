@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-13T18:12:12+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "dfbdd7b5de079fa6e61235ca8d385b3a910f9f91f423e7f9e19b841339074f51",
+  "latency_ms": 2057.95,
+  "input_tokens": 79,
+  "output_tokens": 51,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"valid_pair\": false,\n  \"reason\": \"The descriptor 'ENTIRE BUILDING' is associated with building-wide complaints such as heat or hot water issues, not with a 'Blocked Driveway' complaint type.\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3unLg7gB+W6KzJg0ynkkDzrrBvRTsA9DhdAHkUe9bqT5uMPCUrDSAF1i+7qh0n4sMR3muODgaJV5wa/XQmbF9meQRs808oKAgExRpaR/dtZlwHgDhS2EMyGhNJUPqBTUnF26Yp0bvXZDvMi/vvxGDm7PEyPQUMoe+z3TqXveeBwLqZMxVJx4E7NAewAz2jI56FDhqB+SYSJPg3Ruz4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 79,
+      "candidatesTokenCount": 51,
+      "totalTokenCount": 130,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 79
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "o5Iea-uvOc64z7sP2rTAiAo"
+  },
+  "parsed": {
+    "valid_pair": false,
+    "reason": "The descriptor 'ENTIRE BUILDING' is associated with building-wide complaints such as heat or hot water issues, not with a 'Blocked Driveway' complaint type."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-12-13T17:57:59+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "5243dc04beea88258794e57efc2323ab536e45778cf62b58491410ea2db478c4",
+  "latency_ms": 2949.77,
+  "input_tokens": 2441,
+  "output_tokens": 700,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"flagged_row_ids\": [\n    \"106\",\n    \"22\",\n    \"289\",\n    \"307\",\n    \"189\",\n    \"20\",\n    \"231\",\n    \"141\",\n    \"246\",\n    \"13\",\n    \"236\",\n    \"152\",\n    \"100\",\n    \"130\",\n    \"146\",\n    \"114\",\n    \"14\",\n    \"291\",\n    \"204\",\n    \"241\"\n  ],\n  \"reasons\": [\n    \"Row 106 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 22 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 289 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 307 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 189 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 20 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 231 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 141 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 246 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 13 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 236 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 152 has status 'In Progress' but resolution states 'This service request has been closed and resolved.'\",\n    \"Row 100 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 130 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 146 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 114 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 14 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 291 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\",\n    \"Row 204 has status 'In Progress' but resolution states 'This service request has been closed and resolved.'\",\n    \"Row 241 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'\"\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3vgW5wINiy26OHmEBkFMrNGWmc9zir1SPpGq7Jn5somdarimNefqx5oeMF7LfMLWuWhS3H50Uzfb78xvh0yBlUmBYtWtO0LY2sb688ELTA+bWF1y4X/8l8lYh00wpAhhOJkgu1r6hVNOM2ULdXysnuowl5USPN8H+F4xVm5GTS8NyDolBsZ1SZezQbcoWnDJK28VRapjSSuBlaB1g=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2441,
+      "candidatesTokenCount": 700,
+      "totalTokenCount": 3141,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2441
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "To8ea9HaBoO54t4P4aOE4A0"
+  },
+  "parsed": {
+    "flagged_row_ids": [
+      "106",
+      "22",
+      "289",
+      "307",
+      "189",
+      "20",
+      "231",
+      "141",
+      "246",
+      "13",
+      "236",
+      "152",
+      "100",
+      "130",
+      "146",
+      "114",
+      "14",
+      "291",
+      "204",
+      "241"
+    ],
+    "reasons": [
+      "Row 106 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 22 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 289 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 307 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 189 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 20 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 231 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 141 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 246 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 13 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 236 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 152 has status 'In Progress' but resolution states 'This service request has been closed and resolved.'",
+      "Row 100 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 130 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 146 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 114 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 14 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 291 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'",
+      "Row 204 has status 'In Progress' but resolution states 'This service request has been closed and resolved.'",
+      "Row 241 has status 'Closed' but resolution states 'Request is still pending inspection and remains open.'"
+    ]
+  }
+}

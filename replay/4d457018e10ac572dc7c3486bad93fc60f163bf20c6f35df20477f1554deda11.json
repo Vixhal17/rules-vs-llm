@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-13T16:59:45+0530",
+  "model": "gemini-3.5-flash-lite",
+  "run_number": 1,
+  "cache_key": "4d457018e10ac572dc7c3486bad93fc60f163bf20c6f35df20477f1554deda11",
+  "latency_ms": 1896.6,
+  "input_tokens": 376,
+  "output_tokens": 206,
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"financial_year\": \"2024-25\",\n  \"age\": null,\n  \"parents_age\": null,\n  \"gross_salary\": 1000000,\n  \"basic_plus_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"city\": null,\n  \"section_80c\": null,\n  \"section_80ccd_1b\": null,\n  \"section_80d_self\": null,\n  \"section_80d_parents\": null,\n  \"home_loan_interest\": null,\n  \"salary_source_count\": 1,\n  \"ambiguities\": [],\n  \"contradictions\": [\n    \"Contradictory age statements: user states they are 28 years old and also 62 years old.\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t0yqKGR0jm/TxGdLxgqjT7OsL+I8X623EBdcIZCYJnkW7usHffZXFz/l2dSFAFm25NZqXoJiRt4cVkB83SOaaoIRGjzYXplm+4OBZwitw4VYWIwlQoXuTGzi0Fhu/+DN7AqSFmY2G3ZSk3K2FXG7FkFYMGUb8vEPJfL9M1HYAVwSaObcpHD+D5P5JEPFbnDkojnIlc/EjthQuv/gY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 376,
+      "candidatesTokenCount": 206,
+      "totalTokenCount": 582,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 376
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "qIEea7CrKomz694PhO28mQE"
+  },
+  "parsed": {
+    "financial_year": "2024-25",
+    "age": null,
+    "parents_age": null,
+    "gross_salary": 1000000,
+    "basic_plus_da": null,
+    "hra_received": null,
+    "rent_paid": null,
+    "city": null,
+    "section_80c": null,
+    "section_80ccd_1b": null,
+    "section_80d_self": null,
+    "section_80d_parents": null,
+    "home_loan_interest": null,
+    "salary_source_count": 1,
+    "ambiguities": [],
+    "contradictions": [
+      "Contradictory age statements: user states they are 28 years old and also 62 years old."
+    ]
+  }
+}
