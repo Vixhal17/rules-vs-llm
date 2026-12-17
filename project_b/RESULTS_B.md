@@ -8,22 +8,22 @@
 
 ## 1. Real Problems Found in the Raw Data (`49,920` rows)
 
-Baseline rules (`baseline_profile.md`) flagged large counts of potential issues; random sample sheets (`baseline_review_samples.md` and `review_samples.md`, `seed=42`, up to `30` rows/category) are saved for manual review in **`results/manual_review.md`** (precision counts left blank pending human review). Refining the rules (without altering raw data) produced the **refined counts (not yet manually reviewed)**.
+Manual review of baseline samples (`baseline_review_samples.md`, recorded in `results/manual_review.md`) found: **PII `0` of `10` read** (`0/10`), **status `0` of `15` read** (`0/15`), **ZIP `0` of `22` read (`1` unverifiable — blank address)**, **near duplicates `15` read (not scored)**, and **rare combinations `15` read (`0` errors — valid but uncommon)**. Sample sizes are small (`10` to `22` rows), so these are rough precision estimates, not exact figures. Refining the rules (without altering raw data) produced the **refined counts (not yet manually reviewed)**.
 
 **Confirmed real problems:** missing/placeholder values (across `13` of `18` columns) and **`24` `closed_before_created` rows**.
 
-| Category | Baseline Rules (`baseline_profile.md`) | Refined Counts (`profile.md`, Not Yet Manually Reviewed) | Why Refined Changed |
-| --- | --- | ---: | --- |
-| **Missing / placeholder values** *(confirmed)* | `location_type` `5,650` (`11.32%`), `city` `2,568` (`5.14%`), `street_name` `1,868` (`3.74%`), `incident_address` `1,865` (`3.74%`), `descriptor` `1,459` (`2.92%`) | Same | Unchanged |
-| **Exact duplicates** | `0` (`0` duplicate `unique_key`s) | `0` | Unchanged |
-| **Near duplicate candidates** | `2,762` (`2,018` groups) | **`2,663`** (`2,052` groups, `max_gap=598s`) | Anchored to `cluster[0][0]` (`<= 600s`); fixed >600s chaining bug |
-| **Closed before created** *(confirmed)* | `24` | `24` | Unchanged |
-| **ZIP not matching borough** | `22` | **`0`** | Allowed Manhattan `10463` (Marble Hill) & Bronx `11370` (Rikers Island) |
-| **Rare `type`/`descriptor` combos** | `697` (`<= 5x`, not errors) | `697` | Informational only (not flagged as errors) |
-| **Status contradicting resolution** | `1,113` | **`100`** | Excluded Closed duplicates noting `"original/existing complaint/request still open"` |
-| **PII in text fields** | `2,460` | **`23`** | Removed noisy `caller_name` regex (`2,381` hits); excluded `5` agency phones (`1,619` hits) & `2` agency emails (`74` hits) |
+| Category | Baseline Rules (`baseline_profile.md`) | Manual Review (`results/manual_review.md`) | Refined Counts (`profile.md`, Not Yet Manually Reviewed) | Why Refined Changed |
+| --- | --- | --- | ---: | --- |
+| **Missing / placeholder values** *(confirmed)* | `location_type` `5,650` (`11.32%`), `city` `2,568` (`5.14%`), `street_name` `1,868` (`3.74%`), `incident_address` `1,865` (`3.74%`), `descriptor` `1,459` (`2.92%`) | — | Same | Unchanged |
+| **Exact duplicates** | `0` (`0` duplicate `unique_key`s) | — | `0` | Unchanged |
+| **Near duplicate candidates** | `2,762` (`2,018` groups) | `15` read (**not scored**) | **`2,663`** (`2,052` groups, `max_gap=598s`) | Anchored to `cluster[0][0]` (`<= 600s`); fixed >600s chaining bug |
+| **Closed before created** *(confirmed)* | `24` | — | `24` | Unchanged |
+| **ZIP not matching borough** | `22` | **`0` of `22` read (`1` unverifiable)** | **`0`** | Allowed Manhattan `10463` (Marble Hill) & Bronx `11370` (Rikers Island) |
+| **Rare `type`/`descriptor` combos** | `697` (`<= 5x`, not errors) | `15` read (`0` errors — **valid but uncommon**) | `697` | Informational only (not flagged as errors) |
+| **Status contradicting resolution** | `1,113` | **`0` of `15` read** | **`100`** | Excluded Closed duplicates noting `"original/existing complaint/request still open"` |
+| **PII in text fields** | `2,460` | **`0` of `10` read** | **`23`** | Removed noisy `caller_name` regex (`2,381` hits); excluded `5` agency phones (`1,619` hits) & `2` agency emails (`74` hits) |
 
-*(Reviewed precision table is in `results/manual_review.md`.)*
+*(Small sample sizes of `10` to `22` rows per category in `results/manual_review.md` give rough precision estimates only.)*
 
 ---
 

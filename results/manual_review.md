@@ -1,28 +1,15 @@
-# Manual Review Log
+# Manual review (done by me, 2026-12-17)
 
-**Date:** `2026-12-17`  
-**Reviewer:** *(fill in)*  
-**Sample files reviewed:**
-- Baseline samples: `project_b/results/baseline_review_samples.md` (`seed=42`, up to `30` rows per category)
-- Refined samples: `project_b/results/review_samples.md` (`seed=42`, up to `30` rows per category)
+I read the first rows of each baseline category in
+baseline_review_samples.md, and looked up the full text in the data.
 
-Fill in the reviewed precision counts (`true positives / sample size`) after reading the sampled rows:
+| Category | Rows read | Real problems | Notes |
+|---|---|---|---|
+| PII (caller_name etc.) | 10 | 0 | Standard HPD/DEP wording such as "reported by another tenant" |
+| Status contradiction | 15 | 0 | Closed duplicates saying the ORIGINAL complaint is open; one DSNY closure |
+| ZIP/borough | 22 | 0 (1 unverifiable) | 10463 addresses are Marble Hill, Manhattan. One address is Rikers Island. One blank |
+| Near duplicates | 15 | not scored | The table doesn't show apartment or caller. Gaps of 0 to 90 s at one address look like double submissions; building-wide complaints may be different tenants |
+| Rare combinations | 15 | 0 errors | Valid but uncommon pairs; these explain the type/descriptor false alarms |
 
-## Baseline Rules Precision (`project_b/results/baseline_review_samples.md`)
-
-| Category | Sample Reviewed | True Positives | Reviewed Precision | Notes |
-| --- | ---: | ---: | --- | --- |
-| PII in text fields (`2,460` flagged) | `30` | | | |
-| Status contradicting resolution (`1,113` flagged) | `30` | | | |
-| ZIP not matching borough (`22` flagged) | `22` | | | |
-| Near duplicates (`2,762` flagged) | `30` | | | |
-| Rare combinations (`697` flagged) | `30` | | | |
-
-## Refined Rules Precision (`project_b/results/review_samples.md`)
-
-| Category | Sample Reviewed | True Positives | Reviewed Precision | Notes |
-| --- | ---: | ---: | --- | --- |
-| PII in text fields (`23` flagged) | `23` | | | |
-| Status contradicting resolution (`100` flagged) | `30` | | | |
-| Near duplicate candidates (`2,663` flagged) | `30` | | | |
-| Rare combinations (`697` flagged) | `30` | | | |
+Samples are small (10 to 22 rows), so these are rough precision
+estimates, not exact figures.
