@@ -1,0 +1,5 @@
+run_id,component,samples,avg_input_tokens,avg_output_tokens,input_rate_usd_per_1m,output_rate_usd_per_1m,cost_per_1k_requests_usd,cost_per_100k_users_usd
+20261217_113617,project_a_live_llm,6,5606.33,687.0,0.3,2.5,3.3994,339.94
+20261217_113617,project_a_parser_v3,52,471.73,202.37,0.3,2.5,0.6474,64.74
+20261217_113617,project_a_rules_engine,0,0.0,0.0,0.3,2.5,0.0,0.0
+20261217_113617,project_a_compiled_runtime,0,0.0,0.0,0.3,2.5,0.0,0.0

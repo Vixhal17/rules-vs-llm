@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import os
 import time
 from pathlib import Path
 from typing import Any
@@ -34,6 +35,7 @@ def _alerts_for_problem(alerts: list[dict[str, Any]], problem_type: str) -> list
 
 
 def main() -> None:
+    run_id = os.getenv("RUN_ID") or time.strftime("%Y%m%d_%H%M%S")
     dev_batches = _load_batches(DEV_DIR)
     test_batches = _load_batches(TEST_DIR, limit=NUM_BATCHES)
     if len(test_batches) < NUM_BATCHES:
@@ -90,6 +92,7 @@ def main() -> None:
             rows_per_sec = round(total_rows / max(elapsed, 1e-6), 1)
 
             row = {
+                "run_id": run_id,
                 "detector": detector_name,
                 "problem_type": problem_type,
                 "batch_detection_rate": f"{batch_det_rate:.2f}",
@@ -107,6 +110,7 @@ def main() -> None:
 
     RESULTS_CSV.parent.mkdir(parents=True, exist_ok=True)
     fieldnames = [
+        "run_id",
         "detector",
         "problem_type",
         "batch_detection_rate",
@@ -116,10 +120,17 @@ def main() -> None:
         "cost_usd",
         "clean_rows_per_sec",
     ]
+    existing: list[dict[str, Any]] = []
+    if RESULTS_CSV.exists():
+        with RESULTS_CSV.open("r", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if "run_id" not in r or not r["run_id"]:
+                    r["run_id"] = "baseline"
+                existing.append(r)
     with RESULTS_CSV.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fieldnames)
         w.writeheader()
-        w.writerows(rows_out)
+        w.writerows(existing + rows_out)
     print(f"\nSaved {len(rows_out)} rows to {RESULTS_CSV}")
 
 

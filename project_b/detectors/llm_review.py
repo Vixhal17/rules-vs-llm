@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
 import random
 import time
 from pathlib import Path
@@ -157,7 +158,7 @@ def _build_row_prompt(problem_type: str, rows_payload: list[dict[str, Any]]) -> 
     )
 
 
-def run_batch_mode(test_batches: list[pd.DataFrame]) -> list[dict[str, Any]]:
+def run_batch_mode(test_batches: list[pd.DataFrame], run_id: str) -> list[dict[str, Any]]:
     print("=== MODE 1: BATCH MODE (5 clean + 5 injected per problem x 12 = 65 calls) ===")
     clean_found: list[set[str]] = []
     clean_in = clean_out = 0
@@ -203,6 +204,7 @@ def run_batch_mode(test_batches: list[pd.DataFrame]) -> list[dict[str, Any]]:
         cost_per_m_rows = (_est_cost_usd(tot_in, tot_out) / max(tot_rows, 1)) * 1_000_000
         rows_per_sec = tot_rows / max(tot_lat / 1000.0, 1e-6)
         row = {
+            "run_id": run_id,
             "mode": "batch",
             "problem_type": ptype,
             "batches_tested": NUM_BATCHES_PER_PROBLEM,
@@ -226,7 +228,7 @@ def run_batch_mode(test_batches: list[pd.DataFrame]) -> list[dict[str, Any]]:
     return results
 
 
-def run_row_mode(base_batch: pd.DataFrame) -> list[dict[str, Any]]:
+def run_row_mode(base_batch: pd.DataFrame, run_id: str) -> list[dict[str, Any]]:
     print("\n=== MODE 2: ROW MODE (20 damaged + 20 clean shuffled per problem = 3 calls) ===")
     results: list[dict[str, Any]] = []
     for p_idx, ptype in enumerate(ROW_MODE_PROBLEMS):
@@ -272,6 +274,7 @@ def run_row_mode(base_batch: pd.DataFrame) -> list[dict[str, Any]]:
         rows_per_sec = n_rows / max(m["latency_ms"] / 1000.0, 1e-6)
 
         row = {
+            "run_id": run_id,
             "mode": "row",
             "problem_type": ptype,
             "sample_rows": n_rows,
@@ -295,22 +298,32 @@ def run_row_mode(base_batch: pd.DataFrame) -> list[dict[str, Any]]:
     return results
 
 
+def _append_csv(path: Path, new_rows: list[dict[str, Any]]) -> None:
+    fieldnames = list(new_rows[0].keys())
+    existing: list[dict[str, Any]] = []
+    if path.exists():
+        with path.open("r", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if "run_id" not in r or not r["run_id"]:
+                    r["run_id"] = "baseline"
+                existing.append(r)
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        w.writerows(existing + new_rows)
+
+
 def main() -> None:
+    run_id = os.getenv("RUN_ID") or time.strftime("%Y%m%d_%H%M%S")
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     test_batches = _load_test_batches(NUM_BATCHES_PER_PROBLEM)
 
-    batch_rows = run_batch_mode(test_batches)
-    with BATCH_CSV.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(batch_rows[0].keys()))
-        w.writeheader()
-        w.writerows(batch_rows)
+    batch_rows = run_batch_mode(test_batches, run_id)
+    _append_csv(BATCH_CSV, batch_rows)
     print(f"\nSaved batch results to {BATCH_CSV}")
 
-    row_rows = run_row_mode(test_batches[0])
-    with ROW_CSV.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(row_rows[0].keys()))
-        w.writeheader()
-        w.writerows(row_rows)
+    row_rows = run_row_mode(test_batches[0], run_id)
+    _append_csv(ROW_CSV, row_rows)
     print(f"Saved row results to {ROW_CSV}")
 
 

@@ -3,6 +3,8 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
+import time
 from pathlib import Path
 from typing import Any
 
@@ -74,6 +76,7 @@ def _read_cache_metrics(prompt: str, run_number: int, model: str) -> dict[str, A
 
 
 def main() -> None:
+    run_id = os.getenv("RUN_ID") or time.strftime("%Y%m%d_%H%M%S")
     run_number = 1
     model = MODEL_NAME
     rows: list[dict[str, Any]] = []
@@ -103,6 +106,7 @@ def main() -> None:
         metrics = _read_cache_metrics(prompt=prompt, run_number=run_number, model=model)
         rows.append(
             {
+                "run_id": run_id,
                 "id": cid,
                 "model": model,
                 "expected_new": exp_new,
@@ -124,6 +128,7 @@ def main() -> None:
         )
 
     fieldnames = [
+        "run_id",
         "id",
         "model",
         "expected_new",
@@ -137,10 +142,17 @@ def main() -> None:
         "output_tokens",
         "error",
     ]
+    existing: list[dict[str, Any]] = []
+    if RESULTS_CSV.exists():
+        with RESULTS_CSV.open("r", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if "run_id" not in r or not r["run_id"]:
+                    r["run_id"] = "baseline"
+                existing.append(r)
     with RESULTS_CSV.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows(existing + rows)
 
     passed = sum(1 for r in rows if r["status"] == "PASS")
     print(f"\nSaved {len(rows)} results to {RESULTS_CSV} ({passed}/{len(rows)} passed)")

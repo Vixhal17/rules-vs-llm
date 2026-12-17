@@ -1,0 +1,9 @@
+{
+  "run_id": "20261217_113617",
+  "valid_type_descriptor_pairs": 585,
+  "agency_phones_count": 3,
+  "agency_emails_count": 1,
+  "clean_unseen_pair_llm_calls": 10,
+  "clean_unknown_batches": 0,
+  "unique_pairs_cached_session": 267
+}

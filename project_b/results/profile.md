@@ -3,7 +3,7 @@
 - **Source file:** `nyc311_2023_sampled.csv` (unmodified raw values)
 - **Total rows:** `49,920`
 - **Columns:** `18`
-- **Baseline reviewed precisions (saved in `baseline_profile.md`):** PII `0/30`, status `0/30`, ZIP `0/22`
+- **Baseline review template:** see `results/manual_review.md` (`baseline_profile.md` preserved as baseline)
 - **Random review samples:** see `review_samples.md` (`seed=42`, up to `30` rows per category, PII masked)
 
 ## Monthly Distribution

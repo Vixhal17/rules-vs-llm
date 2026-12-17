@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
 import time
 from pathlib import Path
 from typing import Any
@@ -18,6 +19,7 @@ DATA_DIR = Path(__file__).resolve().parent / "data"
 DEV_DIR = DATA_DIR / "batches_dev"
 TEST_DIR = DATA_DIR / "batches_test"
 RESULTS_CSV = Path(__file__).resolve().parent / "results" / "pipeline.csv"
+DEV_STATS_JSON = Path(__file__).resolve().parent / "results" / "pipeline_dev_stats.json"
 CACHE_DIR = Path(__file__).resolve().parent.parent / "project_a" / "llm" / "cache"
 
 INPUT_USD_PER_M = 0.30
@@ -202,6 +204,7 @@ def _run_batch_with_single_retry(
 
 
 def main() -> None:
+    run_id = os.getenv("RUN_ID") or time.strftime("%Y%m%d_%H%M%S")
     dev_batches = _load_batches(DEV_DIR)
     test_batches = _load_batches(TEST_DIR, limit=NUM_BATCHES)
     stat_model = stat_detector.fit(dev_batches)
@@ -278,6 +281,7 @@ def main() -> None:
             missed_problems.append(f"{ptype} (det={det_rate:.2f}, recall={row_recall}, unknown={unknown_batches})")
 
         row = {
+            "run_id": run_id,
             "problem_type": ptype,
             "batch_detection_rate": f"{det_rate:.2f}",
             "row_recall": row_recall,
@@ -299,12 +303,31 @@ def main() -> None:
         )
 
     RESULTS_CSV.parent.mkdir(parents=True, exist_ok=True)
+    fieldnames = list(rows_out[0].keys())
+    existing: list[dict[str, Any]] = []
+    if RESULTS_CSV.exists():
+        with RESULTS_CSV.open("r", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if "run_id" not in r or not r["run_id"]:
+                    r["run_id"] = "baseline"
+                existing.append(r)
     with RESULTS_CSV.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows_out[0].keys()))
+        w = csv.DictWriter(f, fieldnames=fieldnames)
         w.writeheader()
-        w.writerows(rows_out)
+        w.writerows(existing + rows_out)
 
-    print(f"\nSaved {len(rows_out)} rows to {RESULTS_CSV}")
+    dev_stats = {
+        "run_id": run_id,
+        "valid_type_descriptor_pairs": len(stat_model["valid_type_descriptor_pairs"]),
+        "agency_phones_count": len(stat_model["agency_phones"]),
+        "agency_emails_count": len(stat_model["agency_emails"]),
+        "clean_unseen_pair_llm_calls": clean_llm_calls,
+        "clean_unknown_batches": clean_unknown_batches,
+        "unique_pairs_cached_session": len(verdict_cache),
+    }
+    DEV_STATS_JSON.write_text(json.dumps(dev_stats, indent=2), encoding="utf-8")
+
+    print(f"\nSaved {len(rows_out)} rows to {RESULTS_CSV} and dev stats to {DEV_STATS_JSON}")
     print(f"Unique pairs cached in session: {len(verdict_cache)}")
     print("Problems with <100% batch detection:", missed_problems or "None")
 

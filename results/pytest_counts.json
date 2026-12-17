@@ -1,0 +1,11 @@
+{
+  "run_id": "20261217_113617",
+  "project_a": {
+    "passed": 281,
+    "duration_s": 6.18
+  },
+  "project_b": {
+    "passed": 13,
+    "duration_s": 1.15
+  }
+}

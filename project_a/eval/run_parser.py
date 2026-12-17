@@ -3,6 +3,8 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
+import time
 from pathlib import Path
 from typing import Any
 
@@ -68,6 +70,7 @@ def _check_fields(row: dict[str, str], extracted: dict[str, Any]) -> list[str]:
 
 
 def main() -> None:
+    run_id = os.getenv("RUN_ID") or time.strftime("%Y%m%d_%H%M%S")
     run_label = "v3_salary_period"
     model = MODEL_NAME
     run_number = 1
@@ -123,6 +126,7 @@ def main() -> None:
 
         metrics = _read_cache_metrics(prompt, run_number, model)
         out_row = {
+            "run_id": run_id,
             "run": run_label,
             "id": cid,
             "expected_action": exp_action,
@@ -141,6 +145,7 @@ def main() -> None:
         print(f"{cid}: {status} (exp={exp_action}, got={actual_action}) | {metrics['latency_ms']}ms | {detail}")
 
     fieldnames = [
+        "run_id",
         "run",
         "id",
         "expected_action",
@@ -159,8 +164,9 @@ def main() -> None:
             for r in csv.DictReader(f):
                 if "run" not in r or not r["run"]:
                     r["run"] = "v2_salary_source_count"
-                if r["run"] != run_label:
-                    existing_rows.append(r)
+                if "run_id" not in r or not r["run_id"]:
+                    r["run_id"] = "baseline"
+                existing_rows.append(r)
 
     with RESULTS_CSV.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)

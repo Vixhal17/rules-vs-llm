@@ -1,0 +1,33 @@
+{
+  "run_id": "20261217_113617",
+  "results": [
+    {
+      "module": "project_a.compiled.generated_v1",
+      "fy": "2024-25",
+      "total": 269,
+      "old_tax_passed": 237,
+      "both_passed": 229
+    },
+    {
+      "module": "project_a.compiled.reviewed_v2",
+      "fy": "2024-25",
+      "total": 269,
+      "old_tax_passed": 269,
+      "both_passed": 269
+    },
+    {
+      "module": "project_a.compiled.generated_fy2025_26_v1",
+      "fy": "2025-26",
+      "total": 269,
+      "old_tax_passed": 225,
+      "both_passed": 70
+    },
+    {
+      "module": "project_a.compiled.reviewed_fy2025_26_v2",
+      "fy": "2025-26",
+      "total": 269,
+      "old_tax_passed": 269,
+      "both_passed": 70
+    }
+  ]
+}

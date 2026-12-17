@@ -1,52 +1,63 @@
 # Project B — NYC 311 Data Quality Auditing: Final Results (`RESULTS_B.md`)
 
 **Dataset:** `nyc311_2023_sampled.csv` (`49,920` raw rows across `244 / 365` distinct days; `4,160` rows/month across all 12 months of 2023; SHA-256 `96c62a518c9728be3110f1cc86d04d517f54eed325c81522263a10337a3ed44c`).  
-**Model tested:** `gemini-3.5-flash-lite` (`temperature=0`, JSON mode). Paid-rate estimates use `$0.30/1M` input and `$2.50/1M` output tokens.
+**Model tested:** `gemini-3.5-flash-lite` (`temperature=0`, JSON mode). Paid-rate estimates use `$0.30/1M` input and `$2.50/1M` output tokens.  
+**Reproduced run ID:** `20261217_113617` (`project_b/results/detectors.csv`, `llm_batch.csv`, `llm_row.csv`, `pipeline.csv`, `pipeline_dev_stats.json`, `results/pytest_counts.json`).
 
 ---
 
 ## 1. Real Problems Found in the Raw Data (`49,920` rows)
 
-Manual review of `30` random flagged rows (`baseline_review_samples.md`) exposed high false-positive rates in the baseline rules (**PII `0/30`**, **status `0/30`**, **ZIP `0/22`**). Refining the rules (without altering raw data) produced the true counts:
+Baseline rules (`baseline_profile.md`) flagged large counts of potential issues; random sample sheets (`baseline_review_samples.md` and `review_samples.md`, `seed=42`, up to `30` rows/category) are saved for manual review in **`results/manual_review.md`** (precision counts left blank pending human review). Refining the rules (without altering raw data) produced the **refined counts (not yet manually reviewed)**.
 
-| Category | Baseline Rules (Reviewed Precision) | Refined Rules | Why Refined Changed |
+**Confirmed real problems:** missing/placeholder values (across `13` of `18` columns) and **`24` `closed_before_created` rows**.
+
+| Category | Baseline Rules (`baseline_profile.md`) | Refined Counts (`profile.md`, Not Yet Manually Reviewed) | Why Refined Changed |
 | --- | --- | ---: | --- |
-| **Missing / placeholder values** | `location_type` `5,650` (`11.32%`), `city` `2,568` (`5.14%`), `street_name` `1,868` (`3.74%`), `incident_address` `1,865` (`3.74%`), `descriptor` `1,459` (`2.92%`) | Same | Unchanged |
+| **Missing / placeholder values** *(confirmed)* | `location_type` `5,650` (`11.32%`), `city` `2,568` (`5.14%`), `street_name` `1,868` (`3.74%`), `incident_address` `1,865` (`3.74%`), `descriptor` `1,459` (`2.92%`) | Same | Unchanged |
 | **Exact duplicates** | `0` (`0` duplicate `unique_key`s) | `0` | Unchanged |
 | **Near duplicate candidates** | `2,762` (`2,018` groups) | **`2,663`** (`2,052` groups, `max_gap=598s`) | Anchored to `cluster[0][0]` (`<= 600s`); fixed >600s chaining bug |
-| **Closed before created** | `24` | `24` | Unchanged |
-| **ZIP not matching borough** | `22` *(reviewed precision **`0/22`**)* | **`0`** | Allowed Manhattan `10463` (Marble Hill) & Bronx `11370` (Rikers Island) |
+| **Closed before created** *(confirmed)* | `24` | `24` | Unchanged |
+| **ZIP not matching borough** | `22` | **`0`** | Allowed Manhattan `10463` (Marble Hill) & Bronx `11370` (Rikers Island) |
 | **Rare `type`/`descriptor` combos** | `697` (`<= 5x`, not errors) | `697` | Informational only (not flagged as errors) |
-| **Status contradicting resolution** | `1,113` *(reviewed precision **`0/30`**)* | **`100`** | Excluded Closed duplicates noting `"original/existing complaint/request still open"` |
-| **PII in text fields** | `2,460` *(reviewed precision **`0/30`**)* | **`23`** | Removed noisy `caller_name` regex (`2,381` hits); excluded `5` agency phones (`1,619` hits) & `2` agency emails (`74` hits) |
+| **Status contradicting resolution** | `1,113` | **`100`** | Excluded Closed duplicates noting `"original/existing complaint/request still open"` |
+| **PII in text fields** | `2,460` | **`23`** | Removed noisy `caller_name` regex (`2,381` hits); excluded `5` agency phones (`1,619` hits) & `2` agency emails (`74` hits) |
+
+*(Reviewed precision table is in `results/manual_review.md`.)*
 
 ---
 
-## 2. Per-Problem Detector Comparison (Saved Results Only)
+## 2. Per-Problem Detector Comparison (`run_id=20261217_113617`)
 
 ### Sample Sizes & Clean-Batch Note
-- **Split:** `clean.py` removed `2,805` flagged rows from `49,920`, leaving `47,115` clean rows split into `23` dev batches (`1,000` rows each) and `24` test batches (`1,000` rows each). **Important:** the clean test batches were filtered using the **same profile rules being tested**.
-- **Rules & Statistics (`detectors.csv`):** `10` clean + `10` injected test batches per problem (`2%` injection rate, fixed seeds; column problems affect the whole column). Cost = `$0.00`.
-- **LLM Batch (`llm_batch.csv`):** `5` clean + `5` injected test batches per problem (`50` random rows + summaries per call).
+- **Split (`clean_summary.json`):** `clean.py` removed `2,805` flagged rows from `49,920`, leaving `47,115` clean rows split into `23` dev batches (`1,000` rows each) and `24` test batches (`1,000` rows each). **Important:** the clean test batches were filtered using the **same profile rules being tested**.
+- **Rules (without dev-learned agency contacts) & Statistics (`detectors.csv`):** `10` clean + `10` injected test batches per problem (`2%` injection rate, fixed seeds; column problems affect the whole column). Cost = `$0.00`.
+- **LLM Batch (`llm_batch.csv`):** `5` clean + `5` injected test batches per problem (`50` random rows + summaries per call). *Note: LLM batch `rows/s` and cost per `1M` rows count **rows covered** (`1,000` per batch), not **rows examined** (`50` per `1,000`).* *(An earlier LLM batch run hit a transient HTTP 503 on `fake_pii` before retrying cleanly in the reproducible run.)*
 - **LLM Row (`llm_row.csv`):** `40` shuffled rows per problem (`20` damaged + `20` clean, 1 call each; tested only on `type_descriptor_mismatch`, `status_resolution_contradiction`, `fake_pii`).
-- **Pipeline (`pipeline.csv`):** `10` clean + `10` injected test batches per problem (`2%` rate); failed LLM calls counted as `unknown` and rerun once (`unknown_batches=0`, `clean_unknown_batches=0`, `267` unique pairs cached).
+- **Pipeline (`pipeline.csv`, includes dev-learned agency contacts, `pipeline_dev_stats.json`):** `10` clean + `10` injected test batches per problem (`2%` rate); `585` valid pairs, `3` agency phones, `1` agency email learned from dev; `10` clean unseen-pair LLM calls, `267` unique pairs cached; failed LLM calls counted as `unknown` and rerun once (`unknown_batches=0`, `clean_unknown_batches=0`).
 
-| Problem Type | Rules (`det / fa / rps / $`) | Stat (`det / fa / rps / $`) | LLM Batch (`det / fa / rps / $`) | LLM Row (`rec / fa / rps / $`) | Pipeline (`det / fa / rps / $`) |
+| Problem Type | Rules (without dev-learned agency contacts) (`det / fa / rps / $`) | Stat (`det / fa / rps / $`) | LLM Batch (`det / fa / rps / $`) | LLM Row (`rec / fa / rps / $`) | Pipeline (includes dev-learned contacts) (`det / fa / rps / $`) |
 | --- | --- | --- | --- | --- | --- |
-| `renamed_or_dropped_column` | `1.00 / 0.00 / 1040.5 / $0` | `1.00 / 0.00 / 3807.6 / $0` | `0.00 / 0.00 / 494.1 / $4.69` | `not tested` | `1.00 / 0.00 / 878.3 / $0.00` |
-| `numbers_as_strings` | `1.00 / 0.00 / 691.4 / $0` | `1.00 / 0.00 / 2202.5 / $0` | `0.40 / 0.00 / 439.2 / $5.02` | `not tested` | `1.00 / 0.00 / 487.4 / $0.00` |
-| `date_format_switch` | `1.00 / 0.00 / 700.2 / $0` | `1.00 / 0.00 / 2009.7 / $0` | `0.40 / 0.00 / 402.7 / $4.86` | `not tested` | `1.00 / 0.00 / 539.7 / $0.00` |
-| `lat_lon_swapped` | `1.00 / 0.00 / 681.2 / $0` | `1.00 / 0.00 / 1974.0 / $0` | `0.80 / 0.00 / 416.0 / $4.87` | `not tested` | `1.00 / 0.00 / 484.7 / $0.00` |
-| `exact_duplicates` | `1.00 / 0.00 / 790.8 / $0` | `0.00 / 0.00 / 2096.5 / $0` | `0.20 / 0.00 / 456.4 / $4.68` | `not tested` | `1.00 / 0.00 / 473.4 / $0.00` |
-| `near_duplicates` | `1.00 / 0.00 / 751.5 / $0` | `0.00 / 0.00 / 1883.4 / $0` | `0.00 / 0.00 / 438.7 / $4.73` | `not tested` | `1.00 / 0.00 / 452.5 / $0.00` |
-| `null_spike_one_agency` | `0.20 / 0.20 / 670.4 / $0` | `0.40 / 0.40 / 2039.8 / $0` | `0.00 / 0.00 / 430.6 / $4.77` | `not tested` | `0.50 / 0.50 / 483.3 / $0.00` |
-| `closed_before_created` | `1.00 / 0.00 / 683.1 / $0` | `0.00 / 0.00 / 1837.9 / $0` | `0.60 / 0.20 / 449.9 / $4.84` | `not tested` | `1.00 / 0.00 / 497.1 / $0.00` |
-| `zip_borough_mismatch` | `1.00 / 0.00 / 829.6 / $0` | `1.00 / 0.20 / 1727.1 / $0` | `0.00 / 0.00 / 449.5 / $4.81` | `not tested` | `1.00 / 0.00 / 522.9 / $0.00` |
-| `type_descriptor_mismatch` | `0.00 / 0.00 / 815.0 / $0` | `1.00 / 1.00 / 1911.2 / $0` | `0.00 / 0.00 / 459.8 / $4.77` | `0.800 / 0.000 / 13.46 / $47.47` | `1.00 / 0.80 / 469.8 / $2.18` |
-| `status_resolution_contradiction` | `1.00 / 0.00 / 722.0 / $0` | `0.00 / 0.00 / 1923.3 / $0` | `0.20 / 0.00 / 427.5 / $4.77` | `1.000 / 0.000 / 13.56 / $62.06` | `1.00 / 0.00 / 456.8 / $0.00` |
-| `fake_pii` | `1.00 / 0.90 / 715.2 / $0` | `0.00 / 0.00 / 1929.5 / $0` | `0.20 / 0.00 / 431.5 / $4.82` | `0.700 / 0.000 / 17.82 / $31.54` | `1.00 / 0.60 / 510.9 / $0.00` |
+| `renamed_or_dropped_column` | `1.00 / 0.00 / 1689.5 / $0` | `1.00 / 0.00 / 8477.3 / $0` | `0.00 / 0.00 / 494.1 / $4.69` | `not tested` | `1.00 / 0.00 / 1947.6 / $0.00` |
+| `numbers_as_strings` | `1.00 / 0.00 / 1324.5 / $0` | `1.00 / 0.00 / 4749.7 / $0` | `0.40 / 0.00 / 439.2 / $5.02` | `not tested` | `1.00 / 0.00 / 1186.8 / $0.00` |
+| `date_format_switch` | `1.00 / 0.00 / 854.5 / $0` | `1.00 / 0.00 / 5049.5 / $0` | `0.40 / 0.00 / 402.7 / $4.86` | `not tested` | `1.00 / 0.00 / 1264.8 / $0.00` |
+| `lat_lon_swapped` | `1.00 / 0.00 / 615.9 / $0` | `1.00 / 0.00 / 4711.8 / $0` | `0.80 / 0.00 / 416.0 / $4.87` | `not tested` | `1.00 / 0.00 / 1243.5 / $0.00` |
+| `exact_duplicates` | `1.00 / 0.00 / 686.9 / $0` | `0.00 / 0.00 / 4544.5 / $0` | `0.20 / 0.00 / 456.4 / $4.68` | `not tested` | `1.00 / 0.00 / 1105.1 / $0.00` |
+| `near_duplicates` | `1.00 / 0.00 / 725.0 / $0` | `0.00 / 0.00 / 4616.0 / $0` | `0.00 / 0.00 / 438.7 / $4.73` | `not tested` | `1.00 / 0.00 / 1117.5 / $0.00` |
+| `null_spike_one_agency` | `0.20 / 0.20 / 701.4 / $0` | `0.40 / 0.40 / 4569.0 / $0` | `0.00 / 0.00 / 430.6 / $4.77` | `not tested` | `0.50 / 0.50 / 1168.5 / $0.00` |
+| `closed_before_created` | `1.00 / 0.00 / 714.3 / $0` | `0.00 / 0.00 / 5014.8 / $0` | `0.60 / 0.20 / 449.9 / $4.84` | `not tested` | `1.00 / 0.00 / 1166.0 / $0.00` |
+| `zip_borough_mismatch` | `1.00 / 0.00 / 1058.7 / $0` | `1.00 / 0.20 / 5336.2 / $0` | `0.00 / 0.00 / 449.5 / $4.81` | `not tested` | `1.00 / 0.00 / 1103.7 / $0.00` |
+| `type_descriptor_mismatch` | `0.00 / 0.00 / 687.4 / $0` | `1.00 / 1.00 / 4720.7 / $0` | `0.00 / 0.00 / 459.8 / $4.77` | `0.800 / 0.000 / 13.46 / $47.47` | `1.00 / 0.80 / 1090.9 / $2.18` |
+| `status_resolution_contradiction` | `1.00 / 0.00 / 1040.6 / $0` | `0.00 / 0.00 / 4979.0 / $0` | `0.20 / 0.00 / 427.5 / $4.77` | `1.000 / 0.000 / 13.56 / $62.06` | `1.00 / 0.00 / 1099.0 / $0.00` |
+| `fake_pii` | `1.00 / 0.90 / 1745.0 / $0` | `0.00 / 0.00 / 4652.4 / $0` | `0.20 / 0.00 / 431.5 / $4.82` | `0.700 / 0.000 / 17.82 / $31.54` | `1.00 / 0.60 / 1100.6 / $0.00` |
 
-*(Pipeline row recall on non-column problems: `1.000` on 8 problems, `0.955` on `near_duplicates`, `0.868` on `type_descriptor_mismatch`, `0.000` on `null_spike_one_agency`. Standalone `evaluate.py` earlier measured rules at `1,136–1,731 rows/s`; during the full `run_all.py` run rules measured `670–1,041 rows/s`.)*
+*(Pipeline row recall on non-column problems: `1.000` on 8 problems, `0.955` on `near_duplicates`, `0.868` on `type_descriptor_mismatch`, `0.000` on `null_spike_one_agency`.)*
+
+### How Each Alert Explains Itself (Real Alert Output)
+- **Rules (`rules.py`):** names the exact column, row count, and violated invariant — e.g. `"Found 20 row(s) with non-numeric strings in numeric column(s) latitude."` or `"Found 20 row(s) where closed_date is earlier than created_date."`
+- **Statistical (`statistical.py`):** cites the dev-learned baseline vs batch observation — e.g. `"Batch is missing column(s) learned from dev batches: descriptor."` or `"Found 20 row(s) with complaint_type/descriptor pairs unseen in dev batches."`
+- **LLM Batch / Row (`llm_review.py`):** lists `_row_id`s and a model-written summary — e.g. `"Sample row 995 contains synthetic phone and email PII in the resolution description field."`
+- **Pipeline (`pipeline.py`):** passes through deterministic/statistical reasons for free checks, and for unseen pairs logs `"LLM flagged N unseen complaint_type/descriptor pair(s) as mismatched."` backed by per-pair verdicts like `"Hitting Power Lines is not a descriptor of Street Condition."`
 
 ---
 
@@ -54,25 +65,33 @@ Manual review of `30` random flagged rows (`baseline_review_samples.md`) exposed
 
 1. **`null_spike_one_agency` (`det=0.50`, `recall=0.000`, `fa=0.50`):** A `2%` null spike inside one agency sits within normal batch-to-batch null-rate variance across agencies, so per-batch z-score/SE thresholds cannot separate a 2% spike from natural noise without triggering 50% false alarms.
 2. **`type_descriptor_mismatch` (`det=1.00`, `recall=0.868`, `fa=0.80`):** Even when sending only dev-unseen `(complaint_type, descriptor)` pairs to Gemini, `80%` of clean test batches still had at least one rare legitimate pair flagged as mismatched (`fa=0.80`), while `13.2%` of injected mismatched pairs were accepted as plausible.
-3. **`fake_pii` (`det=1.00`, `recall=1.000`, `fa=0.60`):** Filtering against `batches_dev/` learned only `3` repeating agency phones (`>= 10` rows in dev), missing `2` agency numbers that crossed the `10`-row threshold only across the full 50k dataset — causing `0.60` false alarms on clean test batches.
+3. **`fake_pii` (`det=1.00`, `recall=1.000`, `fa=0.60`):** Only **`3` of `5` agency phones and `1` of `2` agency emails were learned from `batches_dev/`** (`pipeline_dev_stats.json` vs `profile.md`); the remaining `2` agency phones and `1` agency email crossed the `10`-row threshold only across the full `50k` dataset, causing `0.60` false alarms on clean test batches.
 
 ---
 
-## 4. Scale Design: `50M rows / day` & `120 customers` (Measured Rates Only)
+## 4. Scale Design: `50M rows / day` & `120 customers` *(derived from measured rates and a stated scenario)*
 
-### Capacity & Cost Math from Measured Numbers
-- **Volume:** `50,000,000 rows / day` ≈ `578.7 rows / sec` sustained average across `86,400 s` (split across `120` customers).
-- **Rules + stats layer (per-core):** Measured rules throughput on 1 core was **`1,136–1,731 rows/s`** (~`1,200–1,500 rows/s` typical in standalone evaluation, `670–1,041 rows/s` under full-suite run); statistical checks run at **`1,727–5,556 rows/s`**; combined pipeline without uncached LLM runs at **`452–878 rows/s`** (`$0.00` API cost).
-  - At `1,200–1,500 rows/s` per core, sustained `578.7 rows/s` fits on **1 active CPU core** (or ~`2–5` cores to absorb `3–5x` daytime/batch peaks and the `~452–540 rows/s` combined pipeline rate).
-- **If LLM row mode ran on every row:** Measured at **`13.46–17.82 rows/s`** (`$31.54–$62.06 / 1M` rows).
-  - At `50M rows/day`, running row-mode LLM on every row would cost **`~$1,577–$3,103 / day`** (`~$47,310–$93,090 / month`) and require `~32–43` parallel LLM request streams continuously just to keep up with `578.7 rows/s`.
+### Capacity & Cost Math (Derived from Measured Rates and a Stated Scenario)
+- **Stated scenario:** `50,000,000 rows / day` ≈ `578.7 rows / sec` sustained average across `86,400 s` (split across `120` customers).
+- **Measured per-core rates (`run_id=20261217_113617`):**
+  - **Rules alone (`detectors.csv`):** **`615.9–1,745.0 rows/s`** across the 12 problems (`10` batches per problem).
+  - **Statistical alone (`detectors.csv`):** **`4,544.5–8,477.3 rows/s`**.
+  - **Combined `pipeline.py` (`pipeline.csv`):** **`1,090.9–1,947.6 rows/s`** (higher on `renamed_or_dropped_column` when a column is missing; `1,090.9–1,264.8 rows/s` across full row-checked batches). Even though `1,090.9 rows/s` exceeds `578.7 rows/s` sustained average on one core, **at least `2` active CPU cores** (plus burst capacity) are needed so daytime peaks above `578.7 rows/s` do not back up. *(Note: earlier `run_all.py` runs under heavier host CPU contention measured `452.5–878.3 rows/s`, which also requires at least `2` cores at `578.7 rows/s`.)*
+- **If LLM row mode ran on every row:** Measured at **`13.46–17.82 rows/s`** (`$31.54–$62.06 / 1M` rows in `llm_row.csv`).
+  - Derived for `50M rows/day`: running row-mode LLM on every row would cost **`~$1,577–$3,103 / day`** (`~$47,310–$93,090 / month`) and require `~32–43` parallel LLM request streams continuously to match `578.7 rows/s`.
 - **Hybrid pipeline architecture (recommended):**
-  1. **Per-customer dev baselines:** Fit statistical baselines (schema, coord bounds, per-agency null rates, repeating agency contacts, valid lookup pairs) independently for each of the `120` customers so one customer's schema/contacts never leak into another's.
-  2. **Deterministic + statistical screening on 100% of rows:** Runs inline at `$0` API cost (`363–688 rows/s` single-core in current Python; easily scaled horizontally per customer partition).
-  3. **Targeted cached LLM only for unseen categorical pairs:** In `pipeline.py`, only `10` clean batches produced `10` unseen pairs (`0` unknown batches) and `type_descriptor_mismatch` cost `$2.18 / 1M` rows (`$109/day` if 100% of 50M rows hit that path, and trending near `$0` once each customer's valid pair cache warms up). Any transient LLM failure is marked `unknown` and queued for one retry rather than silently dropped.
+  1. Run rules + per-batch stats inline on 100% of rows (`>= 2` CPU cores, `$0.00` API cost).
+  2. Call cached LLM **only** for unseen categorical pairs (`type_descriptor_mismatch` measured `$2.18 / 1M` rows in `pipeline.csv`, or `$109/day` if every day matched that rate — **expected, not measured**, to drop near `$0` once each customer's valid pair cache warms up).
+  3. Route any failed LLM checks to `unknown` with one automatic retry instead of silently passing or raising false alarms.
+
+### What Changes at `50M rows/day` and `120 customers`
+- **Tenant isolation:** Separate `batches_dev/` baselines, agency contact lists, valid `(type, descriptor)` pair caches, and alert thresholds per customer (`120` isolated profiles) so one customer's vocabulary or contacts never poison another's.
+- **Cross-batch state & deduplication:** `1,000`-row in-memory batch deduplication misses duplicates across batch boundaries; needs a partitioned rolling index (by customer + key + time window) for `exact_duplicates`, `near_duplicates`, and cross-day agency null rates.
+- **Traffic skew & burst queueing:** A few large customers will drive peak hours well above `578.7 rows/s`, requiring horizontally sharded workers and an async queue with backpressure for the `unknown`-retry / LLM-verdict path.
+- **Automated baseline refresh & feedback loop:** New customer codes, seasonal complaint types, and operator-confirmed false positives must update each customer's valid-pair cache and agency-contact allowlist automatically rather than staying static.
 
 ### What Could Not Be Measured
 - **Multi-customer concurrency (`120` customers):** Memory footprint, cache lock contention, and per-customer baseline drift across `120` distinct schemas were **not measured**.
 - **Peak burst & multi-core scaling:** Only single-process local Python throughput on `1,000`-row CSV batches was measured (`10` batches per problem).
-- **API rate-limit ceiling at 50M/day:** Free-tier `gemini-3.5-flash-lite` hit transient `503`s even during small runs; paid-tier RPM/TPM quotas under sustained burst load were **not measured**.
-- **Cross-row duplicate detection at 50M/day:** Measured `exact_duplicates` and `near_duplicates` inside `1,000`-row batches only (`O(batch)` in memory); cross-batch / cross-day deduplication over 50M rows requires a partitioned rolling index whose latency/memory was **not measured**.
+- **API rate-limit ceiling at 50M/day:** Free-tier `gemini-3.5-flash-lite` hit transient `503`s on an earlier run; paid-tier RPM/TPM quotas under sustained burst load were **not measured**.
+- **Cross-row duplicate detection at 50M/day:** Measured `exact_duplicates` and `near_duplicates` inside `1,000`-row batches only (`O(batch)` in memory); cross-batch / cross-day deduplication latency and memory over `50M rows/day` were **not measured**.

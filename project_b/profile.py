@@ -51,13 +51,6 @@ ORIGINAL_STILL_OPEN_RE = re.compile(
 
 PII_TEXT_FIELDS = ("resolution_description", "incident_address", "street_name", "descriptor")
 
-# Baseline reviewed precisions recorded from manual review of baseline_review_samples.md
-BASELINE_NOTES = {
-    "pii": "0/30",
-    "status": "0/30",
-    "zip": "0/22",
-}
-
 
 def _norm_phone(raw: str) -> str:
     digits = re.sub(r"\D", "", raw)
@@ -333,7 +326,7 @@ def main() -> None:
         f"- **Source file:** `{DATA_CSV.name}` (unmodified raw values)",
         f"- **Total rows:** `{total:,}`",
         f"- **Columns:** `{len(fieldnames)}`",
-        f"- **Baseline reviewed precisions (saved in `baseline_profile.md`):** PII `{BASELINE_NOTES['pii']}`, status `{BASELINE_NOTES['status']}`, ZIP `{BASELINE_NOTES['zip']}`",
+        f"- **Baseline review template:** see `results/manual_review.md` (`baseline_profile.md` preserved as baseline)",
         f"- **Random review samples:** see `review_samples.md` (`seed={SAMPLE_SEED}`, up to `{SAMPLE_SIZE}` rows per category, PII masked)",
         "",
         "## Monthly Distribution",
