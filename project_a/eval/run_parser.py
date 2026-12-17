@@ -159,7 +159,8 @@ def main() -> None:
             for r in csv.DictReader(f):
                 if "run" not in r or not r["run"]:
                     r["run"] = "v2_salary_source_count"
-                existing_rows.append(r)
+                if r["run"] != run_label:
+                    existing_rows.append(r)
 
     with RESULTS_CSV.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
