@@ -1,6 +1,6 @@
 # FireAi — Project A & Project B
 
-- **Install:** `py -m pip install pytest pyyaml pandas requests python-dotenv`
+- **Install:** `py -m venv .venv`, then `.venv\Scripts\activate`, then `py -m pip install -r requirements.txt`
 - **API key (only for `--live`):** copy `.env` with `GEMINI_API_KEY=...` (not needed for replay)
 - **Run (replay):** `py run_all.py` (~6 min; downloads NYC 311 data if missing and verifies SHA-256)
 - **Run (live API on cache misses):** `py run_all.py --live`

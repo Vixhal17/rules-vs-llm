@@ -4,6 +4,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.venv/
 project_a/llm/cache/
 project_a/llm/logs/
 project_b/data/
